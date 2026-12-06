@@ -1,0 +1,5 @@
+job_level,max_allowed_approval_limit
+L1,100
+L2,250
+L3,500
+L4,1000

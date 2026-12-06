@@ -1,0 +1,8 @@
+.DS_Store
+answer_key*/
+*.env
+.env
+secrets*
+*.json.key
+service_account*.json
+.ipynb_checkpoints/
