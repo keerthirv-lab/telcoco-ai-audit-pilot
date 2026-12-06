@@ -38,8 +38,14 @@ PROCESS NARRATIVE:
 [paste docs/01_process_narrative.md here]
 ```
 
+## Prompt v2 (follow-up, same chat)
+
+```
+add control gaps and recommendations
+```
+
 ## Copilot output
-Saved to `outputs/02_planning_agent_raw_output.md`. This is the raw AI output, not edited.
+Saved to `outputs/02_planning_agent_raw_output.md` (v1 sections 1-4, v2 section 5). This is the raw AI output, not edited.
 
 ## Human review – changes I made
 | # | What Copilot produced | What I changed | Why |

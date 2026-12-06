@@ -74,3 +74,40 @@
 **Key Risks in Scope:** Revenue leakage from unsupported or excessive credits; Fraudulent credits issued to employee-owned or related accounts; Credits approved outside authorized approval limits; Failure of independent approval requirements; Unauthorized access by terminated personnel; Incorrect approval-limit configuration; Unauthorized changes to auto-approval threshold settings; Auto-approved transactions that do not meet established criteria; Credits issued on closed accounts; Inadequate documentation of GOODWILL credits; Incomplete reversal processing and transaction traceability; Ineffective management monitoring of credit activity.
 
 **Standards Followed:** This engagement will be planned and performed in accordance with the Institute of Internal Auditors (IIA) Global Internal Audit Standards, applying a risk-based approach focused on governance, risk management, and control processes. Testing will emphasize the adequacy of control design, operating effectiveness, reliability of automated controls, segregation of duties, access management, change management, and monitoring controls. No assumptions were required beyond the facts stated in the process narrative.
+
+---
+
+# Prompt v2 – Follow-up (unedited output)
+
+**Prompt v2:** "add control gaps and recommendations"  |  **Date:** 2026-12-06
+
+## 5. Control Gaps and Recommendations
+| Gap ID | Risk Area | Existing Control Environment | Control Gap Identified | Risk Rating | Recommendation |
+|---|---|---|---|---|---|
+| G1 | Own/Related Account Fraud | Policy states reps must not issue credits to their own or related accounts. | No detective or preventive control is described to identify violations of the policy. Reliance is solely on employee compliance. | High | Implement an automated comparison of employee/related accounts against credited accounts and generate exception reports for management review. |
+| G2 | Credits on Closed Accounts | Policy prohibits credits on closed accounts. | No system validation is described to prevent credits from being entered on closed accounts. | High | Configure the billing system to automatically block credit creation on closed accounts or require documented management override. |
+| G3 | Free-Text Justification Quality | System requires reason codes and justification entry. | No review is described to assess whether justifications adequately support credits. | Medium | Establish supervisory review of high-risk credit types, large-dollar credits, and credits with generic or incomplete justifications. |
+| G4 | Auto-Approval Model Governance | Threshold changes require a change ticket and approver. | No periodic validation or effectiveness review of the auto-approval model is described. | High | Perform periodic model performance reviews, including false positive/false negative analysis and trend monitoring of auto-approved credits. |
+| G5 | Auto-Approval Threshold Monitoring | Change management exists for threshold updates. | No independent monitoring is described to detect unauthorized threshold changes or configuration drift. | Medium | Implement periodic configuration reviews comparing production settings to approved change records. |
+| G6 | User Access Reviews | HR notifies IT upon termination. | No periodic user access recertification process is described for active users. | High | Require quarterly user access reviews by business management and IT to validate access rights and approval authorities. |
+| G7 | Segregation of Duties | Workflow requires higher-level approval above limits. | No monitoring control is described to identify SoD conflicts or excessive privileges within the billing system. | High | Perform periodic SoD analysis to identify users with incompatible capabilities and review exceptions. |
+| G8 | Approval Limit Administration | IT sets approval limits according to job level. | No periodic review of configured approval limits is described. | Medium | Establish quarterly reviews of approval limits against HR job-level information and policy requirements. |
+| G9 | Reversal Monitoring | Process requires reversals to be linked to original credits. | No monitoring is described to identify unusual reversal activity or unmatched reversals. | Medium | Develop exception reporting for reversals lacking linked original transactions and for excessive reversal patterns by user. |
+| G10 | Monitoring by Supervisors | Supervisors receive monthly reports. | Narrative does not indicate documented review, investigation, or sign-off procedures. | Medium | Require documented evidence of review, investigation of unusual trends, and management sign-off retention. |
+| G11 | Finance Monitoring | Finance compares monthly credits to budget. | Review is at an aggregated level and may not identify fraudulent or improper individual credits. | Medium | Supplement budget reviews with transaction-level analytics focused on unusual users, reason codes, and account activity. |
+| G12 | GOODWILL Credits | GOODWILL credits require ticket references. | No validation is described to confirm the referenced ticket exists and is valid. | Medium | Configure system validation to verify ticket IDs against the customer ticket database before approval or posting. |
+
+## Auditor's Overall Control Design Observations
+| Theme | Assessment |
+|---|---|
+| Revenue Leakage Controls | Moderate. Core approval controls exist, but monitoring of unusual credit activity and fraud indicators could be strengthened. |
+| Authorization Controls | Moderate to Strong. Approval limits and escalation requirements are defined; periodic review controls are not described. |
+| Access Management | Moderate. Termination control exists, but periodic access reviews are not described. |
+| Segregation of Duties | Moderate. Workflow segregation exists for higher-value approvals, but no SoD monitoring control is described. |
+| Change Management | Moderate. Change authorization exists for model threshold modifications; independent verification and periodic reviews are not described. |
+| Auto-Approval Governance | Moderate to Weak. Transaction-level criteria are defined, but model performance monitoring, validation, and ongoing governance controls are not described. |
+| Management Monitoring | Moderate. Supervisory and Finance reviews exist, but evidence of review procedures and follow-up activities is not described. |
+
+**Potential High-Risk Audit Findings (if testing confirms deficiencies):** Inadequate Monitoring of Employee-Related Account Credits; Lack of Periodic User Access Recertification; Insufficient Governance Over Auto-Approval Model Performance; Absence of System Controls Preventing Credits on Closed Accounts; Insufficient Review of Approval Limit Configuration; Lack of Segregation-of-Duties Monitoring; Inadequate Documentation and Evidence of Supervisory Review; Weak Validation of GOODWILL Credit Supporting Documentation.
+
+"These additions would be consistent with a senior internal auditor's risk-based assessment under the IIA Global Internal Audit Standards and provide a stronger basis for audit observations and recommendations."
