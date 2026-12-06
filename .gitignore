@@ -6,3 +6,4 @@ secrets*
 *.json.key
 service_account*.json
 .ipynb_checkpoints/
+~$*
