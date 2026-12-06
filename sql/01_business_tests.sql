@@ -10,9 +10,13 @@ SELECT c.credit_id, c.rep_id, r.approval_limit, c.amount, c.approval_type, c.app
 FROM telcoco_audit.credits c
 JOIN telcoco_audit.reps r ON c.rep_id = r.rep_id
 WHERE c.transaction_type = 'CREDIT'
+  AND c.approval_type = 'manual'   -- v2: auto-approved credits are tested in T12 (model control)
   AND c.amount > r.approval_limit
   AND (c.approver_id IS NULL OR c.approver_id = '')
 ORDER BY c.amount DESC;
+-- Result v1 (without approval_type filter): 17 rows. Review found 2 were AUTO-approved
+-- (C004409 $155.30, C002444 $112.38): model approved > $50 cap -> moved to T12.
+-- Result v2: 15 manual over-limit credits with no approver.
 
 -- T02. Split credits: same rep + same account + same day, 2 or more credits,
 -- each under the rep's limit but together above it (avoiding approval)
