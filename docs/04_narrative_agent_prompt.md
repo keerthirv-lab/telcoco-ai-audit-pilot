@@ -1,6 +1,6 @@
 # Narrative Agent – Prompt Log (Documents → Process Narrative)
 
-**Tool:** Microsoft Copilot  |  **Prompt version:** v3  |  **Date:** ____
+**Tool:** Microsoft Copilot  |  **Prompt version:** v3  |  **Date:** 2026-12-06
 **Inputs (fictional):**
 - `docs/source_documents/POL-CC-014_Customer_Credit_Policy.md`
 - `docs/source_documents/SOP-CC-022_Issuing_Credits.md`
@@ -42,4 +42,6 @@ SOURCE 3 – WALKTHROUGH TRANSCRIPT:
 Saved to `outputs/05_narrative_agent_raw_output.md` (unedited).
 
 ## Human review
+Scored against the planted-issue key: AI caught **12 of 15**, 0 invented statements. See `outputs/06_narrative_agent_scorecard.md`.
+
 Use `docs/03_verify_ai_output_checklist.md`. Before reading the AI output, do step 1: list the facts, conflicts and gaps you find in the three documents yourself.
