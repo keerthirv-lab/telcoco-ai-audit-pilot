@@ -1,0 +1,224 @@
+credit_id,test_id,test_name,category,rep_id,rep_name,rep_region,rep_level,account_id,account_region,credit_date,month,amount,reason_code,approval_type
+C004820,T01,"Over limit, no approval",Business,R032,Parker Ward,East,L3,A01055,East,2026-09-26,2026-09,1082.55,GOODWILL,manual
+C004696,T01,"Over limit, no approval",Business,R005,Reese Moreno,East,L3,A02150,East,2026-09-24,2026-09,942.04,OUTAGE,manual
+C001939,T01,"Over limit, no approval",Business,R059,Riley Hughes,East,L3,A01933,East,2026-08-03,2026-08,772.15,GOODWILL,manual
+C002438,T01,"Over limit, no approval",Business,R014,Sage Nguyen,East,L2,A01263,West,2026-08-12,2026-08,624.99,GOODWILL,manual
+C004243,T01,"Over limit, no approval",Business,R019,Parker Reed,East,L2,A01286,West,2026-09-15,2026-09,607.32,PROMO_ADJ,manual
+C001849,T01,"Over limit, no approval",Business,R054,Riley Rivera,South,L2,A00794,East,2026-08-01,2026-08,604.63,PROMO_ADJ,manual
+C004155,T01,"Over limit, no approval",Business,R036,Drew Hughes,West,L2,A02071,West,2026-09-13,2026-09,515.78,PROMO_ADJ,manual
+C004034,T01,"Over limit, no approval",Business,R011,Emerson Bennett,South,L2,A00992,Central,2026-09-11,2026-09,427.45,PROMO_ADJ,manual
+C000085,T01,"Over limit, no approval",Business,R009,Finley Ortiz,West,L2,A01625,West,2026-07-02,2026-07,413.44,PROMO_ADJ,manual
+C001052,T01,"Over limit, no approval",Business,R054,Riley Rivera,South,L2,A00734,South,2026-07-18,2026-07,379.24,DEVICE_RETURN,manual
+C003195,T01,"Over limit, no approval",Business,R006,Cameron Ortiz,East,L2,A00724,East,2026-08-26,2026-08,333.11,BILLING_ERROR,manual
+C004533,T01,"Over limit, no approval",Business,R035,Jordan Garcia,West,L1,A00905,East,2026-09-21,2026-09,249.3,GOODWILL,manual
+C002672,T01,"Over limit, no approval",Business,R021,Riley Patel,South,L1,A01140,South,2026-08-16,2026-08,235.46,BILLING_ERROR,manual
+C003372,T01,"Over limit, no approval",Business,R031,Morgan Garcia,Central,L1,A01388,South,2026-08-29,2026-08,224.23,OUTAGE,manual
+C001344,T01,"Over limit, no approval",Business,R042,Hayden Hayes,West,L1,A01242,East,2026-07-23,2026-07,143.12,BILLING_ERROR,manual
+C000519,T02,Split credits,Business,R020,Jamie Bennett,Central,L2,A01286,West,2026-07-10,2026-07,237.54,GOODWILL,manual
+C000528,T02,Split credits,Business,R020,Jamie Bennett,Central,L2,A01286,West,2026-07-10,2026-07,237.58,GOODWILL,manual
+C000564,T02,Split credits,Business,R020,Jamie Bennett,Central,L2,A01286,West,2026-07-10,2026-07,225.87,GOODWILL,manual
+C003179,T02,Split credits,Business,R014,Sage Nguyen,East,L2,A01897,West,2026-08-26,2026-08,228.45,GOODWILL,manual
+C003213,T02,Split credits,Business,R014,Sage Nguyen,East,L2,A01897,West,2026-08-26,2026-08,226.55,GOODWILL,manual
+C003221,T02,Split credits,Business,R014,Sage Nguyen,East,L2,A01897,West,2026-08-26,2026-08,227.23,GOODWILL,manual
+C002196,T02,Split credits,Business,R034,Parker Reed,East,L1,A00728,West,2026-08-08,2026-08,97.06,GOODWILL,manual
+C002213,T02,Split credits,Business,R034,Parker Reed,East,L1,A00728,West,2026-08-08,2026-08,93.64,GOODWILL,manual
+C002238,T02,Split credits,Business,R034,Parker Reed,East,L1,A00728,West,2026-08-08,2026-08,95.41,GOODWILL,manual
+C002933,T02,Split credits,Business,R001,Finley Garcia,East,L1,A01800,West,2026-08-21,2026-08,92.36,GOODWILL,manual
+C002950,T02,Split credits,Business,R001,Finley Garcia,East,L1,A01800,West,2026-08-21,2026-08,92.67,GOODWILL,manual
+C002965,T02,Split credits,Business,R001,Finley Garcia,East,L1,A01800,West,2026-08-21,2026-08,98.44,GOODWILL,manual
+C001551,T02,Split credits,Business,R040,Finley Ellis,West,L1,A01586,West,2026-07-27,2026-07,93.74,GOODWILL,manual
+C001564,T02,Split credits,Business,R040,Finley Ellis,West,L1,A01586,West,2026-07-27,2026-07,90.05,GOODWILL,manual
+C001579,T02,Split credits,Business,R040,Finley Ellis,West,L1,A01586,West,2026-07-27,2026-07,92.18,GOODWILL,manual
+C003406,T02,Split credits,Business,R042,Hayden Hayes,West,L1,A02030,West,2026-08-30,2026-08,90.08,GOODWILL,manual
+C003409,T02,Split credits,Business,R042,Hayden Hayes,West,L1,A02030,West,2026-08-30,2026-08,93.85,GOODWILL,manual
+C003432,T02,Split credits,Business,R042,Hayden Hayes,West,L1,A02030,West,2026-08-30,2026-08,91.83,GOODWILL,manual
+C002396,T02,Split credits,Business,R058,Emerson Hayes,West,L1,A02010,West,2026-08-12,2026-08,67.71,GOODWILL,manual
+C002434,T02,Split credits,Business,R058,Emerson Hayes,West,L1,A02010,West,2026-08-12,2026-08,79.12,GOODWILL,manual
+C001455,T03,Related party,Business,R009,Finley Ortiz,West,L2,A00120,West,2026-07-25,2026-07,134.81,GOODWILL,manual
+C001783,T03,Related party,Business,R009,Finley Ortiz,West,L2,A00120,West,2026-07-31,2026-07,176.52,GOODWILL,manual
+C003123,T03,Related party,Business,R009,Finley Ortiz,West,L2,A00877,West,2026-08-25,2026-08,207.45,GOODWILL,manual
+C003263,T03,Related party,Business,R009,Finley Ortiz,West,L2,A00877,West,2026-08-27,2026-08,153.7,GOODWILL,manual
+C004666,T03,Related party,Business,R009,Finley Ortiz,West,L2,A00120,West,2026-09-23,2026-09,138.85,GOODWILL,manual
+C004885,T03,Related party,Business,R009,Finley Ortiz,West,L2,A00877,West,2026-09-27,2026-09,194.88,GOODWILL,manual
+C001854,T03,Related party,Business,R033,Quinn Grant,West,L3,A01544,West,2026-08-01,2026-08,261.87,GOODWILL,manual
+C002859,T03,Related party,Business,R033,Quinn Grant,West,L3,A01544,West,2026-08-20,2026-08,437.32,GOODWILL,manual
+C003548,T03,Related party,Business,R033,Quinn Grant,West,L3,A01544,West,2026-09-02,2026-09,452.24,GOODWILL,manual
+C002396,T03,Related party,Business,R058,Emerson Hayes,West,L1,A02010,West,2026-08-12,2026-08,67.71,GOODWILL,manual
+C002434,T03,Related party,Business,R058,Emerson Hayes,West,L1,A02010,West,2026-08-12,2026-08,79.12,GOODWILL,manual
+C002720,T03,Related party,Business,R058,Emerson Hayes,West,L1,A02010,West,2026-08-17,2026-08,89.72,GOODWILL,manual
+C001718,T04,Credit after account closed,Business,R009,Finley Ortiz,West,L2,A00051,South,2026-07-30,2026-07,33.37,BILLING_ERROR,manual
+C001890,T04,Credit after account closed,Business,R051,Cameron Reed,East,L1,A02144,West,2026-08-02,2026-08,60.33,BILLING_ERROR,manual
+C002324,T04,Credit after account closed,Business,R040,Finley Ellis,West,L1,A01696,South,2026-08-10,2026-08,12.34,GOODWILL,manual
+C002940,T04,Credit after account closed,Business,R020,Jamie Bennett,Central,L2,A01710,West,2026-08-21,2026-08,54.14,BILLING_ERROR,manual
+C003346,T04,Credit after account closed,Business,R019,Parker Reed,East,L2,A00647,East,2026-08-29,2026-08,80.81,GOODWILL,manual
+C003754,T04,Credit after account closed,Business,R012,Finley Foster,South,L2,A00322,West,2026-09-05,2026-09,45.36,GOODWILL,manual
+C004207,T04,Credit after account closed,Business,R034,Parker Reed,East,L1,A00727,South,2026-09-14,2026-09,13.01,GOODWILL,manual
+C004359,T04,Credit after account closed,Business,R010,Cameron Wallace,East,L1,A00550,East,2026-09-17,2026-09,21.05,BILLING_ERROR,manual
+C004664,T04,Credit after account closed,Business,R032,Parker Ward,East,L3,A00443,West,2026-09-23,2026-09,104.89,BILLING_ERROR,manual
+C004952,T04,Credit after account closed,Business,R017,Blake Reed,Central,L4,A01438,Central,2026-09-28,2026-09,18.73,BILLING_ERROR,manual
+C004716,T05,No reason code,Business,R040,Finley Ellis,West,L1,A01861,East,2026-09-24,2026-09,71.59,(none),manual
+C004646,T05,No reason code,Business,R026,Riley Hughes,West,L2,A01496,South,2026-09-23,2026-09,59.08,(none),manual
+C004234,T05,No reason code,Business,R011,Emerson Bennett,South,L2,A01372,West,2026-09-15,2026-09,54.79,(none),manual
+C003946,T05,No reason code,Business,R060,Emerson Ellis,South,L3,A01084,East,2026-09-09,2026-09,51.23,(none),manual
+C000512,T05,No reason code,Business,R031,Morgan Garcia,Central,L1,A01329,West,2026-07-10,2026-07,49.81,(none),manual
+C003081,T05,No reason code,Business,R009,Finley Ortiz,West,L2,A00986,Central,2026-08-24,2026-08,48.71,(none),manual
+C004251,T05,No reason code,Business,R018,Morgan Grant,South,L1,A00376,South,2026-09-15,2026-09,38.19,(none),manual
+C003555,T05,No reason code,Business,R050,Cameron Ward,Central,L2,A00984,West,2026-09-02,2026-09,37.53,(none),manual
+C003884,T05,No reason code,Business,R046,Quinn Reed,South,L1,A00764,Central,2026-09-08,2026-09,35.27,(none),manual
+C000945,T05,No reason code,Business,R034,Parker Reed,East,L1,A00791,Central,2026-07-16,2026-07,35.2,(none),manual
+C001262,T05,No reason code,Business,R027,Quinn Hayes,Central,L1,A00563,South,2026-07-21,2026-07,28.7,(none),manual
+C001655,T05,No reason code,Business,R025,Finley Foster,South,L1,A00407,West,2026-07-29,2026-07,24.93,(none),manual
+C004649,T05,No reason code,Business,R060,Emerson Ellis,South,L3,A00210,Central,2026-09-23,2026-09,23.42,(none),manual
+C000777,T05,No reason code,Business,R019,Parker Reed,East,L2,A00989,East,2026-07-14,2026-07,22.23,(none),manual
+C001790,T05,No reason code,Business,R055,Blake Kim,Central,L1,A00666,West,2026-07-31,2026-07,12.87,(none),manual
+C004067,T05,No reason code,Business,R039,Casey Price,West,L4,A00718,Central,2026-09-11,2026-09,12.53,(none),manual
+C003192,T05,No reason code,Business,R024,Emerson Bennett,Central,L1,A00277,Central,2026-08-26,2026-08,12.31,(none),manual
+C002504,T05,No reason code,Business,R043,Alex Moreno,Central,L2,A01127,East,2026-08-14,2026-08,9.57,(none),manual
+C003838,T05,No reason code,Business,R046,Quinn Reed,South,L1,A01669,South,2026-09-07,2026-09,8.51,(none),manual
+C003748,T05,No reason code,Business,R060,Emerson Ellis,South,L3,A00445,Central,2026-09-05,2026-09,5.06,(none),manual
+C004641,T06,Re-issued at higher amount,Business,R013,Reese Garcia,West,L3,A00640,East,2026-09-23,2026-09,443.16,BILLING_ERROR,manual
+C003553,T06,Re-issued at higher amount,Business,R008,Morgan Wallace,South,L3,A02183,West,2026-09-02,2026-09,458.86,BILLING_ERROR,manual
+C004600,T06,Re-issued at higher amount,Business,R038,Casey Shah,South,L3,A00433,East,2026-09-22,2026-09,459.38,BILLING_ERROR,manual
+C001807,T06,Re-issued at higher amount,Business,R012,Finley Foster,South,L2,A01774,East,2026-07-31,2026-07,227.42,BILLING_ERROR,manual
+C000977,T06,Re-issued at higher amount,Business,R011,Emerson Bennett,South,L2,A01252,Central,2026-07-17,2026-07,227.19,BILLING_ERROR,manual
+C004518,T06,Re-issued at higher amount,Business,R011,Emerson Bennett,South,L2,A01702,East,2026-09-21,2026-09,214.85,BILLING_ERROR,manual
+C001277,T07,"Goodwill, no ticket",Business,R017,Blake Reed,Central,L4,A01293,East,2026-07-22,2026-07,1529.45,GOODWILL,manual
+C001858,T07,"Goodwill, no ticket",Business,R005,Reese Moreno,East,L3,A02113,East,2026-08-01,2026-08,892.02,GOODWILL,manual
+C000639,T07,"Goodwill, no ticket",Business,R059,Riley Hughes,East,L3,A01075,South,2026-07-11,2026-07,868.38,GOODWILL,manual
+C003041,T07,"Goodwill, no ticket",Business,R008,Morgan Wallace,South,L3,A00039,West,2026-08-23,2026-08,861.11,GOODWILL,manual
+C000176,T07,"Goodwill, no ticket",Business,R059,Riley Hughes,East,L3,A01322,West,2026-07-03,2026-07,841.17,GOODWILL,manual
+C000624,T07,"Goodwill, no ticket",Business,R005,Reese Moreno,East,L3,A01450,Central,2026-07-11,2026-07,696.79,GOODWILL,manual
+C004066,T07,"Goodwill, no ticket",Business,R033,Quinn Grant,West,L3,A01498,South,2026-09-11,2026-09,657.27,GOODWILL,manual
+C003548,T07,"Goodwill, no ticket",Business,R033,Quinn Grant,West,L3,A01544,West,2026-09-02,2026-09,452.24,GOODWILL,manual
+C002859,T07,"Goodwill, no ticket",Business,R033,Quinn Grant,West,L3,A01544,West,2026-08-20,2026-08,437.32,GOODWILL,manual
+C001854,T07,"Goodwill, no ticket",Business,R033,Quinn Grant,West,L3,A01544,West,2026-08-01,2026-08,261.87,GOODWILL,manual
+C003771,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01520,South,2026-09-05,2026-09,249.99,GOODWILL,manual
+C004960,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01484,Central,2026-09-29,2026-09,249.99,GOODWILL,manual
+C001836,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01979,Central,2026-08-01,2026-08,249.99,GOODWILL,manual
+C001379,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01110,South,2026-07-24,2026-07,249.99,GOODWILL,manual
+C000434,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01499,West,2026-07-08,2026-07,249.99,GOODWILL,manual
+C001254,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01157,West,2026-07-21,2026-07,249.99,GOODWILL,manual
+C000971,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01445,Central,2026-07-17,2026-07,249.99,GOODWILL,manual
+C003787,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00219,Central,2026-09-06,2026-09,249.0,GOODWILL,manual
+C001325,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00350,West,2026-07-23,2026-07,249.0,GOODWILL,manual
+C001544,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00462,Central,2026-07-27,2026-07,249.0,GOODWILL,manual
+C001931,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00191,South,2026-08-02,2026-08,245.0,GOODWILL,manual
+C004543,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00894,Central,2026-09-21,2026-09,245.0,GOODWILL,manual
+C004612,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A02160,Central,2026-09-22,2026-09,245.0,GOODWILL,manual
+C002998,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00489,Central,2026-08-22,2026-08,245.0,GOODWILL,manual
+C004250,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01983,South,2026-09-15,2026-09,240.0,GOODWILL,manual
+C002242,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01103,West,2026-08-08,2026-08,240.0,GOODWILL,manual
+C000393,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01136,West,2026-07-08,2026-07,240.0,GOODWILL,manual
+C000142,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00521,West,2026-07-03,2026-07,240.0,GOODWILL,manual
+C004548,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01250,East,2026-09-21,2026-09,240.0,GOODWILL,manual
+C000528,T07,"Goodwill, no ticket",Business,R020,Jamie Bennett,Central,L2,A01286,West,2026-07-10,2026-07,237.58,GOODWILL,manual
+C000519,T07,"Goodwill, no ticket",Business,R020,Jamie Bennett,Central,L2,A01286,West,2026-07-10,2026-07,237.54,GOODWILL,manual
+C003179,T07,"Goodwill, no ticket",Business,R014,Sage Nguyen,East,L2,A01897,West,2026-08-26,2026-08,228.45,GOODWILL,manual
+C003221,T07,"Goodwill, no ticket",Business,R014,Sage Nguyen,East,L2,A01897,West,2026-08-26,2026-08,227.23,GOODWILL,manual
+C003213,T07,"Goodwill, no ticket",Business,R014,Sage Nguyen,East,L2,A01897,West,2026-08-26,2026-08,226.55,GOODWILL,manual
+C000564,T07,"Goodwill, no ticket",Business,R020,Jamie Bennett,Central,L2,A01286,West,2026-07-10,2026-07,225.87,GOODWILL,manual
+C003123,T07,"Goodwill, no ticket",Business,R009,Finley Ortiz,West,L2,A00877,West,2026-08-25,2026-08,207.45,GOODWILL,manual
+C002127,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01939,South,2026-08-06,2026-08,199.0,GOODWILL,manual
+C004025,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01412,Central,2026-09-11,2026-09,199.0,GOODWILL,manual
+C002789,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01809,East,2026-08-19,2026-08,199.0,GOODWILL,manual
+C001884,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00058,East,2026-08-02,2026-08,199.0,GOODWILL,manual
+C004885,T07,"Goodwill, no ticket",Business,R009,Finley Ortiz,West,L2,A00877,West,2026-09-27,2026-09,194.88,GOODWILL,manual
+C001783,T07,"Goodwill, no ticket",Business,R009,Finley Ortiz,West,L2,A00120,West,2026-07-31,2026-07,176.52,GOODWILL,manual
+C003263,T07,"Goodwill, no ticket",Business,R009,Finley Ortiz,West,L2,A00877,West,2026-08-27,2026-08,153.7,GOODWILL,manual
+C004666,T07,"Goodwill, no ticket",Business,R009,Finley Ortiz,West,L2,A00120,West,2026-09-23,2026-09,138.85,GOODWILL,manual
+C001455,T07,"Goodwill, no ticket",Business,R009,Finley Ortiz,West,L2,A00120,West,2026-07-25,2026-07,134.81,GOODWILL,manual
+C003126,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00614,West,2026-08-25,2026-08,99.99,GOODWILL,manual
+C000987,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00195,West,2026-07-17,2026-07,99.99,GOODWILL,manual
+C000432,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01479,South,2026-07-08,2026-07,99.99,GOODWILL,manual
+C002062,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00731,West,2026-08-05,2026-08,99.0,GOODWILL,manual
+C000881,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00207,Central,2026-07-15,2026-07,99.0,GOODWILL,manual
+C002265,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A02036,South,2026-08-09,2026-08,99.0,GOODWILL,manual
+C002791,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01287,Central,2026-08-19,2026-08,99.0,GOODWILL,manual
+C002772,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01492,South,2026-08-18,2026-08,99.0,GOODWILL,manual
+C004812,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00703,East,2026-09-26,2026-09,99.0,GOODWILL,manual
+C002965,T07,"Goodwill, no ticket",Business,R001,Finley Garcia,East,L1,A01800,West,2026-08-21,2026-08,98.44,GOODWILL,manual
+C002196,T07,"Goodwill, no ticket",Business,R034,Parker Reed,East,L1,A00728,West,2026-08-08,2026-08,97.06,GOODWILL,manual
+C002238,T07,"Goodwill, no ticket",Business,R034,Parker Reed,East,L1,A00728,West,2026-08-08,2026-08,95.41,GOODWILL,manual
+C004965,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00353,South,2026-09-29,2026-09,95.0,GOODWILL,manual
+C002496,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00589,West,2026-08-13,2026-08,95.0,GOODWILL,manual
+C002116,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00090,South,2026-08-06,2026-08,95.0,GOODWILL,manual
+C004444,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00830,Central,2026-09-19,2026-09,95.0,GOODWILL,manual
+C000362,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01588,Central,2026-07-07,2026-07,95.0,GOODWILL,manual
+C003349,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01837,Central,2026-08-29,2026-08,95.0,GOODWILL,manual
+C003409,T07,"Goodwill, no ticket",Business,R042,Hayden Hayes,West,L1,A02030,West,2026-08-30,2026-08,93.85,GOODWILL,manual
+C001551,T07,"Goodwill, no ticket",Business,R040,Finley Ellis,West,L1,A01586,West,2026-07-27,2026-07,93.74,GOODWILL,manual
+C002213,T07,"Goodwill, no ticket",Business,R034,Parker Reed,East,L1,A00728,West,2026-08-08,2026-08,93.64,GOODWILL,manual
+C002950,T07,"Goodwill, no ticket",Business,R001,Finley Garcia,East,L1,A01800,West,2026-08-21,2026-08,92.67,GOODWILL,manual
+C002933,T07,"Goodwill, no ticket",Business,R001,Finley Garcia,East,L1,A01800,West,2026-08-21,2026-08,92.36,GOODWILL,manual
+C001579,T07,"Goodwill, no ticket",Business,R040,Finley Ellis,West,L1,A01586,West,2026-07-27,2026-07,92.18,GOODWILL,manual
+C003432,T07,"Goodwill, no ticket",Business,R042,Hayden Hayes,West,L1,A02030,West,2026-08-30,2026-08,91.83,GOODWILL,manual
+C003406,T07,"Goodwill, no ticket",Business,R042,Hayden Hayes,West,L1,A02030,West,2026-08-30,2026-08,90.08,GOODWILL,manual
+C001564,T07,"Goodwill, no ticket",Business,R040,Finley Ellis,West,L1,A01586,West,2026-07-27,2026-07,90.05,GOODWILL,manual
+C002284,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01663,West,2026-08-09,2026-08,90.0,GOODWILL,manual
+C002135,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00207,Central,2026-08-07,2026-08,90.0,GOODWILL,manual
+C002720,T07,"Goodwill, no ticket",Business,R058,Emerson Hayes,West,L1,A02010,West,2026-08-17,2026-08,89.72,GOODWILL,manual
+C002798,T07,"Goodwill, no ticket",Business,R052,Hayden Price,Central,L1,A01735,Central,2026-08-19,2026-08,85.96,GOODWILL,manual
+C002434,T07,"Goodwill, no ticket",Business,R058,Emerson Hayes,West,L1,A02010,West,2026-08-12,2026-08,79.12,GOODWILL,manual
+C002396,T07,"Goodwill, no ticket",Business,R058,Emerson Hayes,West,L1,A02010,West,2026-08-12,2026-08,67.71,GOODWILL,manual
+C005032,T07,"Goodwill, no ticket",Business,R015,Reese Kim,West,L2,A01763,West,2026-09-30,2026-09,61.12,GOODWILL,manual
+C004026,T07,"Goodwill, no ticket",Business,R015,Reese Kim,West,L2,A00767,South,2026-09-11,2026-09,59.69,GOODWILL,manual
+C001992,T07,"Goodwill, no ticket",Business,R021,Riley Patel,South,L1,A01896,Central,2026-08-04,2026-08,58.66,GOODWILL,manual
+C000616,T07,"Goodwill, no ticket",Business,R016,Emerson Price,Central,L2,A02156,East,2026-07-11,2026-07,52.72,GOODWILL,manual
+C000673,T07,"Goodwill, no ticket",Business,R042,Hayden Hayes,West,L1,A00497,West,2026-07-12,2026-07,52.45,GOODWILL,manual
+C004562,T07,"Goodwill, no ticket",Business,R015,Reese Kim,West,L2,A01820,West,2026-09-21,2026-09,51.87,GOODWILL,manual
+C003966,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00995,West,2026-09-10,2026-09,49.99,GOODWILL,manual
+C003896,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A02105,West,2026-09-08,2026-09,49.99,GOODWILL,manual
+C003780,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01168,Central,2026-09-06,2026-09,49.99,GOODWILL,manual
+C005013,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00784,West,2026-09-29,2026-09,49.0,GOODWILL,manual
+C002125,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00940,East,2026-08-06,2026-08,49.0,GOODWILL,manual
+C001763,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00237,Central,2026-07-30,2026-07,49.0,GOODWILL,manual
+C001743,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A02192,Central,2026-07-30,2026-07,49.0,GOODWILL,manual
+C001556,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A02197,South,2026-07-27,2026-07,49.0,GOODWILL,manual
+C003162,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01897,West,2026-08-25,2026-08,49.0,GOODWILL,manual
+C004876,T07,"Goodwill, no ticket",Business,R015,Reese Kim,West,L2,A01392,South,2026-09-27,2026-09,46.25,GOODWILL,manual
+C002231,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A00918,South,2026-08-08,2026-08,45.0,GOODWILL,manual
+C001560,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01617,South,2026-07-27,2026-07,45.0,GOODWILL,manual
+C000755,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A02084,East,2026-07-13,2026-07,45.0,GOODWILL,manual
+C003119,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01540,West,2026-08-25,2026-08,45.0,GOODWILL,manual
+C000403,T07,"Goodwill, no ticket",Business,R045,Skyler Hayes,East,L2,A01248,Central,2026-07-08,2026-07,45.0,GOODWILL,manual
+C002774,T07,"Goodwill, no ticket",Business,R052,Hayden Price,Central,L1,A01630,South,2026-08-18,2026-08,38.16,GOODWILL,manual
+C004698,T07,"Goodwill, no ticket",Business,R029,Morgan Chen,Central,L2,A01726,Central,2026-09-24,2026-09,33.26,GOODWILL,manual
+C004567,T07,"Goodwill, no ticket",Business,R031,Morgan Garcia,Central,L1,A02069,Central,2026-09-22,2026-09,29.62,GOODWILL,manual
+C004453,T07,"Goodwill, no ticket",Business,R007,Casey Patel,East,L2,A01271,East,2026-09-19,2026-09,26.29,GOODWILL,manual
+C002636,T07,"Goodwill, no ticket",Business,R052,Hayden Price,Central,L1,A00085,West,2026-08-16,2026-08,26.11,GOODWILL,manual
+C000809,T07,"Goodwill, no ticket",Business,R060,Emerson Ellis,South,L3,A01042,East,2026-07-14,2026-07,23.9,GOODWILL,manual
+C000111,T07,"Goodwill, no ticket",Business,R042,Hayden Hayes,West,L1,A01099,Central,2026-07-02,2026-07,23.42,GOODWILL,manual
+C000701,T07,"Goodwill, no ticket",Business,R014,Sage Nguyen,East,L2,A00765,West,2026-07-12,2026-07,23.37,GOODWILL,manual
+C002528,T07,"Goodwill, no ticket",Business,R019,Parker Reed,East,L2,A00104,East,2026-08-14,2026-08,22.83,GOODWILL,manual
+C003879,T07,"Goodwill, no ticket",Business,R052,Hayden Price,Central,L1,A01835,Central,2026-09-08,2026-09,18.46,GOODWILL,manual
+C000074,T07,"Goodwill, no ticket",Business,R048,Sage Brooks,West,L3,A00341,West,2026-07-02,2026-07,18.27,GOODWILL,manual
+C004900,T07,"Goodwill, no ticket",Business,R002,Blake Wallace,South,L3,A00654,South,2026-09-28,2026-09,17.77,GOODWILL,manual
+C004872,T07,"Goodwill, no ticket",Business,R028,Quinn Garcia,Central,L1,A02174,Central,2026-09-27,2026-09,15.93,GOODWILL,manual
+C003171,T07,"Goodwill, no ticket",Business,R056,Sage Foster,South,L1,A00994,West,2026-08-25,2026-08,14.2,GOODWILL,manual
+C004207,T07,"Goodwill, no ticket",Business,R034,Parker Reed,East,L1,A00727,South,2026-09-14,2026-09,13.01,GOODWILL,manual
+C002616,T07,"Goodwill, no ticket",Business,R015,Reese Kim,West,L2,A00643,West,2026-08-16,2026-08,12.02,GOODWILL,manual
+C003658,T07,"Goodwill, no ticket",Business,R054,Riley Rivera,South,L2,A00745,South,2026-09-04,2026-09,11.51,GOODWILL,manual
+C005032,T09,Terminated rep still issuing,ITGC,R015,Reese Kim,West,L2,A01763,West,2026-09-30,2026-09,61.12,GOODWILL,manual
+C004876,T09,Terminated rep still issuing,ITGC,R015,Reese Kim,West,L2,A01392,South,2026-09-27,2026-09,46.25,GOODWILL,manual
+C003879,T09,Terminated rep still issuing,ITGC,R052,Hayden Price,Central,L1,A01835,Central,2026-09-08,2026-09,18.46,GOODWILL,manual
+C004562,T09,Terminated rep still issuing,ITGC,R015,Reese Kim,West,L2,A01820,West,2026-09-21,2026-09,51.87,GOODWILL,manual
+C004026,T09,Terminated rep still issuing,ITGC,R015,Reese Kim,West,L2,A00767,South,2026-09-11,2026-09,59.69,GOODWILL,manual
+C002798,T09,Terminated rep still issuing,ITGC,R052,Hayden Price,Central,L1,A01735,Central,2026-08-19,2026-08,85.96,GOODWILL,manual
+C002774,T09,Terminated rep still issuing,ITGC,R052,Hayden Price,Central,L1,A01630,South,2026-08-18,2026-08,38.16,GOODWILL,manual
+C002636,T09,Terminated rep still issuing,ITGC,R052,Hayden Price,Central,L1,A00085,West,2026-08-16,2026-08,26.11,GOODWILL,manual
+C002616,T09,Terminated rep still issuing,ITGC,R015,Reese Kim,West,L2,A00643,West,2026-08-16,2026-08,12.02,GOODWILL,manual
+C001277,T10,Self-approval (SoD),ITGC,R017,Blake Reed,Central,L4,A01293,East,2026-07-22,2026-07,1529.45,GOODWILL,manual
+C001858,T10,Self-approval (SoD),ITGC,R005,Reese Moreno,East,L3,A02113,East,2026-08-01,2026-08,892.02,GOODWILL,manual
+C000639,T10,Self-approval (SoD),ITGC,R059,Riley Hughes,East,L3,A01075,South,2026-07-11,2026-07,868.38,GOODWILL,manual
+C003041,T10,Self-approval (SoD),ITGC,R008,Morgan Wallace,South,L3,A00039,West,2026-08-23,2026-08,861.11,GOODWILL,manual
+C000176,T10,Self-approval (SoD),ITGC,R059,Riley Hughes,East,L3,A01322,West,2026-07-03,2026-07,841.17,GOODWILL,manual
+C000624,T10,Self-approval (SoD),ITGC,R005,Reese Moreno,East,L3,A01450,Central,2026-07-11,2026-07,696.79,GOODWILL,manual
+C004066,T10,Self-approval (SoD),ITGC,R033,Quinn Grant,West,L3,A01498,South,2026-09-11,2026-09,657.27,GOODWILL,manual
+C000780,T12,Auto-approval outside policy,AI model,R006,Cameron Ortiz,East,L2,A00287,Central,2026-07-14,2026-07,24.24,OUTAGE,auto
+C000828,T12,Auto-approval outside policy,AI model,R033,Quinn Grant,West,L3,A00311,East,2026-07-15,2026-07,33.78,PROMO_ADJ,auto
+C001181,T12,Auto-approval outside policy,AI model,R058,Emerson Hayes,West,L1,A01882,East,2026-07-20,2026-07,76.61,OUTAGE,auto
+C001722,T12,Auto-approval outside policy,AI model,R055,Blake Kim,Central,L1,A00670,South,2026-07-30,2026-07,14.64,GOODWILL,auto
+C002168,T12,Auto-approval outside policy,AI model,R023,Rowan Hayes,Central,L1,A02125,Central,2026-08-07,2026-08,146.55,DEVICE_RETURN,auto
+C002444,T12,Auto-approval outside policy,AI model,R028,Quinn Garcia,Central,L1,A00294,West,2026-08-13,2026-08,112.38,GOODWILL,auto
+C002932,T12,Auto-approval outside policy,AI model,R033,Quinn Grant,West,L3,A01940,East,2026-08-21,2026-08,22.3,OUTAGE,auto
+C004409,T12,Auto-approval outside policy,AI model,R037,Rowan Shah,South,L1,A00257,East,2026-09-18,2026-09,155.3,PROMO_ADJ,auto
