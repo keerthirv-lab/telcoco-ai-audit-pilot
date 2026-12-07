@@ -92,15 +92,15 @@ This guide explains every step of the TelcoCo billing-credits audit pilot. For e
 | **Who** | **Auditor** (Excel, filters/XLOOKUP) |
 | **Real life** | Same: pick exceptions, inspect source evidence (tickets, approvals, HR records) and document the conclusion |
 
-### Step 4 – Investigation agent (AI triage of exceptions)
+### Step 4 – Investigation agent (tool-using AI agent)
 | | |
 |---|---|
-| **What** | Gemini reads each flagged credit's justification and decides Supported / Partially / Unsupported, rates the risk and drafts a finding (condition, criteria, cause, effect, recommendation) |
-| **Why** | Reading hundreds of free-text justifications is slow manual work, and a bot can't judge text |
-| **Who** | **AI** drafts; the **auditor** approves or overrides each conclusion |
-| **Controls over the AI** | Blind review first; temperature 0; the same items run twice for consistency; exact-quote check against the source; every prompt and response logged; API key in Secrets; no database access |
-| **Pilot** | 20 sample exceptions, free Gemini API (it can be blocked by "high demand" errors, which is a real availability risk) |
-| **Real life** | An enterprise LLM approved by AI governance, with data-privacy review (customer data!), production access controls and logging to the workpaper system |
+| **What** | The agent gets **only a credit ID** and the test that flagged it. It decides which read-only lookups to run (credit, rep, account, related credits, ticket), checks whether the ticket really supports the credit, then concludes: supported or not, the risk, a draft finding and a follow-up email to the supervisor. |
+| **Why an agent here (and not in planning)** | Each exception needs **different evidence**, gathered across systems, for many items. A credit with a ticket needs a ticket check; a split needs related credits; a terminated rep needs the HR record. Planning was one step (documents in, draft out), so an AI assistant was enough there. |
+| **Who** | The **AI agent** gathers evidence and drafts; the **auditor** approves or overrides each conclusion |
+| **Controls over the agent** | Blind review first; read-only tools; at most 8 tool calls per credit; temperature 0; a consistency re-run; every tool call logged; checks that quotes, evidence and ticket IDs match the source; API key in Secrets |
+| **Status** | Built and tested with a simulated model. The live Gemini run is pending: the free tier was blocked by "high demand" (503) and quota (429) errors, which is a real availability risk for AI tools. |
+| **Real life** | An enterprise model approved by AI governance, connectors to real systems, data-privacy review for customer data, and logging into the workpaper system |
 
 ### Step 5 – Reporting and governance
 | | |
@@ -128,5 +128,51 @@ This guide explains every step of the TelcoCo billing-credits audit pilot. For e
 
 ---
 
-## 5. One-line summary
+## 5. How an AI agent is built
+
+Gemini Flash is only the **model** (the brain). The **agent** is what we built around it:
+
+| Part | What it is | In this pilot |
+|---|---|---|
+| Model | The AI that reads and decides | Gemini Flash (off the shelf; nobody builds this themselves) |
+| Instructions | Role, rules and how to work | Agent prompt v2: act as an audit investigator, apply POL-CC-014, start with the credit, verify the ticket (`docs/07_investigation_agent_prompt.md`) |
+| Tools | Functions the agent may call, each with a description | `get_credit`, `get_rep`, `get_account`, `get_related_credits`, `get_ticket`, all read-only |
+| Loop | The model asks for a tool, the code runs it, the result goes back, repeat | `investigate()` in `notebook/02_investigation_agent.ipynb` |
+| Output and controls | A fixed answer format plus guardrails | JSON conclusion + finding + email; max 8 calls; logging; consistency and evidence checks |
+
+The AI never touches the data directly. It **asks** for lookups, and the code decides what it is allowed to run, which is why read-only tools are a control.
+
+**Pilot vs. production agent**
+
+| Part | Pilot | Production |
+|---|---|---|
+| Model | Free API key | Enterprise access (Vertex AI / Azure OpenAI) with a data-privacy agreement |
+| Tools | Python lookups on CSV files | Connectors to the data warehouse, ServiceNow and Workday via APIs (often MCP, a common standard for agent tools) |
+| Loop | Hand-written | A framework (Google ADK, LangGraph, Copilot Studio) |
+| Runs | Colab, by hand | A company server, on a schedule or on demand |
+| Access | Read-only by design | A least-privilege service account, approved by security |
+| Testing | Answer key, blind review, run twice | An evaluation set, re-tested before every prompt or model change |
+| Monitoring | Log file | Dashboards: accuracy, override rate, cost, errors and drift |
+| Human review | Excel | A review step in the audit tool |
+
+**Why production is more complex:** messy real data, system integrations and access approvals, privacy reviews for customer data (CPNI), reliability across thousands of cases, governance (owner, model risk review, change control on prompts) and getting auditors to adopt it. The core design (what evidence, which rules, which controls, human review) does not change.
+
+---
+
+## 6. Internal Audit's role in a real AI build
+
+An auditor isn't expected to engineer production agents; data and AI teams do that. Internal Audit's role, and what this pilot shows for each:
+
+| Role | What it means | What we did in this pilot |
+|---|---|---|
+| **1. Design the use case** | The audit logic: what evidence proves a credit is valid, which policy rules apply, which controls the agent needs | Chose exception triage as the agent use case (and assistants for planning). Defined the 5 evidence lookups an auditor would check. Wrote the policy rules (POL-CC-014) into the instructions. Set the controls: read-only tools, max 8 calls, logging, human override. Planted realistic ticket problems (wrong account, lower approved amount, no credit due) to see whether the agent catches them. |
+| **2. Test and validate against auditor judgment** | Don't trust AI or automation output until it's checked against independent work | 21 SQL tests reconciled to the answer key. 6 of 6 exceptions reperformed against source data (one suspected false positive confirmed as real). Copilot narrative scored 12 of 15 planted issues, with 0 invented. 19-item review log on the Copilot planning output. Blind review of 20 exceptions before the agent runs. Agent checks: consistency re-run, quote, evidence and ticket-ID checks. |
+| **3. Govern it** | Owner, purpose, limits, monitoring and what happens when the AI is wrong (NIST AI RMF: Govern, Map, Measure, Manage) | Versioned prompts with a change history (v1 → v2, with the reason). API key in Secrets, not in the code. Full prompt and tool-call log for reperformance. Every AI-assisted part disclosed in the README. Fictional data only, so no customer PII. *Planned in Step 5:* NIST AI RMF one-pager, Part A (our own AI use). |
+| **4. Audit other teams' AI** | Test whether the business's AI and models are controlled | Audited TelcoCo's credit auto-approval model: T12 (auto-approvals outside policy, 8 credits), T13 (a threshold change with no ticket or approver), T12b (193 credits, $4,891.75, approved only because of that unapproved change), T12c (approval rates by region, checked for possible bias). *Planned in Step 5:* NIST AI RMF Part B and an escalation memo (what goes to model risk specialists). |
+
+**Interview line:** *"The pilot proves the audit design and controls. Production complexity is in the integrations, data quality and monitoring. I'd partner with the data and AI team on that, and own the audit logic, validation and governance."*
+
+---
+
+## 7. One-line summary
 **Automation tests everything, AI speeds up the judgment and writing, and the auditor stays accountable for every conclusion.**
