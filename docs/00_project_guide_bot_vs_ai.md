@@ -170,7 +170,7 @@ An auditor isn't expected to engineer production agents; data and AI teams do th
 | **3. Govern it** | Owner, purpose, limits, monitoring and what happens when the AI is wrong (NIST AI RMF: Govern, Map, Measure, Manage) | Versioned prompts with a change history (v1 → v2, with the reason). API key in Secrets, not in the code. Full prompt and tool-call log for reperformance. Every AI-assisted part disclosed in the README. Fictional data only, so no customer PII. *Planned in Step 5:* NIST AI RMF one-pager, Part A (our own AI use). |
 | **4. Audit other teams' AI** | Test whether the business's AI and models are controlled | Audited TelcoCo's credit auto-approval model: T12 (auto-approvals outside policy, 8 credits), T13 (a threshold change with no ticket or approver), T12b (193 credits, $4,891.75, approved only because of that unapproved change), T12c (approval rates by region, checked for possible bias). *Planned in Step 5:* NIST AI RMF Part B and an escalation memo (what goes to model risk specialists). |
 
-**Interview line:** *"The pilot proves the audit design and controls. Production complexity is in the integrations, data quality and monitoring. I'd partner with the data and AI team on that, and own the audit logic, validation and governance."*
+**In short:** the pilot proves the audit design and controls. Production complexity is in the integrations, data quality and monitoring; Internal Audit partners with the data and AI team on that, and owns the audit logic, validation and governance.
 
 ---
 
