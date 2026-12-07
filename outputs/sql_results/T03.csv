@@ -1,0 +1,13 @@
+credit_id,rep_id,account_id,amount,account_address,rep_address,account_phone,rep_phone
+C001455,R009,A00120,134.81,"7105 Walnut Rd, Fairmont","7105 Walnut Rd, Fairmont",555-393-9754,555-951-5407
+C001783,R009,A00120,176.52,"7105 Walnut Rd, Fairmont","7105 Walnut Rd, Fairmont",555-393-9754,555-951-5407
+C003123,R009,A00877,207.45,"5063 River Rd, Fairmont","7105 Walnut Rd, Fairmont",555-951-5407,555-951-5407
+C003263,R009,A00877,153.7,"5063 River Rd, Fairmont","7105 Walnut Rd, Fairmont",555-951-5407,555-951-5407
+C004666,R009,A00120,138.85,"7105 Walnut Rd, Fairmont","7105 Walnut Rd, Fairmont",555-393-9754,555-951-5407
+C004885,R009,A00877,194.88,"5063 River Rd, Fairmont","7105 Walnut Rd, Fairmont",555-951-5407,555-951-5407
+C001854,R033,A01544,261.87,"5847 Oak Ct, Westbury","5847 Oak Ct, Westbury",555-469-5477,555-832-8155
+C002859,R033,A01544,437.32,"5847 Oak Ct, Westbury","5847 Oak Ct, Westbury",555-469-5477,555-832-8155
+C003548,R033,A01544,452.24,"5847 Oak Ct, Westbury","5847 Oak Ct, Westbury",555-469-5477,555-832-8155
+C002396,R058,A02010,67.71,"9083 Forest St, Westbury","3449 Mill Rd, Westbury",555-763-6414,555-763-6414
+C002434,R058,A02010,79.12,"9083 Forest St, Westbury","3449 Mill Rd, Westbury",555-763-6414,555-763-6414
+C002720,R058,A02010,89.72,"9083 Forest St, Westbury","3449 Mill Rd, Westbury",555-763-6414,555-763-6414

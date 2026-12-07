@@ -1,0 +1,9 @@
+credit_id,rep_id,credit_date,amount,model_score,threshold_in_effect,auto_amount_cap,change_id,breach
+C000780,R006,2026-07-14,24.24,0.47,0.8,50,MC001,Score below threshold
+C000828,R033,2026-07-15,33.78,0.68,0.8,50,MC001,Score below threshold
+C001181,R058,2026-07-20,76.61,0.94,0.8,50,MC001,Above $ cap
+C001722,R055,2026-07-30,14.64,0.6,0.8,50,MC001,Score below threshold
+C002168,R023,2026-08-07,146.55,0.85,0.8,50,MC001,Above $ cap
+C002444,R028,2026-08-13,112.38,0.83,0.8,50,MC001,Above $ cap
+C002932,R033,2026-08-21,22.3,0.44,0.7,50,MC002,Score below threshold
+C004409,R037,2026-09-18,155.3,0.94,0.8,50,MC003,Above $ cap
