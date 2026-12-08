@@ -24,16 +24,16 @@ AI output is treated like any other unreviewed evidence: nothing is relied on un
 | Planning: RCM, audit program (Copilot) | 19-item human review log; RCM corrected (`docs/02_planning_agent_prompt.md`) |
 | Process narrative from source documents (Copilot) | Scored against 15 planted issues: 12 caught, 0 invented (`outputs/06_narrative_agent_scorecard.md`) |
 | Test SQL (T01–T13, V1–V5) drafted with an AI assistant from the audit program | Query logic reviewed, results reconciled to known exceptions, 6 exceptions reperformed against source data (6/6 confirmed) (`docs/05_exception_reperformance_workpaper.md`) |
-| Investigation agent (tool-using LLM, gpt-oss-120b via Groq) on 20 flagged credits | Auditor blind review first; agent graded against a planted answer key; automated checks on quotes/evidence; every conclusion approved or overridden by the auditor (`outputs/09_agent_review_vs_blind_vs_key.xlsx`) |
+| Investigation agent (tool-using LLM, gpt-oss-120b via Groq) on 20 flagged credits | Auditor blind review first; agent graded against a planted answer key; automated checks on quotes/evidence; every conclusion approved or overridden by the auditor (`outputs/09_agent_results_auditor_disposition.xlsx`) |
 
 Test execution itself is deterministic SQL (no AI), so every run is repeatable. Plain-English explanation of key tests: `docs/06_sql_tests_explained.md`.
 
 ## Repository
 - `data/` – fictional source data (CSV)
 - `sql/` – data validation and audit test queries
-- `notebook/` – investigation agent (Colab)
-- `outputs/` – RCM, audit program, findings, memos
-- `docs/` – process narrative, governance one-pager
+- `notebook/` – Colab notebooks: run all SQL tests, investigation agent
+- `outputs/` – RCM, audit program, test results, exception reperformance, agent run log (`agent_run_v2/`), auditor disposition of agent results, dashboard data (`dashboard/`)
+- `docs/` – process narrative, prompts, SQL test explanations, dashboard spec, NIST AI RMF one-pager
 - `screenshots/` – dashboard images
 
 ## Results
