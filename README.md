@@ -13,7 +13,7 @@ End-to-end, risk-based operational audit (IIA Global Internal Audit Standards) u
 | Planning | Process narrative → risks, RCM, audit program, scope memo | Microsoft Copilot |
 | Data validation | Completeness & accuracy reconciliation, sample re-performance | BigQuery SQL |
 | Testing | Business, ITGC (access/SOD/UAR) and automated-decision tests on all 5,074 credits | BigQuery SQL |
-| Investigation | LLM agent reviews justifications, drafts findings, human-in-the-loop review | Python, Gemini API |
+| Investigation | LLM agent reviews justifications, drafts findings, human-in-the-loop review | Python, Gemini API; Groq (open models) as second model |
 | Reporting | Dashboard, quantified leakage, executive memo, NIST AI RMF governance | Qlik Cloud, NIST AI RMF |
 
 ## How AI was used and validated
