@@ -32,7 +32,7 @@ This guide explains every step of the TelcoCo billing-credits audit pilot. For e
 | **Microsoft Copilot** | Planning (risk and control matrix, audit program), narrative from documents | Common enterprise AI assistant, included in Microsoft 365 | Copilot inside the company's tenant (data stays in the company) |
 | **Gemini API** | Investigation agent: judging justification text, drafting findings | Free API key, structured JSON output, temperature control | An approved enterprise LLM (Gemini/Vertex, Azure OpenAI) with AI governance sign-off |
 | **Excel** | Reperformance workpaper, blind review, review logs | The standard auditor tool: filters and XLOOKUP | Same, or GRC tools (AuditBoard, ServiceNow IRM, Archer) |
-| **Qlik Cloud** | Dashboard for management | Free trial, a common BI tool for audit dashboards | Qlik / Power BI / Tableau connected to live data |
+| **Looker Studio** | Dashboard for management | Free with a Google account (Qlik's trial needs a business email) | Qlik / Power BI / Tableau / Looker connected to live data |
 | **GitHub** | Version control and audit trail for all queries, prompts and outputs | Shows exactly what was run, and when | Audit workpaper system plus a code repository for analytics scripts |
 | **NIST AI RMF** | Governing our own AI use; auditing the company's auto-approval model | US standard framework for AI risk | Same, plus company AI policy, model risk management (SR 11-7 in banking) and the IIA AI Auditing Framework |
 
@@ -105,7 +105,7 @@ This guide explains every step of the TelcoCo billing-credits audit pilot. For e
 ### Step 5 – Reporting and governance
 | | |
 |---|---|
-| **What** | Qlik dashboard, dollar-quantified business memo, NIST AI RMF one-pager (our AI use + the company's auto-approval model), escalation memo, pilot-to-production note |
+| **What** | Looker Studio dashboard, dollar-quantified business memo, NIST AI RMF one-pager (our AI use + the company's auto-approval model), escalation memo, pilot-to-production note |
 | **Why** | Findings only matter if management understands the risk, the cost and who fixes it |
 | **Who** | **Bot / BI** builds the charts; **AI** drafts the memos; the **auditor** edits and owns the conclusions |
 | **Pilot** | 174 flagged credits = $31,112 (13.5% of credit dollars), about $124K a year |

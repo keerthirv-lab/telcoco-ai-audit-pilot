@@ -14,7 +14,7 @@ End-to-end, risk-based operational audit (IIA Global Internal Audit Standards) u
 | Data validation | Completeness & accuracy reconciliation, sample re-performance | BigQuery SQL |
 | Testing | Business, ITGC (access/SOD/UAR) and automated-decision tests on all 5,074 credits | BigQuery SQL |
 | Investigation | LLM agent reviews justifications, drafts findings, human-in-the-loop review | Python, Gemini API; Groq (open models) as second model |
-| Reporting | Dashboard, quantified leakage, executive memo, NIST AI RMF governance | Qlik Cloud, NIST AI RMF |
+| Reporting | Dashboard, quantified leakage | Looker Studio |
 
 ## How AI was used and validated
 AI output is treated like any other unreviewed evidence: nothing is relied on until the auditor checks it.
@@ -51,5 +51,11 @@ Test execution itself is deterministic SQL (no AI), so every run is repeatable. 
 | Auditor decisions | 11 approved, 9 overridden (all risk ratings lowered) |
 
 **What the review found:** the agent was strong at gathering and matching evidence but rated 18 of 20 credits High. It misapplied two policy rules: it cited a missing approver on 10 credits that were within the rep's own limit, and a low model score on 7 manually approved credits (the score rule applies only to auto-approval). Final risk after review: High 9, Medium 8, Low 3. Next prompt version will state both rules explicitly; the final risk call stays with the auditor.
+
+**Dashboard (Looker Studio):**
+
+![Dashboard](screenshots/looker_studio_overview.png)
+
+Bars by test add up to more than the flagged total because one credit can fail several tests; the scorecards count each credit once.
 
 _All data is fictional._
