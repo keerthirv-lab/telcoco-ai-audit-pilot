@@ -1,6 +1,29 @@
 # Qlik Cloud Dashboard – Specification
 
-**Data files** (`outputs/qlik/`):
+## Fast build (about 30–40 minutes, one sheet)
+**Use these two files** (`outputs/qlik/`). They share only `credit_id`, so Qlik links them correctly (no synthetic keys):
+- `qlik_credits.csv`: all 5,074 credits, one row each, with `amount`, `rep_name`, `rep_region`, `month`, `flagged` (Yes/No)
+- `qlik_tests.csv`: one row per credit per failed test (`test_id`, `test_name`, `category`), 223 rows
+
+Reconciled totals: 5,074 credits, $229,608.28; flagged 174 credits, $31,111.65 (13.5%).
+
+| # | Object | Chart | Dimension | Measure |
+|---|---|---|---|---|
+| 1 | Credits tested | KPI | – | `Count(DISTINCT credit_id)` |
+| 2 | Flagged credits | KPI | – | `Count({<flagged={'Yes'}>} DISTINCT credit_id)` |
+| 3 | Flagged $ | KPI | – | `Sum({<flagged={'Yes'}>} amount)` |
+| 4 | % of credit $ flagged | KPI | – | `Sum({<flagged={'Yes'}>} amount) / Sum(amount)` (number format: %) |
+| 5 | Flagged $ by test | Bar, horizontal, sort by measure | `test_name` | `Sum(amount)` |
+| 6 | Flagged $ by region | Bar | `rep_region` | `Sum({<flagged={'Yes'}>} amount)` |
+| 7 | Filters | Filter pane | `category`, `test_name`, `rep_region`, `month` | – |
+
+Screenshot: `screenshots/qlik_overview.png`. The fuller two-sheet design below is optional.
+
+---
+
+## Full design (optional)
+
+**Original data files** (`outputs/qlik/`; for Qlik use the two files in Fast build above, because these two share several column names):
 - `exceptions.csv`: one row per credit per failed test. There are 223 rows covering 174 unique credits, because one credit can fail several tests.
 - `all_credits.csv`: all 5,074 credits, with `flagged` = Yes/No (the population view).
 
