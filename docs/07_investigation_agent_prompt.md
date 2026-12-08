@@ -1,6 +1,6 @@
 # Investigation Agent – Prompts
 
-**Prompt version:** v2 | **Date:** 2026-12-07 | **Model:** Gemini (Flash), temperature 0
+**Prompt version:** v3 | **Date:** 2026-12-08 | **Model:** gpt-oss-120b via Groq (`notebook/03`), temperature 0; also runs with Gemini (`notebook/02`)
 **Used by:** `notebook/02_investigation_agent.ipynb`. The notebook reads the text between the markers below.
 
 **What the agent gets:** only the credit ID and which SQL tests flagged it. It must gather all other evidence itself, using read-only lookup tools:
@@ -51,6 +51,12 @@ HOW TO INVESTIGATE:
 3. Use at most 8 tool calls. Do not call the same tool with the same input twice.
 4. Do not assume facts you have not looked up. If a lookup returns "not found", treat it as missing evidence.
 5. When you have enough evidence, stop calling tools and summarize what you found in plain text.
+
+APPLYING THE RULES CORRECTLY:
+- An approver is required only when the amount is ABOVE the rep's own approval limit (3.5, 3.6). A manual credit within the rep's limit needs no approver, so a blank approver_id on such a credit is NOT an exception.
+- The model score and threshold (3.8) apply ONLY when approval_type is "auto". Ignore model_score for manual credits.
+- Cite the policy number that matches the issue. A credit issued by a terminated rep is an access-control failure (access not removed), not a related-party issue (3.3).
+- Rate risk on both the evidence and the control failure. A credit whose amount is fully supported by a valid ticket, with only a control failure, is usually Medium (Low if the amount is small). Reserve High for unsupported or partly supported credits of meaningful amount, or for related-party, self-approval, terminated-rep, split-credit or re-issue patterns.
 <!-- AGENT PROMPT END -->
 
 <!-- FINAL PROMPT START -->
@@ -73,3 +79,4 @@ Now give your final conclusion as JSON. Rules:
 |---|---|---|---|
 | v1 | 2026-12-07 | Single prompt per credit with all fields given | First version (never completed: Gemini 503 errors) |
 | v2 | 2026-12-07 | Tool-using agent: gets only the credit ID and gathers its own evidence with 5 read-only tools, adds ticket verification and a follow-up email | v1 was a fixed workflow, not an agent. Ticket contents can contradict the justification, so the agent has to check them. |
+| v3 | 2026-12-08 | Added "Applying the rules correctly": approver needed only above the rep's limit; model score only for auto-approvals; correct policy citations; risk calibration by evidence and amount | v2 run (20 credits, gpt-oss-120b): ticket conclusions 20/20 correct, but 18/20 rated High; misapplied the approver rule on 10 credits and the model-score rule on 7; auditor overrode 9 risk ratings (`outputs/09`) |
