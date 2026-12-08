@@ -14,7 +14,7 @@ End-to-end, risk-based operational audit (IIA Global Internal Audit Standards) u
 | Data validation | Completeness & accuracy reconciliation, sample re-performance | BigQuery SQL |
 | Testing | Business, ITGC (access/SOD/UAR) and automated-decision tests on all 5,074 credits | BigQuery SQL |
 | Investigation | LLM agent reviews justifications, drafts findings, human-in-the-loop review | Python, Gemini API; Groq (open models) as second model |
-| Reporting | Dashboard, quantified leakage | Looker Studio |
+| Reporting | Dashboard, quantified leakage, NIST AI RMF governance | Looker Studio, NIST AI RMF |
 
 ## How AI was used and validated
 AI output is treated like any other unreviewed evidence: nothing is relied on until the auditor checks it.
@@ -57,5 +57,7 @@ Test execution itself is deterministic SQL (no AI), so every run is repeatable. 
 ![Dashboard](screenshots/looker_studio_overview.png)
 
 Bars by test add up to more than the flagged total because one credit can fail several tests; the scorecards count each credit once.
+
+**AI governance (NIST AI RMF):** `docs/09_nist_ai_rmf_one_pager.md`. Part A covers our own AI use, and Part B covers the company's auto-approval model (an unapproved threshold change; 193 credits, $4,891.75).
 
 _All data is fictional._
