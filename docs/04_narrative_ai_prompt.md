@@ -1,4 +1,4 @@
-# Narrative Agent – Prompt Log (Documents → Process Narrative)
+# Narrative AI (Copilot) – Prompt Log (Documents → Process Narrative)
 
 **Tool:** Microsoft Copilot  |  **Prompt version:** v3  |  **Date:** 2026-12-06
 **Inputs (fictional):**

@@ -1,4 +1,4 @@
-# Planning Agent – Prompt Log
+# Planning AI (Copilot) – Prompt Log
 
 **Tool:** Microsoft Copilot (copilot.microsoft.com)
 **Prompt version:** v1

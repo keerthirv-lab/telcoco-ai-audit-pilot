@@ -1,4 +1,4 @@
-# Planning Agent – Raw AI Output (unedited)
+# Planning AI (Copilot) – Raw AI Output (unedited)
 
 **Prompt:** `docs/02_planning_ai_prompt.md` (v1)  |  **Date:** 2026-12-06
 **Note:** This is the AI's output exactly as produced. It has NOT been reviewed. See `03_RCM_and_audit_program.md` for the reviewed and corrected version.

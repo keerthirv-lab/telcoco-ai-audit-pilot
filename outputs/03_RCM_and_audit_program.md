@@ -1,6 +1,6 @@
 # Reviewed Planning Workpaper – Risks, RCM, Audit Program & Scope (TelcoCo, fictional)
 
-**Prepared by:** AI planning agent (Microsoft Copilot, prompts v1–v2), **reviewed and corrected by auditor**
+**Prepared by:** AI assistant (Microsoft Copilot, prompts v1–v2), **reviewed and corrected by auditor**
 **Date:** 2026-12-06  |  **Raw AI output:** [`02_planning_ai_raw_output.md`](02_planning_ai_raw_output.md)  |  **Review log:** [`docs/02_planning_ai_prompt.md`](../docs/02_planning_ai_prompt.md)
 
 > Items marked **ASSUMPTION** are not stated in the process narrative and must be confirmed in the walkthrough with the process owner.

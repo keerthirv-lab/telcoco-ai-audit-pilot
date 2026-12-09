@@ -2,6 +2,12 @@
 
 > **All data in this repository is fictional.** "TelcoCo" is a made-up company. No real customers, employees, or company data are used.
 
+## At a glance
+- **Full-population testing:** 21 SQL queries (16 audit tests, 5 data-validation checks) on all **5,074** credits in Q3. **174 credits flagged, $31,111.65** (13.5% of credit dollars, about $124K a year).
+- **Tool-using AI agent:** investigated 20 flagged credits with 5 read-only lookup tools. Its ticket conclusions matched the answer key on **20 of 20**.
+- **Human in the loop:** the auditor approved 11 and overrode 9 of the agent's conclusions. Prompt v3, rewritten from that review, raised agreement with the auditor's final risk rating from **11 to 16 of 20** and cut rule errors from **18 to 1**.
+- **Reporting and governance:** 3 draft audit observations, a Looker Studio dashboard, and a NIST AI RMF one-pager.
+
 ## Problem
 Billing credits and adjustments are a common revenue-leakage and fraud risk in telecom: unauthorized credits, reps crediting their own or related accounts, and credits split to stay under approval limits. TelcoCo also uses an automated model that auto-approves small credits.
 
@@ -54,27 +60,27 @@ AI output is treated like any other unreviewed evidence: nothing is relied on un
 
 | AI-assisted work | How it was validated |
 |---|---|
-| Planning: RCM, audit program (Copilot) | 19-item human review log; RCM corrected (`docs/02_planning_ai_prompt.md`) |
-| Process narrative from source documents (Copilot) | Scored against 15 planted issues: 12 caught, 0 invented (`outputs/06_narrative_ai_scorecard.md`) |
-| Test SQL (T01–T13, V1–V5) drafted with an AI assistant from the audit program | Query logic reviewed, results reconciled to known exceptions, 6 exceptions reperformed against source data (6/6 confirmed) (`docs/05_exception_reperformance_workpaper.md`) |
-| Investigation agent (tool-using LLM, gpt-oss-120b via Groq) on 20 flagged credits | Auditor blind review first (drafted with AI assistance, reviewed by the auditor); agent graded against a planted answer key; automated checks on quotes/evidence; every conclusion approved or overridden by the auditor (`outputs/09_agent_results_auditor_disposition.xlsx`); prompt revised (v3) from the review and re-run |
+| Planning: RCM, audit program (Copilot) | 19-item human review log; RCM corrected ([`docs/02_planning_ai_prompt.md`](docs/02_planning_ai_prompt.md)) |
+| Process narrative from source documents (Copilot) | Scored against 15 planted issues: 12 caught, 0 invented ([`outputs/06_narrative_ai_scorecard.md`](outputs/06_narrative_ai_scorecard.md)) |
+| Test SQL (T01–T13, V1–V5) drafted with an AI assistant from the audit program | Query logic reviewed, results reconciled to known exceptions, 6 exceptions reperformed against source data (6/6 confirmed) ([`docs/05_exception_reperformance_workpaper.md`](docs/05_exception_reperformance_workpaper.md)) |
+| Investigation agent (tool-using LLM, gpt-oss-120b via Groq) on 20 flagged credits | Auditor blind review first (drafted with AI assistance, reviewed by the auditor); agent graded against a planted answer key; automated checks on quotes/evidence; every conclusion approved or overridden by the auditor ([`outputs/09_agent_results_auditor_disposition.xlsx`](outputs/09_agent_results_auditor_disposition.xlsx)); prompt revised (v3) from the review and re-run |
 
-Test execution itself is deterministic SQL (no AI), so every run is repeatable. Plain-English explanation of key tests: `docs/06_sql_tests_explained.md`.
+Test execution itself is deterministic SQL (no AI), so every run is repeatable. Plain-English explanation of key tests: [`docs/06_sql_tests_explained.md`](docs/06_sql_tests_explained.md).
 
 ## Repository
-- `data/` – fictional source data (CSV)
-- `sql/` – data validation and audit test queries
-- `notebook/` – Colab notebooks: run all SQL tests (`01`), investigation agent (`03`, Groq; `02` is the same agent for the Gemini API)
-- `outputs/` – RCM, audit program, test results, exception reperformance, agent run logs (`agent_run_v2/`, `agent_run_v3/`), auditor disposition of agent results, dashboard data (`dashboard/`)
-- `docs/` – process narrative, prompts, SQL test explanations, dashboard spec, NIST AI RMF one-pager, draft audit observations
-- `screenshots/` – dashboard images
+- [`data/`](data/) – fictional source data (CSV); column definitions in the [data dictionary](data/README.md)
+- [`sql/`](sql/) – data validation and audit test queries
+- [`notebook/`](notebook/) – Colab notebooks: run all SQL tests (`01`), investigation agent (`03`, Groq; `02` is the same agent for the Gemini API)
+- [`outputs/`](outputs/) – [workpaper index](outputs/README.md); RCM, audit program, test results, exception reperformance, agent run logs ([`agent_run_v2/`](outputs/agent_run_v2/), [`agent_run_v3/`](outputs/agent_run_v3/)), auditor disposition of agent results, dashboard data ([`dashboard/`](outputs/dashboard/))
+- [`docs/`](docs/) – process narrative, prompts, SQL test explanations, dashboard spec, NIST AI RMF one-pager, draft audit observations
+- [`screenshots/`](screenshots/) – dashboard images
 
 ## How to run
-1. **SQL tests:** load the CSVs in `data/` into a BigQuery dataset named `telcoco_audit`, open `notebook/01_run_all_audit_tests.ipynb` in Google Colab, set your project ID and run all cells.
-2. **Investigation agent:** open `notebook/03_investigation_agent_groq.ipynb` in Colab, add a free Groq API key as the Colab Secret `GROQ_API_KEY`, and select Runtime → Run all. The notebook reads the data and the prompt (`docs/07`) from this repository and downloads the results as a zip.
+1. **SQL tests:** load the CSVs in [`data/`](data/) into a BigQuery dataset named `telcoco_audit`, open [`notebook/01_run_all_audit_tests.ipynb`](notebook/01_run_all_audit_tests.ipynb) in Google Colab, set your project ID and run all cells.
+2. **Investigation agent:** open [`notebook/03_investigation_agent_groq.ipynb`](notebook/03_investigation_agent_groq.ipynb) in Colab, add a free Groq API key as the Colab Secret `GROQ_API_KEY`, and select Runtime → Run all. The notebook reads the data and the prompt ([`docs/07_investigation_agent_prompt.md`](docs/07_investigation_agent_prompt.md)) from this repository and downloads the results as a zip.
 
 ## Results
-**Testing (SQL, full population of 5,074 credits):** 174 unique credits flagged, **$31,111.65 (13.5% of credit dollars)**, ≈ $124K a year if the quarter is typical. Largest drivers: GOODWILL credits with no ticket (116, $19,867.63), over-limit credits with no approval (15, $7,554.81), self-approval (7, $6,346.19), and an unapproved auto-approval threshold change (193 credits, $4,891.75). Details: `outputs/07_test_results_summary.md`.
+**Testing (SQL, full population of 5,074 credits):** 174 unique credits flagged, **$31,111.65 (13.5% of credit dollars)**, ≈ $124K a year if the quarter is typical. Largest drivers: GOODWILL credits with no ticket (116, $19,867.63), over-limit credits with no approval (15, $7,554.81), self-approval (7, $6,346.19), and an unapproved auto-approval threshold change (193 credits, $4,891.75). Details: [`outputs/07_test_results_summary.md`](outputs/07_test_results_summary.md).
 
 **Investigation agent (20 flagged credits):**
 
@@ -93,9 +99,9 @@ Test execution itself is deterministic SQL (no AI), so every run is repeatable. 
 
 **What the review found (v2):** the agent was strong at gathering and matching evidence but rated 18 of 20 credits High. It misapplied two policy rules: it cited a missing approver on 10 credits that were within the rep's own limit, and a low model score on 7 manually approved credits (the score rule applies only to auto-approval). Final risk after review: High 9, Medium 8, Low 3.
 
-**Prompt v3 (rules stated explicitly):** agreement with the auditor's final risk rose from 11 to 16 of 20, and rule-misapplication errors fell from 18 to 1. Remaining differences: 3 small credits (under $35) the agent rated Medium and the auditor rated Low, and 1 auto-approved credit the agent rated Low that the auditor rated Medium as part of the systemic threshold issue. Human review also caught a new issue: on 3 credits the agent changed its justification label, and on one (C004952) the label contradicted its own reasoning. Conclusion: the agent is reliable for evidence gathering; the justification and risk call stay with the auditor. Run output: `outputs/agent_run_v3/`.
+**Prompt v3 (rules stated explicitly):** agreement with the auditor's final risk rose from 11 to 16 of 20, and rule-misapplication errors fell from 18 to 1. Remaining differences: 3 small credits (under $35) the agent rated Medium and the auditor rated Low, and 1 auto-approved credit the agent rated Low that the auditor rated Medium as part of the systemic threshold issue. Human review also caught a new issue: on 3 credits the agent changed its justification label, and on one (C004952) the label contradicted its own reasoning. Conclusion: the agent is reliable for evidence gathering; the justification and risk call stay with the auditor. Run output: [`outputs/agent_run_v3/`](outputs/agent_run_v3/).
 
-**Draft audit observations:** three observations in condition / criteria / cause / risk / recommendation format, for engagement lead review: `docs/10_audit_observations_draft.md`.
+**Draft audit observations:** three observations in condition / criteria / cause / risk / recommendation format, for engagement lead review: [`docs/10_audit_observations_draft.md`](docs/10_audit_observations_draft.md).
 
 **Dashboard (Looker Studio):**
 
@@ -103,6 +109,16 @@ Test execution itself is deterministic SQL (no AI), so every run is repeatable. 
 
 Bars by test add up to more than the flagged total because one credit can fail several tests; the scorecards count each credit once.
 
-**AI governance (NIST AI RMF):** `docs/09_nist_ai_rmf_one_pager.md`. Part A covers our own AI use, and Part B covers the company's auto-approval model (an unapproved threshold change; 193 credits, $4,891.75).
+**AI governance (NIST AI RMF):** [`docs/09_nist_ai_rmf_one_pager.md`](docs/09_nist_ai_rmf_one_pager.md). Part A covers our own AI use, and Part B covers the company's auto-approval model (an unapproved threshold change; 193 credits, $4,891.75).
+
+## Limitations
+- **Fictional data with an answer key.** Exceptions were planted, so results could be graded. A real audit has no answer key, which is why reperformance and auditor judgment matter.
+- **Small agent sample.** The agent reviewed 20 of the 174 flagged credits.
+- **Prompt v3 was measured on the same 20 credits used to write it.** The improvement needs to be confirmed on a new sample.
+- **Partial consistency check.** The free tier's daily token limit allowed the re-run on only 3 credits for each prompt version.
+- **Free tools and self-review.** Personal accounts and free AI tiers were used (acceptable only because the data is fictional). The blind review was drafted with AI assistance and reviewed by the auditor; there was no independent manager or QA review.
+- **AI-drafted SQL.** The test queries were drafted with an AI assistant, then reviewed, reconciled and reperformed (see above).
+
+How a production version would differ: [`docs/00_project_guide_bot_vs_ai.md`](docs/00_project_guide_bot_vs_ai.md) (sections 4 and 5).
 
 _All data is fictional._
