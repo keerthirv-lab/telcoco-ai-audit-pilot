@@ -16,6 +16,38 @@ End-to-end, risk-based operational audit (IIA Global Internal Audit Standards) u
 | Investigation | LLM agent reviews justifications, drafts findings, human-in-the-loop review | Python, gpt-oss-120b (open model) via Groq API |
 | Reporting | Draft audit observations, dashboard, quantified leakage, NIST AI RMF governance | Looker Studio, NIST AI RMF |
 
+## Architecture
+
+### End-to-end pipeline
+```mermaid
+flowchart LR
+    A["Source data<br/>data/*.csv"] --> B["BigQuery<br/>V1–V5 data validation"]
+    B --> C["SQL audit tests T01–T13<br/>full population, no AI"]
+    C --> D["Exceptions<br/>174 credits, $31,111.65"]
+    D --> E["Sample of 20<br/>flagged credits"]
+    E --> F["Investigation agent<br/>LLM + read-only tools"]
+    E --> G["Auditor blind review<br/>done before AI"]
+    F --> H["Auditor disposition<br/>approve / override"]
+    G --> H
+    H --> I["Reporting<br/>observations, Looker Studio,<br/>NIST AI RMF"]
+    P["Planning (Copilot)<br/>RCM + audit program"] -.-> C
+```
+
+### Investigation agent (one credit)
+```mermaid
+flowchart TD
+    S["Input: credit_id + test that flagged it"] --> L["LLM: gpt-oss-120b via Groq<br/>prompt v3, temperature 0"]
+    L -->|"chooses a tool"| T["Read-only tools<br/>get_credit · get_rep · get_account<br/>get_related_credits · get_ticket"]
+    T -->|"result"| L
+    L -->|"done, or 8 tool calls reached"| J["Final answer: JSON<br/>validated against a fixed schema"]
+    J --> K["Automated checks<br/>quote matches source · cited ticket exists<br/>evidence matches tools used · re-run consistency"]
+    K --> R["Auditor approves or overrides"]
+    L -.->|"every step"| LOG["agent_log.jsonl + results.json"]
+    T -.-> LOG
+```
+
+**Controls on the agent:** read-only tools only, at most 8 tool calls per credit, temperature 0, fixed output schema, every step logged before the next, API key in Colab Secrets, and no conclusion is used until the auditor approves or overrides it. The agent investigates exceptions; it does not find them (the SQL tests do).
+
 ## How AI was used and validated
 AI output is treated like any other unreviewed evidence: nothing is relied on until the auditor checks it.
 
