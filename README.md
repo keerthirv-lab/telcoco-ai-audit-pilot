@@ -14,7 +14,7 @@ End-to-end, risk-based operational audit (IIA Global Internal Audit Standards) u
 | Data validation | Completeness & accuracy reconciliation, sample re-performance | BigQuery SQL |
 | Testing | Business, ITGC (access/SOD/UAR) and automated-decision tests on all 5,074 credits | BigQuery SQL |
 | Investigation | LLM agent reviews justifications, drafts findings, human-in-the-loop review | Python, Gemini API; Groq (open models) as second model |
-| Reporting | Dashboard, quantified leakage, NIST AI RMF governance | Looker Studio, NIST AI RMF |
+| Reporting | Draft audit observations, dashboard, quantified leakage, NIST AI RMF governance | Looker Studio, NIST AI RMF |
 
 ## How AI was used and validated
 AI output is treated like any other unreviewed evidence: nothing is relied on until the auditor checks it.
@@ -24,7 +24,7 @@ AI output is treated like any other unreviewed evidence: nothing is relied on un
 | Planning: RCM, audit program (Copilot) | 19-item human review log; RCM corrected (`docs/02_planning_agent_prompt.md`) |
 | Process narrative from source documents (Copilot) | Scored against 15 planted issues: 12 caught, 0 invented (`outputs/06_narrative_agent_scorecard.md`) |
 | Test SQL (T01–T13, V1–V5) drafted with an AI assistant from the audit program | Query logic reviewed, results reconciled to known exceptions, 6 exceptions reperformed against source data (6/6 confirmed) (`docs/05_exception_reperformance_workpaper.md`) |
-| Investigation agent (tool-using LLM, gpt-oss-120b via Groq) on 20 flagged credits | Auditor blind review first; agent graded against a planted answer key; automated checks on quotes/evidence; every conclusion approved or overridden by the auditor (`outputs/09_agent_results_auditor_disposition.xlsx`) |
+| Investigation agent (tool-using LLM, gpt-oss-120b via Groq) on 20 flagged credits | Auditor blind review first; agent graded against a planted answer key; automated checks on quotes/evidence; every conclusion approved or overridden by the auditor (`outputs/09_agent_results_auditor_disposition.xlsx`); prompt revised (v3) from the review and re-run |
 
 Test execution itself is deterministic SQL (no AI), so every run is repeatable. Plain-English explanation of key tests: `docs/06_sql_tests_explained.md`.
 
@@ -32,8 +32,8 @@ Test execution itself is deterministic SQL (no AI), so every run is repeatable. 
 - `data/` – fictional source data (CSV)
 - `sql/` – data validation and audit test queries
 - `notebook/` – Colab notebooks: run all SQL tests, investigation agent
-- `outputs/` – RCM, audit program, test results, exception reperformance, agent run log (`agent_run_v2/`), auditor disposition of agent results, dashboard data (`dashboard/`)
-- `docs/` – process narrative, prompts, SQL test explanations, dashboard spec, NIST AI RMF one-pager
+- `outputs/` – RCM, audit program, test results, exception reperformance, agent run logs (`agent_run_v2/`, `agent_run_v3/`), auditor disposition of agent results, dashboard data (`dashboard/`)
+- `docs/` – process narrative, prompts, SQL test explanations, dashboard spec, NIST AI RMF one-pager, draft audit observations
 - `screenshots/` – dashboard images
 
 ## Results
@@ -41,16 +41,24 @@ Test execution itself is deterministic SQL (no AI), so every run is repeatable. 
 
 **Investigation agent (20 flagged credits):**
 
-| Check | Result |
-|---|---|
-| Ticket conclusion vs. answer key | 20 / 20 correct |
-| Quotes match source data / evidence only from tools called / cited tickets exist | 20 / 20 each |
-| Agreement with auditor blind review – justification | 13 / 20 (all 7 differences were credits where the ticket changes the answer; the blind review did not look up tickets, and the agent matched the answer key on all 7) |
-| Agreement with auditor blind review – risk | 8 / 20 |
-| Consistency re-run (partial, daily token limit) | 2 / 3 identical; 1 risk rating changed High → Medium |
-| Auditor decisions | 11 approved, 9 overridden (all risk ratings lowered) |
+| Check | Prompt v2 | Prompt v3 |
+|---|---|---|
+| Ticket conclusion vs. answer key | 20 / 20 correct | 20 / 20 correct |
+| Quotes match source data / evidence only from tools called / cited tickets exist | 20 / 20 each | 20 / 20 each |
+| Agreement with auditor blind review – justification | 13 / 20 (all 7 differences were credits where the ticket changes the answer; the blind review did not look up tickets, and the agent matched the answer key on all 7) | – |
+| Risk rating matches auditor's final rating | 11 / 20 | **16 / 20** |
+| Risk split (High / Medium / Low) | 18 / 2 / 0 | 9 / 10 / 1 (auditor final: 9 / 8 / 3) |
+| Approver rule misapplied (credit within rep's own limit) | 10 credits | 1 credit |
+| Model-score rule applied to manual credits | 7 credits | 0 |
+| Wrong policy citation | 1 | 0 |
+| Consistency re-run (partial, daily token limit) | 2 / 3 identical | 3 / 3 identical |
+| Auditor decisions | 11 approved, 9 overridden (all risk ratings lowered) | – |
 
-**What the review found:** the agent was strong at gathering and matching evidence but rated 18 of 20 credits High. It misapplied two policy rules: it cited a missing approver on 10 credits that were within the rep's own limit, and a low model score on 7 manually approved credits (the score rule applies only to auto-approval). Final risk after review: High 9, Medium 8, Low 3. Next prompt version will state both rules explicitly; the final risk call stays with the auditor.
+**What the review found (v2):** the agent was strong at gathering and matching evidence but rated 18 of 20 credits High. It misapplied two policy rules: it cited a missing approver on 10 credits that were within the rep's own limit, and a low model score on 7 manually approved credits (the score rule applies only to auto-approval). Final risk after review: High 9, Medium 8, Low 3.
+
+**Prompt v3 (rules stated explicitly):** agreement with the auditor's final risk rose from 11 to 16 of 20, and rule-misapplication errors fell from 18 to 1. Remaining differences: 3 small credits (under $35) the agent rated Medium and the auditor rated Low, and 1 auto-approved credit the agent rated Low that the auditor rated Medium as part of the systemic threshold issue. Human review also caught a new issue: on 3 credits the agent changed its justification label, and on one (C004952) the label contradicted its own reasoning. Conclusion: the agent is reliable for evidence gathering; the justification and risk call stay with the auditor. Run output: `outputs/agent_run_v3/`.
+
+**Draft audit observations:** three observations in condition / criteria / cause / risk / recommendation format, for engagement lead review: `docs/10_audit_observations_draft.md`.
 
 **Dashboard (Looker Studio):**
 
