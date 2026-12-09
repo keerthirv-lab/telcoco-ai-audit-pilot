@@ -57,7 +57,7 @@ AI output is treated like any other unreviewed evidence: nothing is relied on un
 | Planning: RCM, audit program (Copilot) | 19-item human review log; RCM corrected (`docs/02_planning_ai_prompt.md`) |
 | Process narrative from source documents (Copilot) | Scored against 15 planted issues: 12 caught, 0 invented (`outputs/06_narrative_ai_scorecard.md`) |
 | Test SQL (T01–T13, V1–V5) drafted with an AI assistant from the audit program | Query logic reviewed, results reconciled to known exceptions, 6 exceptions reperformed against source data (6/6 confirmed) (`docs/05_exception_reperformance_workpaper.md`) |
-| Investigation agent (tool-using LLM, gpt-oss-120b via Groq) on 20 flagged credits | Auditor blind review first; agent graded against a planted answer key; automated checks on quotes/evidence; every conclusion approved or overridden by the auditor (`outputs/09_agent_results_auditor_disposition.xlsx`); prompt revised (v3) from the review and re-run |
+| Investigation agent (tool-using LLM, gpt-oss-120b via Groq) on 20 flagged credits | Auditor blind review first (drafted with AI assistance, reviewed by the auditor); agent graded against a planted answer key; automated checks on quotes/evidence; every conclusion approved or overridden by the auditor (`outputs/09_agent_results_auditor_disposition.xlsx`); prompt revised (v3) from the review and re-run |
 
 Test execution itself is deterministic SQL (no AI), so every run is repeatable. Plain-English explanation of key tests: `docs/06_sql_tests_explained.md`.
 
