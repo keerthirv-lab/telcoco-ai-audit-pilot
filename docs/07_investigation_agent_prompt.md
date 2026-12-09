@@ -1,7 +1,7 @@
 # Investigation Agent – Prompts
 
 **Prompt version:** v3 | **Date:** 2026-12-08 | **Model:** gpt-oss-120b via Groq (`notebook/03`), temperature 0; also runs with Gemini (`notebook/02`)
-**Used by:** `notebook/02_investigation_agent.ipynb`. The notebook reads the text between the markers below.
+**Used by:** `notebook/03_investigation_agent_groq.ipynb` (and `notebook/02` for Gemini). The notebook reads the text between the markers below.
 
 **What the agent gets:** only the credit ID and which SQL tests flagged it. It must gather all other evidence itself, using read-only lookup tools:
 

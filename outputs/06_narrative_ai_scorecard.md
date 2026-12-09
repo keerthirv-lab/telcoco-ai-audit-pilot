@@ -1,6 +1,6 @@
 # Narrative Agent Scorecard – AI vs. Planted Issues
 
-**AI output:** [`05_narrative_agent_raw_output.md`](05_narrative_agent_raw_output.md)  |  **Prompt:** v3 (cite sources, flag conflicts, no ratings)
+**AI output:** [`05_narrative_ai_raw_output.md`](05_narrative_ai_raw_output.md)  |  **Prompt:** v3 (cite sources, flag conflicts, no ratings)
 **Method:** The source documents contained 15 planted conflicts and design gaps, recorded in a key before the AI was run. The AI output was scored against that key.
 
 ## Result: AI caught 12 of 15 (80%). 0 invented statements found.

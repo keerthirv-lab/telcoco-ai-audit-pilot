@@ -13,7 +13,7 @@ End-to-end, risk-based operational audit (IIA Global Internal Audit Standards) u
 | Planning | Process narrative → risks, RCM, audit program, scope memo | Microsoft Copilot |
 | Data validation | Completeness & accuracy reconciliation, sample re-performance | BigQuery SQL |
 | Testing | Business, ITGC (access/SOD/UAR) and automated-decision tests on all 5,074 credits | BigQuery SQL |
-| Investigation | LLM agent reviews justifications, drafts findings, human-in-the-loop review | Python, Gemini API; Groq (open models) as second model |
+| Investigation | LLM agent reviews justifications, drafts findings, human-in-the-loop review | Python, gpt-oss-120b (open model) via Groq API |
 | Reporting | Draft audit observations, dashboard, quantified leakage, NIST AI RMF governance | Looker Studio, NIST AI RMF |
 
 ## How AI was used and validated
@@ -21,8 +21,8 @@ AI output is treated like any other unreviewed evidence: nothing is relied on un
 
 | AI-assisted work | How it was validated |
 |---|---|
-| Planning: RCM, audit program (Copilot) | 19-item human review log; RCM corrected (`docs/02_planning_agent_prompt.md`) |
-| Process narrative from source documents (Copilot) | Scored against 15 planted issues: 12 caught, 0 invented (`outputs/06_narrative_agent_scorecard.md`) |
+| Planning: RCM, audit program (Copilot) | 19-item human review log; RCM corrected (`docs/02_planning_ai_prompt.md`) |
+| Process narrative from source documents (Copilot) | Scored against 15 planted issues: 12 caught, 0 invented (`outputs/06_narrative_ai_scorecard.md`) |
 | Test SQL (T01–T13, V1–V5) drafted with an AI assistant from the audit program | Query logic reviewed, results reconciled to known exceptions, 6 exceptions reperformed against source data (6/6 confirmed) (`docs/05_exception_reperformance_workpaper.md`) |
 | Investigation agent (tool-using LLM, gpt-oss-120b via Groq) on 20 flagged credits | Auditor blind review first; agent graded against a planted answer key; automated checks on quotes/evidence; every conclusion approved or overridden by the auditor (`outputs/09_agent_results_auditor_disposition.xlsx`); prompt revised (v3) from the review and re-run |
 
@@ -31,10 +31,14 @@ Test execution itself is deterministic SQL (no AI), so every run is repeatable. 
 ## Repository
 - `data/` – fictional source data (CSV)
 - `sql/` – data validation and audit test queries
-- `notebook/` – Colab notebooks: run all SQL tests, investigation agent
+- `notebook/` – Colab notebooks: run all SQL tests (`01`), investigation agent (`03`, Groq; `02` is the same agent for the Gemini API)
 - `outputs/` – RCM, audit program, test results, exception reperformance, agent run logs (`agent_run_v2/`, `agent_run_v3/`), auditor disposition of agent results, dashboard data (`dashboard/`)
 - `docs/` – process narrative, prompts, SQL test explanations, dashboard spec, NIST AI RMF one-pager, draft audit observations
 - `screenshots/` – dashboard images
+
+## How to run
+1. **SQL tests:** load the CSVs in `data/` into a BigQuery dataset named `telcoco_audit`, open `notebook/01_run_all_audit_tests.ipynb` in Google Colab, set your project ID and run all cells.
+2. **Investigation agent:** open `notebook/03_investigation_agent_groq.ipynb` in Colab, add a free Groq API key as the Colab Secret `GROQ_API_KEY`, and select Runtime → Run all. The notebook reads the data and the prompt (`docs/07`) from this repository and downloads the results as a zip.
 
 ## Results
 **Testing (SQL, full population of 5,074 credits):** 174 unique credits flagged, **$31,111.65 (13.5% of credit dollars)**, ≈ $124K a year if the quarter is typical. Largest drivers: GOODWILL credits with no ticket (116, $19,867.63), over-limit credits with no approval (15, $7,554.81), self-approval (7, $6,346.19), and an unapproved auto-approval threshold change (193 credits, $4,891.75). Details: `outputs/07_test_results_summary.md`.

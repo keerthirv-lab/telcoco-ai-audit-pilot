@@ -1,6 +1,6 @@
 # Narrative Agent – Raw AI Output (unedited)
 
-**Tool:** Microsoft Copilot  |  **Prompt:** v3 (`docs/04_narrative_agent_prompt.md`)  |  **Date:** 2026-12-06
+**Tool:** Microsoft Copilot  |  **Prompt:** v3 (`docs/04_narrative_ai_prompt.md`)  |  **Date:** 2026-12-06
 **Inputs:** POL-CC-014, SOP-CC-022, WT-01 (fictional)
 
 ---

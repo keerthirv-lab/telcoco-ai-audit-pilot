@@ -45,7 +45,7 @@ add control gaps and recommendations
 ```
 
 ## Copilot output
-Saved to `outputs/02_planning_agent_raw_output.md` (v1 sections 1-4, v2 section 5). This is the raw AI output, not edited.
+Saved to `outputs/02_planning_ai_raw_output.md` (v1 sections 1-4, v2 section 5). This is the raw AI output, not edited.
 
 ## Human review – changes I made
 **Summary:** 19 corrections across v1 and v2. The main pattern: the AI filled gaps with plausible but unstated facts, then said it had made no assumptions.

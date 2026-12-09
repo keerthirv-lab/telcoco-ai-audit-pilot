@@ -28,9 +28,9 @@ This guide explains every step of the TelcoCo billing-credits audit pilot. For e
 | Tool | Used for | Why this tool | In a real company |
 |---|---|---|---|
 | **BigQuery (SQL)** | Storing data, data validation, all 21 tests | Cloud SQL, free tier, handles full populations | The production data warehouse (BigQuery, Snowflake, Oracle, Teradata) via approved read-only access |
-| **Google Colab** | Running all SQL tests in one click; running the AI agent | Free, browser-based, no install, connects to BigQuery and Gemini | An RPA bot, a scheduled SQL job, or an analytics platform (Alteryx, Python server) |
+| **Google Colab** | Running all SQL tests in one click; running the AI agent | Free, browser-based, no install, connects to BigQuery and AI model APIs | An RPA bot, a scheduled SQL job, or an analytics platform (Alteryx, Python server) |
 | **Microsoft Copilot** | Planning (risk and control matrix, audit program), narrative from documents | Common enterprise AI assistant, included in Microsoft 365 | Copilot inside the company's tenant (data stays in the company) |
-| **Gemini API** | Investigation agent: judging justification text, drafting findings | Free API key, structured JSON output, temperature control | An approved enterprise LLM (Gemini/Vertex, Azure OpenAI) with AI governance sign-off |
+| **Groq API (gpt-oss-120b)** | Investigation agent: judging justification text, drafting findings | Free API key for an open model, tool calling, temperature control (Gemini API was tried first; its free tier failed on 503/429 errors) | An approved enterprise LLM (Gemini/Vertex, Azure OpenAI) with AI governance sign-off |
 | **Excel** | Reperformance workpaper, blind review, review logs | The standard auditor tool: filters and XLOOKUP | Same, or GRC tools (AuditBoard, ServiceNow IRM, Archer) |
 | **Looker Studio** | Dashboard for management | Free with a Google account (Qlik's trial needs a business email) | Qlik / Power BI / Tableau / Looker connected to live data |
 | **GitHub** | Version control and audit trail for all queries, prompts and outputs | Shows exactly what was run, and when | Audit workpaper system plus a code repository for analytics scripts |
@@ -130,14 +130,14 @@ This guide explains every step of the TelcoCo billing-credits audit pilot. For e
 
 ## 5. How an AI agent is built
 
-Gemini Flash is only the **model** (the brain). The **agent** is what we built around it:
+The language model (gpt-oss-120b) is only the **model** (the brain). The **agent** is what we built around it:
 
 | Part | What it is | In this pilot |
 |---|---|---|
-| Model | The AI that reads and decides | Gemini Flash (off the shelf; nobody builds this themselves) |
-| Instructions | Role, rules and how to work | Agent prompt v2: act as an audit investigator, apply POL-CC-014, start with the credit, verify the ticket (`docs/07_investigation_agent_prompt.md`) |
+| Model | The AI that reads and decides | gpt-oss-120b via Groq (off the shelf; companies use existing models rather than building their own) |
+| Instructions | Role, rules and how to work | Agent prompt v3: act as an audit investigator, apply POL-CC-014, start with the credit, verify the ticket (`docs/07_investigation_agent_prompt.md`) |
 | Tools | Functions the agent may call, each with a description | `get_credit`, `get_rep`, `get_account`, `get_related_credits`, `get_ticket`, all read-only |
-| Loop | The model asks for a tool, the code runs it, the result goes back, repeat | `investigate()` in `notebook/02_investigation_agent.ipynb` |
+| Loop | The model asks for a tool, the code runs it, the result goes back, repeat | `investigate()` in `notebook/03_investigation_agent_groq.ipynb` |
 | Output and controls | A fixed answer format plus guardrails | JSON conclusion + finding + email; max 8 calls; logging; consistency and evidence checks |
 
 The AI never touches the data directly. It **asks** for lookups, and the code decides what it is allowed to run, which is why read-only tools are a control.
