@@ -55,6 +55,20 @@ flowchart TD
 
 **Controls on the agent:** read-only tools only, at most 8 tool calls per credit, temperature 0, fixed output schema, every step logged before the next, API key in Colab Secrets, and no conclusion is used until the auditor approves or overrides it. The agent investigates exceptions; it does not find them (the SQL tests do).
 
+### Example: one agent run (credit C001455, prompt v3)
+Taken from the run log [`outputs/agent_run_v3/agent_log.jsonl`](outputs/agent_run_v3/agent_log.jsonl). The agent received only the credit ID and the tests that flagged it (T03 related party, T07 goodwill with no ticket), and chose its own lookups:
+
+| Step | Tool the agent chose | What it found |
+|---|---|---|
+| 1 | `get_credit(C001455)` | $134.81 GOODWILL credit, manual, **no ticket**, justification "Per customer request." |
+| 2 | `get_rep(R009)` | L2 rep, $250 limit, active, home address **7105 Walnut Rd, Fairmont** |
+| 3 | `get_account(A00120)` | Customer account at **7105 Walnut Rd, Fairmont**, the rep's home address |
+| 4 | `get_related_credits(R009, A00120, 2026-07-25)` | No other credits that day, so the credit was not split |
+| – | `get_ticket` not called | No ticket ID to look up |
+
+**Agent conclusion:** no ticket, justification **Unsupported**, risk **High**. It cited policy 3.2 (goodwill credits need a ticket) and 3.3 (no credits to the rep's own or household accounts), and drafted a finding and a follow-up email to the supervisor.
+**Auditor decision:** approved, final risk High. (On the same credit, prompt v2 had wrongly cited a missing approver even though $134.81 is within the rep's $250 limit. Prompt v3 no longer made that error.)
+
 ## How AI was used and validated
 AI output is treated like any other unreviewed evidence: nothing is relied on until the auditor checks it.
 
