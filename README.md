@@ -26,9 +26,10 @@ flowchart LR
     C --> D["Exceptions<br/>174 credits, $31,111.65"]
     D --> E["Sample of 20<br/>flagged credits"]
     E --> F["Investigation agent<br/>LLM + read-only tools"]
-    E --> G["Auditor blind review<br/>done before AI"]
+    E --> G["Auditor blind review<br/>done before the agent ran"]
     F --> H["Auditor disposition<br/>approve / override"]
     G --> H
+    D --> I
     H --> I["Reporting<br/>observations, Looker Studio,<br/>NIST AI RMF"]
     P["Planning (Copilot)<br/>RCM + audit program"] -.-> C
 ```
