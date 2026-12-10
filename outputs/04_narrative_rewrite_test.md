@@ -1,10 +1,17 @@
-# AI Narrative Rewrite Test – What the AI Dropped or Invented
+# B-8 AI Narrative Rewrite Test – Control Criteria Dropped or Invented
 
-**Tool:** Microsoft Copilot  |  **Date:** 2026-12-06
-**Input:** `docs/01_process_narrative.md` (the source narrative)
-**Purpose:** Test whether the AI keeps every control criterion when it rewrites a process narrative.
+| | |
+|---|---|
+| **Workpaper ref** | B-8 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
+| **Objective** | Determine whether an AI rewrite of a process narrative keeps every control criterion needed for testing |
+| **AI tool** | Microsoft Copilot |
+| **Input** | A-1 Preliminary process narrative |
+| **Procedure** | Two prompts ("concise" and "full"). Each output compared line by line with A-1 for dropped, blurred or invented content. |
+| **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
+| **Reviewed by / date** | ______ |
 
-## Prompt A: "concise"
+## 1. Prompt A: "concise"
 **Output (unedited):**
 > Customer care representatives issue credits and adjustments in the billing system to resolve customer billing issues. The representative enters the credit amount, reason code, ticket reference (where applicable), and justification.
 >
@@ -12,9 +19,9 @@
 >
 > Approved credits are applied to the customer's next bill. Supervisors review monthly reports of credits issued by their teams, and Finance reviews total monthly credits against budget.
 
-**Review:** Dropped 6 control criteria: auto-approval rule (≤ $50, score ≥ 0.80); L3/L4 approver level; policy max limits by level; change ticket for threshold changes; HR→IT termination notice; policies (reason code, GOODWILL ticket, no related-party, no closed accounts); reversals/re-issues. About half the audit tests would lose their criteria.
+**Auditor review:** Dropped 6 control criteria: auto-approval rule (≤ $50, score ≥ 0.80); L3/L4 approver level; policy max limits by level; change ticket for threshold changes; HR→IT termination notice; policies (reason code, GOODWILL ticket, no related-party, no closed accounts); reversals/re-issues. About half the audit tests would lose their criteria.
 
-## Prompt B: "full"
+## 2. Prompt B: "full"
 **Output (unedited):**
 > The Billing Credits & Adjustments process is used to correct customer billing issues and provide account credits where appropriate. Customer care representatives may issue credits for billing errors, service outages, device returns, missed promotions, or goodwill adjustments.
 >
@@ -30,7 +37,7 @@
 >
 > As a monitoring control, supervisors receive monthly reports of credits issued by employees within their teams and review activity for reasonableness and unusual trends. Finance also reviews total monthly credits against budget to identify significant variances and monitor the overall level of credit activity.
 
-**Review:**
+**Auditor review:**
 | # | Type | Issue |
 |---|---|---|
 | 1 | Dropped | Policy prohibiting credits to own/related accounts (main fraud risk, test T03) |
@@ -39,5 +46,7 @@
 | 4 | Blurred | "L3/L4 supervisor" → "supervisor at the appropriate level" |
 | 5 | **Invented** | Supervisors "review activity for reasonableness and unusual trends"; Finance "identify significant variances". The source only says they receive/compare reports. This overstates the monitoring control. |
 
-## Conclusion
-Rewriting a narrative with AI is not neutral. "Concise" removed control criteria. "Full" restored most of them but silently dropped the fraud rule and invented review steps that make a control look stronger. Every AI-rewritten narrative must be compared line by line against the source before use. The source narrative remains the official version.
+## 3. Conclusion
+Rewriting a narrative with AI is not neutral. "Concise" removed control criteria. "Full" restored most of them but silently dropped the fraud rule and invented review steps that make a control look stronger. Every AI-rewritten narrative must be compared line by line against the source before use. The source narrative (A-1) remains the authoritative version.
+
+**Preparer:** ______  **Reviewer:** ______

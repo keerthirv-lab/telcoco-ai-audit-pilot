@@ -1,7 +1,16 @@
-# Walkthrough Transcript – Billing Credits & Adjustments
-**Date:** 2026-10-14  |  **Location:** Video call
-**Attendees:** Internal Audit (Auditor); Dana Reyes, Care Operations Director (DR); Sam Patel, Team Supervisor L3 (SP); Lee Chen, IT Access Management (LC)
-*(Fictional transcript created for an audit training project. All names are made up.)*
+# B-3 Walkthrough Meeting Notes WT-01 – Billing Credits & Adjustments
+
+| | |
+|---|---|
+| **Workpaper ref** | B-3 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
+| **Meeting date / format** | 2026-12-06, video call with screen share |
+| **Attendees** | Dana Reyes, Care Operations Director (DR); Sam Patel, Team Supervisor L3 (SP); Lee Chen, IT Access Management (LC); Internal Audit |
+| **Purpose** | Confirm the credit process and identify key controls |
+| **Format** | Detailed notes in question-and-answer order. Analysis and conclusions are in the walkthrough workpaper (B-4). |
+| **Notes taken by** | Keerthana Veeramreddy |
+
+*Fictional notes created for an audit training project. All names are made up.*
 
 ---
 

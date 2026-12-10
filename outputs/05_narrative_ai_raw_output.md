@@ -1,7 +1,13 @@
-# Narrative AI (Copilot) – Raw AI Output (unedited)
+# B-6 AI Output Retained as Evidence – Process Narrative (Unedited)
 
-**Tool:** Microsoft Copilot  |  **Prompt:** v3 (`docs/04_narrative_ai_prompt.md`)  |  **Date:** 2026-12-06
-**Inputs:** POL-CC-014, SOP-CC-022, WT-01 (fictional)
+| | |
+|---|---|
+| **Workpaper ref** | B-6 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
+| **AI tool / prompt** | Microsoft Copilot; prompt v3 per B-5 |
+| **Inputs** | B-1 POL-CC-014, B-2 SOP-CC-022, B-3 WT-01 meeting notes (fictional) |
+| **Status** | **Unedited AI output. Not relied upon until reviewed.** Review results in B-7. |
+| **Retained by / date** | Keerthana Veeramreddy, 2026-12-06 |
 
 ---
 

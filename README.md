@@ -82,11 +82,13 @@ AI output is treated like any other unreviewed evidence: nothing is relied on un
 Test execution itself is deterministic SQL (no AI), so every run is repeatable. Plain-English explanation of key tests: [`docs/06_sql_tests_explained.md`](docs/06_sql_tests_explained.md).
 
 ## Repository
+**Workpaper index (A Planning – F Reporting):** [`docs/00_workpaper_index.md`](docs/00_workpaper_index.md). Every workpaper has a standard header (reference, objective, sources, preparer, reviewer) and a conclusion.
+
 - [`data/`](data/) – fictional source data (CSV); column definitions in the [data dictionary](data/README.md)
 - [`sql/`](sql/) – data validation and audit test queries
 - [`notebook/`](notebook/) – Colab notebooks: run all SQL tests (`01`), investigation agent (`03`, Groq; `02` is the same agent for the Gemini API)
 - [`outputs/`](outputs/) – [workpaper index](outputs/README.md); RCM, audit program, test results, exception reperformance, agent run logs ([`agent_run_v2/`](outputs/agent_run_v2/), [`agent_run_v3/`](outputs/agent_run_v3/)), auditor disposition of agent results, dashboard data ([`dashboard/`](outputs/dashboard/))
-- [`docs/`](docs/) – process narrative, prompts, SQL test explanations, dashboard spec, NIST AI RMF one-pager, draft audit observations
+- [`docs/`](docs/) – workpaper index, process narrative, AI use logs, test scripts, exception reperformance, investigation agent design, dashboard spec, NIST AI RMF assessment, draft audit observations; client documents and walkthrough notes in [`source_documents/`](docs/source_documents/)
 - [`screenshots/`](screenshots/) – dashboard images
 
 ## How to run

@@ -1,11 +1,16 @@
-# Draft Audit Observations – Customer Credits (Q3 2026)
+# F-2 Draft Audit Observations – Customer Credits (Q3 2026)
 
 | | |
 |---|---|
+| **Workpaper ref** | F-2 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit (IA-2026-CC-01) |
 | **Status** | DRAFT – for engagement lead review |
 | **Audit Area** | Customer Credits and Adjustments |
 | **Audit Period** | July 1, 2026 – September 30, 2026 |
 | **Population** | 5,074 credits; full-population testing performed using SQL |
+| **Supporting workpapers** | B-4 walkthrough; D-2 test results; D-3 reperformance; E-5 AI risk assessment |
+| **Prepared by / date** | Keerthana Veeramreddy, 2026-12-09 |
+| **Reviewed by / date** | ______ |
 
 *(Fictional company and data – audit training project.)*
 
@@ -55,3 +60,5 @@ Internal Audit performed full-population testing of customer credits issued duri
 
 ---
 *Note: A single credit may be reported under more than one exception; therefore, dollar amounts across observations are not additive. Observation ratings and management action plans will be finalized with the engagement lead and process owners.*
+
+**Preparer:** ______  **Reviewer:** ______

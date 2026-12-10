@@ -1,3 +1,6 @@
+| Workpaper ref **B-2** | Provided by client (PBC) | Obtained from the process owner on 2026-12-06 | Filed by Keerthana Veeramreddy |
+|---|---|---|---|
+
 # SOP – Issuing a Customer Credit in the Billing System
 **SOP ID:** SOP-CC-022  |  **Version:** 1.4  |  **Last updated:** 2025-06-30
 **Owner:** Customer Care Training Team

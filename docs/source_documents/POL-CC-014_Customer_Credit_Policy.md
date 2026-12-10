@@ -1,3 +1,6 @@
+| Workpaper ref **B-1** | Provided by client (PBC) | Obtained from the process owner on 2026-12-06 | Filed by Keerthana Veeramreddy |
+|---|---|---|---|
+
 # TelcoCo Customer Credit & Adjustment Policy
 **Policy ID:** POL-CC-014  |  **Version:** 3.1  |  **Effective:** 2026-01-15
 **Policy owner:** Director, Customer Care Operations  |  **Approved by:** VP Customer Experience

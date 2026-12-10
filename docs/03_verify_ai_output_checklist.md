@@ -1,23 +1,28 @@
-# Verify AI Output – Auditor Checklist
+# E-1 Procedure – Review of AI Output Before Reliance
 
-Use this checklist on every AI draft (narrative, RCM, audit program, findings) **before** relying on it.
+| | |
+|---|---|
+| **Workpaper ref** | E-1 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
+| **Purpose** | Standard review steps applied to every AI-generated draft (narrative, RCM, audit program, findings) before it is used in a workpaper |
+| **Applies to** | A-2/A-3 planning draft; B-5/B-6 process narrative; B-8 rewrite test; E-2/E-4 investigation agent output |
+| **Framework** | NIST AI RMF 1.0 (Measure, Manage); IIA Global Internal Audit Standards (evidence and documentation) |
+| **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
+| **Reviewed by / date** | ______ |
 
-## Before reading the AI output
-- [ ] **1. List the facts in the source.** From the source document(s), list every number, role/level, system, and "must / requires / prohibits" statement.
+**Principle:** AI drafts; the auditor verifies. No AI output is placed in a workpaper until it has passed this procedure.
 
-## While reviewing
-- [ ] **2. Tick off each fact.** Every fact from step 1 appears in the AI output, unchanged. Anything unticked was **dropped**.
-- [ ] **3. Look for warning words:**
-  - *Blurred:* "certain", "appropriate level", "configured", "where applicable", "as needed"
-  - *Strengthened or invented:* "ensures", "validates", "system requires", "reviews for unusual trends"
-  - *Overconfident:* "no assumptions were made", ratings or conclusions before testing
-- [ ] **4. Demand sources.** Every statement quotes the source sentence it came from; anything without one is marked **UNSUPPORTED**.
-- [ ] **5. Check conflicts.** Where sources disagree (policy vs. SOP vs. walkthrough), the AI flags the conflict instead of picking one.
-- [ ] **6. Compare to a standard risk list:** who can do it, who approves it, who can change the system, who leaves, who monitors it? (approval, SoD, change management, access, monitoring)
+## Review steps
+| Step | Stage | Procedure | Evidence retained |
+|---|---|---|---|
+| 1 | Before reading the AI output | List every number, role/level, system and "must / requires / prohibits" statement in the source documents. | Auditor fact list |
+| 2 | Review | Tick off each fact from step 1 in the AI output. Any fact not found was **dropped**. | Annotated comparison |
+| 3 | Review | Look for warning words: *blurred* ("certain", "appropriate level", "configured", "as needed"); *strengthened or invented* ("ensures", "validates", "system requires", "reviews for unusual trends"); *overconfident* ("no assumptions were made", ratings or conclusions before testing). | Review log |
+| 4 | Review | Require a source for every statement. Anything without one is marked **UNSUPPORTED**. | Cited output |
+| 5 | Review | Where sources disagree (policy vs. SOP vs. walkthrough), confirm the AI flagged the conflict instead of choosing one. | Conflict list |
+| 6 | Review | Compare with a standard risk list: who can do it, who approves it, who can change the system, who leaves, who monitors it (approval, SoD, change management, access, monitoring). | Gap list |
+| 7 | After review | Ask the AI to self-check ("List every fact you dropped and every statement not in the source"), then verify its answer. | Self-check output |
+| 8 | After review | Confirm with data and people: test the population with SQL; confirm the narrative with the process owner. | D-2; B-4 |
+| 9 | After review | Log the prompt, the raw output and every change made, with the reason. | A-2, B-5, E-2 |
 
-## After reviewing
-- [ ] **7. Ask the AI to self-check:** *"List every fact you dropped and every statement not in the source."* Then verify its answer too.
-- [ ] **8. Confirm with data and people.** Test the population with SQL; confirm the narrative with the process owner.
-- [ ] **9. Log it.** Save the prompt, the raw output and every change you made, with the reason.
-
-> AI drafts; the auditor verifies. Nothing goes into a workpaper until it has passed this checklist.
+**Preparer:** ______  **Reviewer:** ______

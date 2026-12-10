@@ -1,11 +1,20 @@
-# Planning AI (Copilot) – Prompt Log
+# A-2 AI Use Log – Planning (Risks, RCM, Audit Program, Scope)
 
-**Tool:** Microsoft Copilot (copilot.microsoft.com)
-**Prompt version:** v1
-**Date run:** 2026-12-06
-**Input:** `docs/01_process_narrative.md` (pasted below the prompt)
+| | |
+|---|---|
+| **Workpaper ref** | A-2 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
+| **Purpose** | Record the use of generative AI to draft planning documents, and the auditor's review of that draft before reliance |
+| **AI tool** | Microsoft Copilot (copilot.microsoft.com) |
+| **Prompt versions** | v1 (full request) and v2 (follow-up in the same chat) |
+| **Input** | A-1 Preliminary process narrative (fictional; no confidential data) |
+| **AI output** | A-3, retained unedited ([outputs/02_planning_ai_raw_output.md](../outputs/02_planning_ai_raw_output.md)) |
+| **Reviewed output** | A-4 ([outputs/03_RCM_and_audit_program.md](../outputs/03_RCM_and_audit_program.md)) |
+| **Review procedure** | E-1 Review of AI output before reliance |
+| **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
+| **Reviewed by / date** | ______ |
 
-## Prompt v1
+## 1. Prompt v1
 
 ```
 You are an internal audit senior planning a risk-based operational audit,
@@ -38,19 +47,19 @@ PROCESS NARRATIVE:
 [paste docs/01_process_narrative.md here]
 ```
 
-## Prompt v2 (follow-up, same chat)
+## 2. Prompt v2 (follow-up in the same chat)
 
 ```
 add control gaps and recommendations
 ```
 
-## Copilot output
-Saved to `outputs/02_planning_ai_raw_output.md` (v1 sections 1-4, v2 section 5). This is the raw AI output, not edited.
+## 3. AI output
+Retained unedited as A-3 (v1 sections 1–4, v2 section 5).
 
-## Human review – changes I made
-**Summary:** 19 corrections across v1 and v2. The main pattern: the AI filled gaps with plausible but unstated facts, then said it had made no assumptions.
+## 4. Auditor review – corrections made
+**Summary:** 19 corrections across v1 and v2. The main pattern: the AI filled gaps with plausible but unstated facts, then stated that it had made no assumptions.
 
-| # | What the AI produced | What I changed | Why |
+| # | AI output | Auditor correction | Basis |
 |---|---|---|---|
 | 1 | C1: "Billing system requires a reason code" | Policy only; enforcement marked ASSUMPTION | Narrative states a policy, not system enforcement. Data later showed blank reason codes. |
 | 2 | "No assumptions were required" | Removed; ASSUMPTIONs labeled | False: C1, C3 and C4 had unstated assumptions |
@@ -72,6 +81,7 @@ Saved to `outputs/02_planning_ai_raw_output.md` (v1 sections 1-4, v2 section 5).
 | 18 | G4: auditor performs false positive/negative analysis | Escalate accuracy/bias validation to specialist | Outside auditor expertise; auditor tests governance |
 | 19 | v2 closing line graded itself as senior-auditor quality | Ignored | AI self-assessment is not evidence |
 
-**Lesson for prompt v3:** "List control design gaps only, label any assumption, and do not rate or recommend until testing is done."
+## 5. Conclusion
+The AI draft was not relied upon as produced. All 19 corrections were made in A-4, which is the reviewed version used for the audit. Prompt improvement for later use: "List control design gaps only, label any assumption, and do not rate or recommend until testing is done" (applied in B-5).
 
-Reviewed and corrected version: `outputs/03_RCM_and_audit_program.md`
+**Preparer:** ______  **Reviewer:** ______

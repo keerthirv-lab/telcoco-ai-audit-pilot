@@ -1,7 +1,13 @@
-# Planning AI (Copilot) – Raw AI Output (unedited)
+# A-3 AI Output Retained as Evidence – Planning (Unedited)
 
-**Prompt:** `docs/02_planning_ai_prompt.md` (v1)  |  **Date:** 2026-12-06
-**Note:** This is the AI's output exactly as produced. It has NOT been reviewed. See `03_RCM_and_audit_program.md` for the reviewed and corrected version.
+| | |
+|---|---|
+| **Workpaper ref** | A-3 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
+| **AI tool / prompt** | Microsoft Copilot; prompts v1 and v2 per A-2 |
+| **Status** | **Unedited AI output. Not reviewed and not relied upon.** Retained as evidence of what the AI produced. |
+| **Reviewed version** | A-4 ([03_RCM_and_audit_program.md](03_RCM_and_audit_program.md)); corrections listed in A-2 and A-3a |
+| **Retained by / date** | Keerthana Veeramreddy, 2026-12-06 |
 
 ---
 

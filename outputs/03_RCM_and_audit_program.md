@@ -1,9 +1,16 @@
-# Reviewed Planning Workpaper – Risks, RCM, Audit Program & Scope (TelcoCo, fictional)
+# A-4 Risk Assessment, Risk and Control Matrix, Audit Program and Scope
 
-**Prepared by:** AI assistant (Microsoft Copilot, prompts v1–v2), **reviewed and corrected by auditor**
-**Date:** 2026-12-06  |  **Raw AI output:** [`02_planning_ai_raw_output.md`](02_planning_ai_raw_output.md)  |  **Review log:** [`docs/02_planning_ai_prompt.md`](../docs/02_planning_ai_prompt.md)
+| | |
+|---|---|
+| **Workpaper ref** | A-4 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
+| **Audit period** | 2026-07-01 to 2026-09-30 |
+| **Purpose** | Identify key risks, map them to controls, define test procedures and set the audit scope |
+| **Sources** | A-1 Preliminary process narrative; AI first draft A-3 (Copilot), reviewed and corrected per A-2 |
+| **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 (AI-assisted draft, auditor reviewed and corrected) |
+| **Reviewed by / date** | ______ |
 
-> Items marked **ASSUMPTION** are not stated in the process narrative and must be confirmed in the walkthrough with the process owner.
+> Items marked **ASSUMPTION** are not stated in the narrative and are confirmed or corrected in the walkthrough (B-4).
 > Ratings are **inherent risk for planning**. No control conclusions are drawn until testing is complete.
 
 ## 1. Key Risks (inherent)
@@ -77,7 +84,7 @@
 
 **Out of scope:** billing rating and calculation; revenue recognition; customer care activity unrelated to credits. **Model accuracy and bias validation** is out of scope for this audit and is escalated to a model risk / data science specialist.
 
-**Approach:** Risk-based, following the IIA Global Internal Audit Standards. Steps: walkthrough with the process owner to confirm the narrative and the ASSUMPTION items; data completeness and accuracy (IPE) validation; **full-population analytics** on all 5,074 credits; re-performance of 5 exceptions per test; AI-assisted review of justification text with human review of every conclusion.
+**Approach:** Risk-based, following the IIA Global Internal Audit Standards. Steps: walkthrough with the process owner to confirm the narrative and the ASSUMPTION items; data completeness and accuracy (IPE) validation; **full-population analytics** on all 5,074 credits; reperformance of selected exceptions from each high-risk test against source data before reporting (D-3); AI-assisted review of justification text with human review of every conclusion.
 
 **Data sources (real engagement):** credit/adjustment table from the billing system; customer account master; HR roster plus billing user list; credit authorization matrix; model configuration log and change tickets. Data would be extracted from these systems and validated as IPE before testing. *(This pilot uses fictional data.)*
 
@@ -102,3 +109,8 @@
 | **Added:** split credits | AI missed it → test T02 |
 
 Recommendations and risk ratings for findings are deferred until testing is complete.
+
+## 6. Conclusion
+Key risks, controls and design gaps are mapped to test procedures T01–T13 for full-population testing (D-1, D-2). ASSUMPTION items are resolved in the walkthrough (B-4).
+
+**Preparer:** ______  **Reviewer:** ______

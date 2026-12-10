@@ -1,8 +1,18 @@
-# Investigation Agent – Prompts
+# E-2 Investigation Agent – Design, Controls and Prompts
 
-**Prompt version:** v3 | **Date:** 2026-12-08 | **Model:** gpt-oss-120b via Groq (`notebook/03`), temperature 0; also runs with Gemini (`notebook/02`)
-**Used by:** `notebook/03_investigation_agent_groq.ipynb` (and `notebook/02` for Gemini). The notebook reads the text between the markers below.
+| | |
+|---|---|
+| **Workpaper ref** | E-2 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
+| **Purpose** | Document the design of the AI investigation agent, the controls over its use, and the prompts it runs, so its output can be evaluated and reproduced |
+| **Intended use** | Gather evidence and draft findings for 20 SQL-flagged credits. **Not used** to decide whether a credit is an exception (SQL does that, D-2) or to set the final risk rating (the auditor does, E-4). |
+| **Model** | gpt-oss-120b via Groq (`notebook/03`), temperature 0; also runs with Gemini (`notebook/02`) |
+| **Prepared by / date** | Keerthana Veeramreddy, 2026-12-08 (v3) |
+| **Reviewed by / date** | ______ |
 
+**Prompt version:** v3 | **Date:** 2026-12-08 | The notebooks read the text between the markers below; do not edit the markers.
+
+## 1. Agent design
 **What the agent gets:** only the credit ID and which SQL tests flagged it. It must gather all other evidence itself, using read-only lookup tools:
 
 | Tool | Returns | Real-world equivalent |
@@ -13,7 +23,7 @@
 | `get_related_credits(rep_id, account_id, credit_date)` | Other credits by the same rep to the same account within ±3 days | Transaction history |
 | `get_ticket(ticket_id)` | Account, opened date, category, summary, amount approved, status | ServiceNow / CRM ticket |
 
-**Controls over the agent:**
+## 2. Controls over the agent
 - Read-only tools only, with no database or write access.
 - A maximum of 8 tool calls per credit.
 - Temperature 0, and a sample is run twice to check consistency.
@@ -24,6 +34,8 @@
   - every ticket ID cited must exist
 - The API key is kept in Colab Secrets.
 - The auditor did a blind review first, and approves or overrides every conclusion.
+
+## 3. Prompts
 
 <!-- AGENT PROMPT START -->
 You are an internal audit investigation agent at TelcoCo (a fictional telecom company). Automated SQL tests have flagged a billing credit as an exception. Investigate it the way an experienced auditor would, using ONLY the lookup tools provided, and then report your conclusion. A human auditor will review everything you do.
@@ -74,11 +86,26 @@ Now give your final conclusion as JSON. Rules:
 - follow_up_email: a short, polite email (under 120 words) to the rep's supervisor asking for the specific evidence or explanation still needed. Do not accuse anyone.
 <!-- FINAL PROMPT END -->
 
-## Version history
+## 4. Version history
 | Version | Date | Change | Why |
 |---|---|---|---|
 | v1 | 2026-12-07 | Single prompt per credit with all fields given | First version (never completed: Gemini 503 errors) |
 | v2 | 2026-12-07 | Tool-using agent: gets only the credit ID and gathers its own evidence with 5 read-only tools, adds ticket verification and a follow-up email | v1 was a fixed workflow, not an agent. Ticket contents can contradict the justification, so the agent has to check them. |
 | v3 | 2026-12-08 | Added "Applying the rules correctly": approver needed only above the rep's limit; model score only for auto-approvals; correct policy citations; risk calibration by evidence and amount | v2 run (20 credits, gpt-oss-120b): ticket conclusions 20/20 correct, but 18/20 rated High; misapplied the approver rule on 10 credits and the model-score rule on 7; auditor overrode 9 risk ratings (`outputs/09`) |
 
-**v3 results (2026-12-09, same model, 20 credits):** ticket conclusions 20/20; risk matches auditor final 16/20 (v2: 11/20); split H9/M10/L1 (v2: H18/M2); approver rule misapplied on 1 credit (v2: 10); model-score rule on manual credits 0 (v2: 7); consistency 3/3 identical (partial run, daily limit). New issue: justification label changed on 3 credits, one contradicting its own reasoning (C004952). Output: `outputs/agent_run_v3/`.
+## 5. Results of v3 (2026-12-09, same model, 20 credits)
+| Measure | v2 | v3 |
+|---|---|---|
+| Ticket conclusions correct | 20/20 | 20/20 |
+| Risk rating matches auditor final | 11/20 | 16/20 |
+| Risk split (High / Medium / Low) | 18 / 2 / 0 | 9 / 10 / 1 |
+| Approver rule misapplied | 10 | 1 |
+| Model-score rule applied to manual credits | 7 | 0 |
+| Consistency re-run (identical) | 2 of 3 | 3 of 3 (partial run, daily limit) |
+
+New issue in v3: the justification label changed on 3 credits, one contradicting its own reasoning (C004952). Output: `outputs/agent_run_v3/`.
+
+## 6. Conclusion
+The agent is reliable for evidence gathering (ticket conclusions 20/20 in both versions). Its risk ratings improved with v3 but remain advisory: the auditor approves or overrides every conclusion (E-4). v3 was measured on the same 20 credits used to write it, so the improvement must be confirmed on a new sample before wider use.
+
+**Preparer:** ______  **Reviewer:** ______

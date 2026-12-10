@@ -1,12 +1,19 @@
-# Narrative AI (Copilot) – Prompt Log (Documents → Process Narrative)
+# B-5 AI Use Log – Process Narrative from Source Documents
 
-**Tool:** Microsoft Copilot  |  **Prompt version:** v3  |  **Date:** 2026-12-06
-**Inputs (fictional):**
-- `docs/source_documents/POL-CC-014_Customer_Credit_Policy.md`
-- `docs/source_documents/SOP-CC-022_Issuing_Credits.md`
-- `docs/source_documents/WT-01_Walkthrough_Transcript.md`
+| | |
+|---|---|
+| **Workpaper ref** | B-5 |
+| **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
+| **Purpose** | Record the use of generative AI to draft the process narrative from client documents, and the auditor's review before reliance |
+| **AI tool** | Microsoft Copilot |
+| **Prompt version** | v3 (citation required for every sentence; conflicts flagged; no ratings or recommendations) |
+| **Inputs** | B-1 POL-CC-014; B-2 SOP-CC-022; B-3 WT-01 meeting notes (all fictional) |
+| **AI output** | B-6, retained unedited |
+| **Review** | B-7 accuracy review against 15 known issues, using procedure E-1 |
+| **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
+| **Reviewed by / date** | ______ |
 
-## Prompt v3
+## 1. Prompt v3
 ```
 You are an internal auditor documenting a process for a risk-based audit
 (IIA Global Internal Audit Standards).
@@ -38,10 +45,13 @@ SOURCE 3 – WALKTHROUGH TRANSCRIPT:
 [paste WT-01]
 ```
 
-## AI output
-Saved to `outputs/05_narrative_ai_raw_output.md` (unedited).
+## 2. AI output
+Retained unedited as B-6 ([outputs/05_narrative_ai_raw_output.md](../outputs/05_narrative_ai_raw_output.md)).
 
-## Human review
-Scored against the planted-issue key: AI caught **12 of 15**, 0 invented statements. See `outputs/06_narrative_ai_scorecard.md`.
+## 3. Auditor review
+Before reading the AI output, the auditor listed the facts, conflicts and gaps in the three source documents independently (E-1 step 1). The AI output was then scored against a key of 15 known issues: **12 of 15 identified, 0 invented statements**. Details in B-7 ([outputs/06_narrative_ai_scorecard.md](../outputs/06_narrative_ai_scorecard.md)).
 
-Use `docs/03_verify_ai_output_checklist.md`. Before reading the AI output, do step 1: list the facts, conflicts and gaps you find in the three documents yourself.
+## 4. Conclusion
+The AI narrative is used only as a drafting aid. The 3 missed issues and 3 dropped facts identified in B-7 were added by the auditor. The walkthrough workpaper (B-4) is the authoritative description of the process.
+
+**Preparer:** ______  **Reviewer:** ______
