@@ -38,7 +38,7 @@ To (a) confirm our understanding of the credit process documented in the process
 - The reason code is required by POL-CC-014, but the supervisor stated the system allows it to be left blank.
 - GOODWILL credits require a ticket under policy, but reps skip it on busy days and the system does not stop them.
 - In August 2026 the model threshold was lowered from 0.80 to 0.70 during an outage backlog, then restored in September. A change ticket may not exist.
-- **SOP is outdated:** SOP-CC-022 was last updated 2025-06-30, before policy v3.1 took effect (2026-01-15). This is the likely cause of the conflicts below.
+- **SOP is outdated:** SOP-CC-022 v1.4 (2025-06-30) was written under policy v3.0 and was not updated for policy v3.1 (effective 2026-01-15). Its annual review was due 2026-06-30 and was not performed. This is the likely cause of the conflicts below.
 - **L2 approval limit:** the policy says $250 (§3.5); the SOP says $200 (step 10).
 - **Over-limit approver:** the policy requires a different L3/L4 whose limit covers the amount (§3.6); the SOP routes to "your supervisor's queue" with no level or limit check.
 - **Threshold comparison:** the policy says the score must "meet" the threshold (≥ 0.80); the Director said "above" (> 0.80). Testing (T12) uses the policy wording.

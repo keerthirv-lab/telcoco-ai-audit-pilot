@@ -2,8 +2,32 @@
 |---|---|---|---|
 
 # TelcoCo Customer Credit & Adjustment Policy
-**Policy ID:** POL-CC-014  |  **Version:** 3.1  |  **Effective:** 2026-01-15
-**Policy owner:** Director, Customer Care Operations  |  **Approved by:** VP Customer Experience
+
+| Document control | |
+|---|---|
+| **Policy name** | Customer Credit & Adjustment Policy |
+| **Policy no.** | POL-CC-014 |
+| **Version no.** | 3.1 |
+| **Document type** | Operational Policy |
+| **Scope** | All TelcoCo Customer Care employees and contractors, US |
+| **Formulation date** | 2023-03-01 (version 1.0) |
+| **Effective date** | 2026-01-15 |
+| **Next review date** | 2027-01-15 (annual) |
+| **Author** | Policy & Procedures Analyst, Customer Care |
+| **Document owner** | Director, Customer Care Operations |
+| **Approved by** | VP Customer Experience |
+| **Date of approval** | 2026-01-08 |
+| **Related documents** | SOP-CC-022 Issuing a Customer Credit; Billing Change Management Standard |
+
+**Revision history**
+
+| Version | Effective date | Summary of change | Approved by | Date of approval |
+|---|---|---|---|---|
+| 1.0 | 2023-03-01 | New policy | VP Customer Experience | 2023-02-20 |
+| 2.0 | 2024-04-01 | Added approval limits by job level and auto-approval model rules | VP Customer Experience | 2024-03-18 |
+| 3.0 | 2025-02-01 | Added related-party and split-credit prohibitions | VP Customer Experience | 2025-01-20 |
+| 3.1 | 2026-01-15 | L2 limit raised from $200 to $250; GOODWILL credits must have a ticket; supervisor sign-off on monthly report | VP Customer Experience | 2026-01-08 |
+
 *(Fictional document created for an audit training project.)*
 
 ## 1. Purpose

@@ -86,6 +86,7 @@ Test execution itself is deterministic SQL (no AI), so every run is repeatable. 
 
 - [`data/`](data/) – fictional source data (CSV); column definitions in the [data dictionary](data/README.md)
 - [`sql/`](sql/) – data validation and audit test queries
+- [`analysis/`](analysis/) – efficiency and effectiveness analytics script (D-4)
 - [`notebook/`](notebook/) – Colab notebooks: run all SQL tests (`01`), investigation agent (`03`, Groq; `02` is the same agent for the Gemini API)
 - [`outputs/`](outputs/) – [workpaper index](outputs/README.md); RCM, audit program, test results, exception reperformance, agent run logs ([`agent_run_v2/`](outputs/agent_run_v2/), [`agent_run_v3/`](outputs/agent_run_v3/)), auditor disposition of agent results, dashboard data ([`dashboard/`](outputs/dashboard/))
 - [`docs/`](docs/) – workpaper index, process narrative, AI use logs, test scripts, exception reperformance, investigation agent design, dashboard spec, NIST AI RMF assessment, draft audit observations; client documents and walkthrough notes in [`source_documents/`](docs/source_documents/)

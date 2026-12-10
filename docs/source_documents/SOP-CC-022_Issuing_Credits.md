@@ -2,8 +2,30 @@
 |---|---|---|---|
 
 # SOP – Issuing a Customer Credit in the Billing System
-**SOP ID:** SOP-CC-022  |  **Version:** 1.4  |  **Last updated:** 2025-06-30
-**Owner:** Customer Care Training Team
+
+| Document control | |
+|---|---|
+| **Procedure name** | Issuing a Customer Credit in the Billing System |
+| **SOP no.** | SOP-CC-022 |
+| **Version no.** | 1.4 |
+| **Document type** | Standard Operating Procedure |
+| **Scope** | Customer Care Representatives (L1–L2) and Team Supervisors (L3) |
+| **Parent policy** | POL-CC-014 Customer Credit & Adjustment Policy (written under version 3.0) |
+| **Last updated** | 2025-06-30 |
+| **Next review date** | 2026-06-30 (annual) |
+| **Author** | Customer Care Training Team |
+| **Document owner** | Customer Care Training Team |
+| **Approved by** | Director, Customer Care Operations |
+| **Date of approval** | 2025-06-25 |
+
+**Revision history**
+
+| Version | Date | Summary of change | Approved by |
+|---|---|---|---|
+| 1.0 | 2023-03-01 | New procedure | Director, Customer Care Operations |
+| 1.3 | 2024-04-01 | Added auto-approval routing and approval limits | Director, Customer Care Operations |
+| 1.4 | 2025-06-30 | Added reversal and re-issue steps | Director, Customer Care Operations |
+
 *(Fictional document created for an audit training project.)*
 
 ## Steps for Care Representatives

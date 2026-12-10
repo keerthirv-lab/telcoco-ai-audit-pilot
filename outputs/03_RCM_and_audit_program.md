@@ -73,10 +73,11 @@
 | R13 gap | Model outcomes monitored | Auto-approval rates by region/rep vs. norm; inquire about model owner and monitoring. **Model accuracy and bias validation: escalate to a model risk / data science specialist** *(changed from AI's "false positive/negative analysis")* | T12 + inquiry |
 | C9 | Monthly supervisor review is effective | Inspect report and review evidence; **test report completeness and accuracy (IPE)** and whether it would show related-party credits *(added)* | Manual |
 | C11 | Finance review performed | Inspect monthly budget comparison evidence | Manual |
+| Efficiency | Process is efficient and effective | Credits by reason code and month; repeat credits by account; ticket-to-credit cycle time; approval mix and automation rate | D-4 (E1–E5) |
 
 ## 4. Scope Memo (corrected)
 
-**Objective:** Assess the design and operating effectiveness of controls over TelcoCo's billing credits and adjustments process, including the IT general controls and the automated auto-approval model that support it.
+**Objective:** Assess (1) the design and operating effectiveness of controls over TelcoCo's billing credits and adjustments process, including the IT general controls and the automated auto-approval model that support it, and (2) the efficiency and effectiveness of the process: credit drivers and root causes, recurrence, processing time and use of automation (D-4).
 
 **Period:** 2026-07-01 to 2026-09-30 (Q3 2026).
 

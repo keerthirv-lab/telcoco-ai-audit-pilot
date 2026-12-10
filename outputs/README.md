@@ -20,6 +20,10 @@ Workpapers in the order of the audit. Full index with workpaper references: [doc
 | — | Investigation | [`agent_run_v2/`](agent_run_v2/) | Agent run with prompt v2: full tool-call log and results |
 | E-4 | Investigation | [`09_agent_results_auditor_disposition.xlsx`](09_agent_results_auditor_disposition.xlsx) | Agent vs. blind review vs. answer key, and the auditor's approve/override decision on each credit |
 | — | Investigation | [`agent_run_v3/`](agent_run_v3/) | Agent run with prompt v3 (rules stated explicitly) |
+| D-4 | Testing | [`10_efficiency_analytics_workpaper.md`](10_efficiency_analytics_workpaper.md) | Efficiency and effectiveness analytics (credit drivers, repeat credits, cycle time, automation); data in [`efficiency/`](efficiency/) |
+| C-2 | External audit | [`11_external_audit_support_log.md`](11_external_audit_support_log.md) | Requests from the external auditor, populations provided, issues shared |
 | — | Reporting | [`dashboard/`](dashboard/) | Data behind the Looker Studio dashboard |
+| G-1 | Issue management | [`12_issue_tracker_and_remediation.md`](12_issue_tracker_and_remediation.md) | Action plans, adequacy assessment, validation and closure criteria |
+| G-2 | Issue management | [`13_stakeholder_status_report.md`](13_stakeholder_status_report.md) | Status report to the process owner and engagement lead |
 
 _All data is fictional._
