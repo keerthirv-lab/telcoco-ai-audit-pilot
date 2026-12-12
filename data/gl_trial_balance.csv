@@ -1,0 +1,13 @@
+period,account,account_name,opening_balance,period_activity,ending_balance
+2026-07,1200,Accounts Receivable - Customers,1850000.00,-79410.47,1770589.53
+2026-07,2150,Accrued Customer Credits,0.00,-3200.00,-3200.00
+2026-07,4910,Customer Credits & Adjustments (contra-revenue),0.00,82610.47,82610.47
+2026-07,6250,Marketing & Promotions Expense,0.00,0.00,0.00
+2026-08,1200,Accounts Receivable - Customers,1770589.53,-79272.78,1691316.75
+2026-08,2150,Accrued Customer Credits,-3200.00,-12400.00,-15600.00
+2026-08,4910,Customer Credits & Adjustments (contra-revenue),82610.47,91672.78,174283.25
+2026-08,6250,Marketing & Promotions Expense,0.00,0.00,0.00
+2026-09,1200,Accounts Receivable - Customers,1691316.75,-65003.09,1626313.66
+2026-09,2150,Accrued Customer Credits,-15600.00,23300.00,7700.00
+2026-09,4910,Customer Credits & Adjustments (contra-revenue),174283.25,13916.94,188200.19
+2026-09,6250,Marketing & Promotions Expense,0.00,27786.15,27786.15

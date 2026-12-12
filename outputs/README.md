@@ -25,5 +25,9 @@ Workpapers in the order of the audit. Full index with workpaper references: [doc
 | — | Reporting | [`dashboard/`](dashboard/) | Data behind the Looker Studio dashboard |
 | G-1 | Issue management | [`12_issue_tracker_and_remediation.md`](12_issue_tracker_and_remediation.md) | Action plans, adequacy assessment, validation and closure criteria |
 | G-2 | Issue management | [`13_stakeholder_status_report.md`](13_stakeholder_status_report.md) | Status report to the process owner and engagement lead |
+| B-11 | Financial – process understanding | [`14_financial_walkthrough_workpaper.md`](14_financial_walkthrough_workpaper.md) | How credits reach the general ledger; financial controls FC1–FC6 and design gaps; 2 transactions traced |
+| C-3 | Financial – data validation | [`15_gl_data_validation_workpaper.md`](15_gl_data_validation_workpaper.md) | GL extract completeness and accuracy (V6–V8) |
+| D-5 | Financial – testing | [`16_financial_testing_workpaper.md`](16_financial_testing_workpaper.md) | Subledger-to-GL reconciliation, cut-off, journal entry testing, classification, accruals; summary of misstatements |
+| D-5a | Financial – testing | [`16_financial_test_results.xlsx`](16_financial_test_results.xlsx) | One sheet per financial test and the misstatement schedule; raw CSV output in [`financial/`](financial/) |
 
 _All data is fictional._

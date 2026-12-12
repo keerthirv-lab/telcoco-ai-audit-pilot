@@ -43,6 +43,6 @@
 V1–V5 agreed without exception; see C-1.
 
 ## 4. Conclusion
-Exceptions were noted in every exception test in Section 1. They show either that the related control did not operate effectively (C1, C2, C5–C10) or that no effective control exists (design gaps R3, R4, R5, R6 per A-4). Exceptions were validated by reperformance against source data (D-3: 6 of 6 confirmed). Significant exceptions are reported in F-2. Results are not findings until validated, and ratings are agreed with the engagement lead.
+Exceptions were noted in every exception test in Section 1. They show either that the related control did not operate effectively (C1, C2, C5–C10) or that no effective control exists (design gaps R3, R4, R5, R6 per A-4). Exceptions were validated by reperformance against source data (D-3: 6 of 6 confirmed). Significant exceptions are reported in F-2. Tests of how these credits are recorded in the general ledger (F01–F07) are in D-5. Results are not findings until validated, and ratings are agreed with the engagement lead.
 
 **Preparer:** ______  **Reviewer:** ______

@@ -1,0 +1,7 @@
+user_id,name,title,je_approval_limit
+F001,Toby Ellison,GL Accountant,0
+F002,Quinn Brandt,Senior Accountant,0
+F003,Jamie Whitcomb,Accounting Manager,10000
+F004,Riley Okafor,Controller,250000
+F005,Sydney Lindqvist,Chief Financial Officer,10000000
+SYSTEM,Billing interface / ERP system,System account,0

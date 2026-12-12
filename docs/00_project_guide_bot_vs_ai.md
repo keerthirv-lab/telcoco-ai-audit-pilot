@@ -92,6 +92,15 @@ This guide explains every step of the TelcoCo billing-credits audit pilot. For e
 | **Who** | **Auditor** (Excel, filters/XLOOKUP) |
 | **Real life** | Same: pick exceptions, inspect source evidence (tickets, approvals, HR records) and document the conclusion |
 
+### Step 3c – Financial audit: recording of credits in the general ledger (added 2026-12-12)
+| | |
+|---|---|
+| **What** | Validated the GL extract (entries balance, trial balance agrees, numbering continuous), then tested how the Q3 credits were recorded: daily reconciliation of the billing subledger to the GL, cut-off, every manual journal entry (approver, limit, support, posting after close), journal entry risk scoring for management override, classification as contra-revenue, and accrual reversals. Built a summary of misstatements. |
+| **Why** | The audit program covers operational, financial and technology domains. The credit tests show whether credits were *allowed*; the financial tests show whether they were *recorded correctly* in the books that feed revenue. |
+| **Who** | **Bot / SQL** runs the tests (no AI at run time); the **auditor** traces every exception to source, quantifies the effect on revenue and operating income, and decides escalation |
+| **Pilot** | Fictional GL built to match the 5,074 credits, with 6 planted errors and an answer key. All 6 found; legitimate entries cleared. Q3 net revenue overstated by $45,508.09 and operating income by $17,721.94. One $15,000 top-side entry (6 of 6 override indicators) escalated to the CAE. Run locally in DuckDB; same SQL written for BigQuery. |
+| **Real life** | GL detail and trial balance pulled from the ERP (SAP, Oracle) with report parameters captured. Journal entry testing with a tool such as IDEA, ACL or SQL. Findings that involve senior finance staff go to the CAE and Audit Committee, and are coordinated with the external auditor. |
+
 ### Step 4 – Investigation agent (tool-using AI agent)
 | | |
 |---|---|
@@ -105,10 +114,10 @@ This guide explains every step of the TelcoCo billing-credits audit pilot. For e
 ### Step 5 – Reporting and governance
 | | |
 |---|---|
-| **What** | Draft audit observations (condition, criteria, cause, risk, recommendation), Looker Studio dashboard, dollar-quantified business memo, NIST AI RMF one-pager (our AI use + the company's auto-approval model), escalation memo, pilot-to-production note |
+| **What** | Draft audit observations (condition, criteria, cause, risk, recommendation), Looker Studio dashboard, dollar-quantified business memo, NIST AI RMF one-pager (our AI use + the company's auto-approval model), escalation memo, pilot-to-production note, advisory memo on a proposed auto-approval change (H-1) |
 | **Why** | Findings only matter if management understands the risk, the cost and who fixes it |
 | **Who** | **Bot / BI** builds the charts; **AI** drafts the memos; the **auditor** edits and owns the conclusions |
-| **Pilot** | 174 flagged credits = $31,112 (13.5% of credit dollars), about $124K a year |
+| **Pilot** | 174 flagged credits = $31,112 (13.5% of credit dollars), about $124K a year. General ledger: net revenue overstated by $45,508, operating income by $17,722 (Step 3c). 6 draft observations. |
 | **Real life** | Report through the audit workflow (QA review, management responses, owners and due dates in ServiceNow / AuditBoard), dashboard on live data, follow-up on remediation |
 
 ---
@@ -166,7 +175,7 @@ An auditor isn't expected to engineer production agents; data and AI teams do th
 | Role | What it means | What we did in this pilot |
 |---|---|---|
 | **1. Design the use case** | The audit logic: what evidence proves a credit is valid, which policy rules apply, which controls the agent needs | Chose exception triage as the agent use case (and assistants for planning). Defined the 5 evidence lookups an auditor would check. Wrote the policy rules (POL-CC-014) into the instructions. Set the controls: read-only tools, max 8 calls, logging, human override. Planted realistic ticket problems (wrong account, lower approved amount, no credit due) to see whether the agent catches them. |
-| **2. Test and validate against auditor judgment** | Don't trust AI or automation output until it's checked against independent work | 21 SQL tests reconciled to the answer key. 6 of 6 exceptions reperformed against source data (one suspected false positive confirmed as real). Copilot narrative scored 12 of 15 planted issues, with 0 invented. 19-item review log on the Copilot planning output. Blind review of 20 exceptions before the agent runs. Agent checks: consistency re-run, quote, evidence and ticket-ID checks. |
+| **2. Test and validate against auditor judgment** | Don't trust AI or automation output until it's checked against independent work | 21 SQL tests reconciled to the answer key, plus 10 general ledger queries (F01–F07, V6–V8) reconciled to the financial answer key with every exception traced to source. 6 of 6 exceptions reperformed against source data (one suspected false positive confirmed as real). Copilot narrative scored 12 of 15 planted issues, with 0 invented. 19-item review log on the Copilot planning output. Blind review of 20 exceptions before the agent runs. Agent checks: consistency re-run, quote, evidence and ticket-ID checks. |
 | **3. Govern it** | Owner, purpose, limits, monitoring and what happens when the AI is wrong (NIST AI RMF: Govern, Map, Measure, Manage) | Versioned prompts with a change history (v1 → v2, with the reason). API key in Secrets, not in the code. Full prompt and tool-call log for reperformance. Every AI-assisted part disclosed in the README. Fictional data only, so no customer PII. *Planned in Step 5:* NIST AI RMF one-pager, Part A (our own AI use). |
 | **4. Audit other teams' AI** | Test whether the business's AI and models are controlled | Audited TelcoCo's credit auto-approval model: T12 (auto-approvals outside policy, 8 credits), T13 (a threshold change with no ticket or approver), T12b (193 credits, $4,891.75, approved only because of that unapproved change), T12c (approval rates by region, checked for possible bias). *Planned in Step 5:* NIST AI RMF Part B and an escalation memo (what goes to model risk specialists). |
 

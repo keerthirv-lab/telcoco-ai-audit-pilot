@@ -10,6 +10,10 @@ All data is fictional. Audit period: **Q3 2026 (2026-07-01 to 2026-09-30)**. Exc
 | `tickets.csv` | 4,886 | Customer service tickets that support credits |
 | `level_limits.csv` | 4 | Policy: highest approval limit allowed for each job level |
 | `model_config_changes.csv` | 3 | Change log for the auto-approval model's score threshold |
+| `gl_journal_entries.csv` | 220 lines (110 entries) | General ledger (GL) lines for accounts 1200, 2150, 4910 and 6250, posted 2026-07-01 to 2026-10-10 in any period |
+| `gl_trial_balance.csv` | 12 | Trial balance for the 4 accounts, July to September 2026 |
+| `gl_users.csv` | 6 | Finance staff who prepare and approve journal entries, with approval limits |
+| `gl_period_close.csv` | 3 | Close date for each Q3 month and whether it was reopened |
 
 ## credits.csv
 | Column | Meaning |
@@ -71,3 +75,38 @@ All data is fictional. Audit period: **Q3 2026 (2026-07-01 to 2026-09-30)**. Exc
 | `old_threshold`, `new_threshold` | Model score threshold before and after the change |
 | `auto_amount_cap` | Highest amount the model may auto-approve ($50) |
 | `ticket_id`, `approver_id` | Change ticket and approver. Both are required by policy; blank means the change was not approved |
+
+## gl_journal_entries.csv
+| Column | Meaning |
+|---|---|
+| `je_id`, `line_no` | Journal entry number (JE-00001…) and line within the entry |
+| `posting_date` | Date the entry was posted in the ERP |
+| `period` | Accounting period the entry was posted to (YYYY-MM) |
+| `source` | `BILLING_INTERFACE` (daily credit batch from billing), `MANUAL` (keyed by Finance), `SYSTEM_REVERSAL` (automatic reversal of an accrual) |
+| `batch_date` | For interface entries: the credit date the batch covers. Blank for other entries |
+| `entry_type` | `STANDARD`, `ACCRUAL`, `REVERSAL`, `RECLASS`, `ADJUSTMENT` |
+| `account` | 1200 Accounts Receivable – Customers; 2150 Accrued Customer Credits; 4910 Customer Credits & Adjustments (contra-revenue); 6250 Marketing & Promotions Expense |
+| `debit`, `credit` | Line amounts in USD |
+| `description` | Entry description |
+| `preparer_id`, `approver_id` | Finance user who prepared and approved the entry → `gl_users.csv` (`SYSTEM` for automated entries) |
+| `support_ref` | Supporting document reference. Blank = no support attached |
+| `auto_reverse` | `Y` if the entry is set to reverse automatically on day 1 of the next period |
+| `reversal_of` | For reversals: the entry being reversed |
+
+## gl_trial_balance.csv
+| Column | Meaning |
+|---|---|
+| `period`, `account`, `account_name` | Month and GL account |
+| `opening_balance`, `period_activity`, `ending_balance` | Balances in USD, debit positive. 4910 and 6250 show Q3 activity only |
+
+## gl_users.csv
+| Column | Meaning |
+|---|---|
+| `user_id`, `name`, `title` | Finance user (fictional) |
+| `je_approval_limit` | Highest manual entry the user may approve under POL-FIN-007 (0 = may not approve) |
+
+## gl_period_close.csv
+| Column | Meaning |
+|---|---|
+| `period`, `close_date` | Month and the date it was closed |
+| `reopened`, `reopen_approved_by`, `reopen_ticket` | Whether the period was formally reopened after close, and the approval |

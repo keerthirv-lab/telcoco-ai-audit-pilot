@@ -6,8 +6,9 @@
 | **Engagement** | TelcoCo Billing Credits & Adjustments Audit, Q3 2026 (IA-2026-CC-01) |
 | **Audit period** | 2026-07-01 to 2026-09-30 |
 | **Purpose** | Identify key risks, map them to controls, define test procedures and set the audit scope |
-| **Sources** | A-1 Preliminary process narrative; AI first draft A-3 (Copilot), reviewed and corrected per A-2 |
+| **Sources** | A-1 Preliminary process narrative; AI first draft A-3 (Copilot), reviewed and corrected per A-2; financial domain: B-10 policy and B-11 walkthrough |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 (AI-assisted draft, auditor reviewed and corrected) |
+| **Updated** | 2026-12-12: **scope change**, financial domain added (risks R15–R19, controls FC1–FC6, tests F01–F07). The audit program must cover operational, financial and technology domains; the original scope covered operational and technology only. Engagement lead approval of scope change: ______ |
 | **Reviewed by / date** | ______ |
 
 > Items marked **ASSUMPTION** are not stated in the narrative and are confirmed or corrected in the walkthrough (B-4).
@@ -31,6 +32,12 @@
 | R12 | Model threshold changed without a change ticket and approval | High | Medium |
 | R13 | **Model outcomes are not monitored and the model has no named owner** (errors, unusual approval rates or bias go undetected) *(added; NIST AI RMF Govern/Measure)* | High | Medium |
 | R14 | Monitoring reports are incomplete or reviews are not performed, so inappropriate credits go undetected | Medium | Medium |
+| **Financial** | | | |
+| R15 | Daily credit batches are missing from or duplicated in the general ledger, so credits and revenue are misstated (completeness, accuracy) | High | Medium |
+| R16 | Credits are recorded in the wrong accounting period (cut-off) | Medium | Medium |
+| R17 | Manual journal entries to the credit accounts are not authorized or supported, including management override of controls | High | Medium |
+| R18 | Customer credits are recorded outside contra-revenue, overstating revenue (classification) | Medium | Medium |
+| R19 | Month-end credit accruals are not reversed, so credits are counted twice | Medium | Medium |
 
 ## 2. Risk and Control Matrix (corrected)
 
@@ -52,6 +59,12 @@
 | R13 | — | **No model outcome monitoring or model owner described** | — | — | — | — | **Design gap (added)** |
 | R1, R3–R7, R14 | C9 | Supervisors receive a monthly report of team credits | Detective | Manual | Monthly | Care Supervisors | Report content, completeness and review evidence are not described |
 | R1, R11 | C11 | Finance reviews total monthly credits against budget | Detective | Manual | Monthly | Finance | Aggregate only; will not detect individual improper credits |
+| R15 | FC1 | Interface posts each daily billing batch to the GL once, for the subledger total | Preventive | Automated | Daily | Accounting Manager | No duplicate or missing-batch check (B-11) |
+| R15, R16 | FC2 | Monthly subledger-to-GL reconciliation, reviewed by the Accounting Manager | Detective | Manual | Monthly | Accounting Manager | Uses a report built from batches sent, so it cannot detect interface errors (B-11) |
+| R17 | FC3 | Manual entries approved by an authorized person other than the preparer | Preventive | Manual (ERP workflow) | Per entry | Controller | ERP does not enforce limits or block self-approval (B-11) |
+| R16, R17 | FC4 | Closed periods locked; reopening needs Controller and CFO approval | Preventive | Automated | Monthly | Controller | Controller role can post to a closed period (B-11) |
+| R19 | FC5 | Credit accruals set to auto-reverse | Preventive | Manual | Monthly | GL Accountant | Relies on a manual flag; 2150 not reconciled (B-11) |
+| R17, R18 | FC6 | Monthly review of manual entries to 4910 and 2150 | Detective | Manual | Monthly | Accounting Manager | Run on close day, so later entries are missed; reviewer reports to the Controller (B-11) |
 
 ## 3. Audit Program (corrected; mapped to SQL tests)
 
@@ -74,20 +87,28 @@
 | C9 | Monthly supervisor review is effective | Inspect report and review evidence; **test report completeness and accuracy (IPE)** and whether it would show related-party credits *(added)* | Manual |
 | C11 | Finance review performed | Inspect monthly budget comparison evidence | Manual |
 | Efficiency | Process is efficient and effective | Credits by reason code and month; repeat credits by account; ticket-to-credit cycle time; approval mix and automation rate | D-4 (E1–E5) |
+| GL data | GL extract is complete and accurate | Entries balance; trial balance agrees to detail and rolls forward; entry numbers continuous | V6–V8 (C-3) |
+| FC1, FC2 | Credits recorded completely and accurately | Reconcile billing subledger to interface postings **by day** (independent of Finance's report) | F01 |
+| FC2, FC4 | Credits recorded in the correct period | Q3 batches posted to a later period | F02 |
+| FC3, FC4 | Manual entries authorized and supported | Every manual entry: independent approver, approver limit, support, posting after close | F03 |
+| R17 | Management override | Risk scoring of all manual entries (round amount, weekend, after close, senior preparer, vague description, no support) | F04 |
+| R18 | Credits classified as contra-revenue | Entries moving credits out of 4910 to non-revenue accounts | F05 |
+| FC5 | Accruals reversed | Accruals to 2150 with no reversal | F06 |
+| FC2 | Account analysis | 4910 GL vs. subledger by month; every difference explained | F07 |
 
 ## 4. Scope Memo (corrected)
 
-**Objective:** Assess (1) the design and operating effectiveness of controls over TelcoCo's billing credits and adjustments process, including the IT general controls and the automated auto-approval model that support it, and (2) the efficiency and effectiveness of the process: credit drivers and root causes, recurrence, processing time and use of automation (D-4).
+**Objective:** Assess (1) the design and operating effectiveness of controls over TelcoCo's billing credits and adjustments process, including the IT general controls and the automated auto-approval model that support it, (2) **whether credits are recorded in the general ledger completely, accurately, in the correct period and account, and whether manual journal entries to the credit accounts are authorized (financial domain, D-5)**, and (3) the efficiency and effectiveness of the process: credit drivers and root causes, recurrence, processing time and use of automation (D-4).
 
 **Period:** 2026-07-01 to 2026-09-30 (Q3 2026).
 
-**In scope:** credit entry, manual and automated approval, reversals and re-issues, monitoring reports; billing system access (provisioning, termination, approval limits); auto-approval model operation, change management and governance.
+**In scope:** credit entry, manual and automated approval, reversals and re-issues, monitoring reports; billing system access (provisioning, termination, approval limits); auto-approval model operation, change management and governance; **recording of credits in GL accounts 1200, 2150 and 4910, manual journal entries and the month-end close.**
 
-**Out of scope:** billing rating and calculation; revenue recognition; customer care activity unrelated to credits. **Model accuracy and bias validation** is out of scope for this audit and is escalated to a model risk / data science specialist.
+**Out of scope:** billing rating and calculation; revenue recognition other than the recording and classification of credits; customer care activity unrelated to credits. **Model accuracy and bias validation** is out of scope for this audit and is escalated to a model risk / data science specialist.
 
 **Approach:** Risk-based, following the IIA Global Internal Audit Standards. Steps: walkthrough with the process owner to confirm the narrative and the ASSUMPTION items; data completeness and accuracy (IPE) validation; **full-population analytics** on all 5,074 credits; reperformance of selected exceptions from each high-risk test against source data before reporting (D-3); AI-assisted review of justification text with human review of every conclusion.
 
-**Data sources (real engagement):** credit/adjustment table from the billing system; customer account master; HR roster plus billing user list; credit authorization matrix; model configuration log and change tickets. Data would be extracted from these systems and validated as IPE before testing. *(This pilot uses fictional data.)*
+**Data sources (real engagement):** credit/adjustment table from the billing system; customer account master; HR roster plus billing user list; credit authorization matrix; model configuration log and change tickets; ERP general ledger extract, trial balance, GL user listing and close calendar. Data would be extracted from these systems and validated as IPE before testing. *(This pilot uses fictional data.)*
 
 **Note on AI output:** The AI's draft rated control environments (e.g., "Authorization: Moderate to Strong") before any testing. These ratings were removed. Conclusions will be based only on test results.
 
@@ -112,6 +133,6 @@
 Recommendations and risk ratings for findings are deferred until testing is complete.
 
 ## 6. Conclusion
-Key risks, controls and design gaps are mapped to test procedures T01–T13 for full-population testing (D-1, D-2). ASSUMPTION items are resolved in the walkthrough (B-4).
+Key risks, controls and design gaps are mapped to test procedures T01–T13 for full-population testing (D-1, D-2) and, for the financial domain, F01–F07 (D-5). ASSUMPTION items are resolved in the walkthrough (B-4).
 
 **Preparer:** ______  **Reviewer:** ______
