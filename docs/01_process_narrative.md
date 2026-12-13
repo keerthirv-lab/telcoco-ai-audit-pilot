@@ -10,7 +10,7 @@
 | **Purpose** | Document management's description of the process to support risk assessment and planning (A-4) |
 | **Source** | Planning discussion with the process owner; to be confirmed in the walkthrough (B-4) |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional company and data, created for an audit training project.*
 
@@ -45,4 +45,4 @@ Customer Care representatives issue credits and adjustments to customer bills to
 ## 6. Conclusion
 This narrative reflects management's description and has not yet been verified. Statements not supported by policy or observation are carried to the RCM (A-4) as **ASSUMPTION** items and confirmed or corrected in the walkthrough (B-4).
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

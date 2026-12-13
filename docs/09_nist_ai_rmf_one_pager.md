@@ -8,7 +8,7 @@
 | **Scope** | **Part A:** how the audit governed its own AI use (investigation agent and AI assistants). **Part B:** how the audit assessed the business's AI, the credit auto-approval model. |
 | **Sources** | E-2, E-3, E-4 (agent); D-2 tests T12, T12b, T12c, T13 (model); B-4 walkthrough |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-09 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional company and data, created for an audit training project.*
 
@@ -42,4 +42,4 @@ TelcoCo auto-approves credits of $50 or less when a model score meets the thresh
 
 **Recommendations:** (1) Enforce change management on model configuration: no threshold change without an approved ticket. (2) Monitor auto-approvals monthly against the threshold in effect, with an alert on any configuration change. (3) Review the 193 credits approved under the unapproved threshold; recover any that are unsupported. (4) Escalate validation of the scoring model itself to model risk / data science (outside this pilot's scope).
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

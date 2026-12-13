@@ -88,14 +88,14 @@ AI output is treated like any other unreviewed evidence: nothing is relied on un
 Test execution itself is deterministic SQL (no AI), so every run is repeatable. Plain-English explanation of key tests: [`docs/06_sql_tests_explained.md`](docs/06_sql_tests_explained.md).
 
 ## Repository
-**Workpaper index (A Planning – F Reporting):** [`docs/00_workpaper_index.md`](docs/00_workpaper_index.md). Every workpaper has a standard header (reference, objective, sources, preparer, reviewer) and a conclusion.
+**Workpaper index (A Planning – H Advisory):** [`docs/00_workpaper_index.md`](docs/00_workpaper_index.md). Every workpaper has a standard header (reference, objective, sources, preparer, reviewer) and a conclusion. Engagement lead review notes, responses and clearance are logged in [A-5](docs/13_review_notes_log.md) (simulated reviewer).
 
 - [`data/`](data/) – fictional source data (CSV); column definitions in the [data dictionary](data/README.md)
 - [`sql/`](sql/) – data validation and audit test queries
 - [`analysis/`](analysis/) – efficiency and effectiveness analytics script (D-4) and the local runner for the financial tests (D-5)
 - [`notebook/`](notebook/) – Colab notebooks: run all SQL tests (`01`), investigation agent (`03`, Groq; `02` is the same agent for the Gemini API)
 - [`outputs/`](outputs/) – [workpaper index](outputs/README.md); RCM, audit program, test results, exception reperformance, agent run logs ([`agent_run_v2/`](outputs/agent_run_v2/), [`agent_run_v3/`](outputs/agent_run_v3/)), auditor disposition of agent results, dashboard data ([`dashboard/`](outputs/dashboard/)), financial test results ([`financial/`](outputs/financial/))
-- [`docs/`](docs/) – workpaper index, advisory memo, process narrative, AI use logs, test scripts, exception reperformance, investigation agent design, dashboard spec, NIST AI RMF assessment, draft audit observations; client documents and walkthrough notes in [`source_documents/`](docs/source_documents/)
+- [`docs/`](docs/) – workpaper index, review notes log (A-5), advisory memo, process narrative, AI use logs, test scripts, exception reperformance, investigation agent design, dashboard spec, NIST AI RMF assessment, draft audit observations; client documents and walkthrough notes in [`source_documents/`](docs/source_documents/)
 - [`screenshots/`](screenshots/) – dashboard images
 
 ## How to run
@@ -153,7 +153,7 @@ Bars by test add up to more than the flagged total because one credit can fail s
 - **Small agent sample.** The agent reviewed 20 of the 174 flagged credits.
 - **Prompt v3 was measured on the same 20 credits used to write it.** The improvement needs to be confirmed on a new sample.
 - **Partial consistency check.** The free tier's daily token limit allowed the re-run on only 3 credits for each prompt version.
-- **Free tools and self-review.** Personal accounts and free AI tiers were used (acceptable only because the data is fictional). The blind review was drafted with AI assistance and reviewed by the auditor; there was no independent manager or QA review.
+- **Free tools and self-review.** Personal accounts and free AI tiers were used (acceptable only because the data is fictional). The blind review was drafted with AI assistance and reviewed by the auditor; there was no real independent manager or QA review. The engagement lead review in [A-5](docs/13_review_notes_log.md) is simulated; each note matches a correction actually made during the project.
 - **AI-drafted SQL.** The test queries were drafted with an AI assistant, then reviewed, reconciled and reperformed (see above).
 - **Financial scope.** The financial work tests how credits are recorded in the general ledger (completeness, accuracy, cut-off, classification, journal entries). It is not a financial statement audit and gives no opinion. The GL data, the policy and the walkthrough are fictional, built to match the credit population.
 - **Financial tests run locally.** F01–F07 ran in DuckDB on the CSV files. The same SQL is written for BigQuery but has not yet been run there. The Looker Studio dashboard does not include the financial results.

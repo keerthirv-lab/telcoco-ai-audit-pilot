@@ -10,7 +10,7 @@
 | **Source data** | `data/credits.csv`, `data/reps.csv`, `data/accounts.csv`, `data/model_config_changes.csv`, opened in Excel and filtered by ID |
 | **Workbook** | D-3a [outputs/05_exception_reperformance.xlsx](../outputs/05_exception_reperformance.xlsx) (Reperformance tab, with source data tabs) |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-07 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 ## 1. Reperformance results
 | # | Test | RCM ref (A-4) | Credit | Attributes traced to source | Agrees to SQL output? |
@@ -30,4 +30,4 @@ Not a false positive. Each credit was under R058's $100 limit, but both were to 
 ## 3. Conclusion
 6 of 6 exceptions confirmed with no differences between source data and SQL output. **The SQL test logic is reliable for reporting.** Automated tests only flag exceptions; reperformance against source data confirms them before any exception is reported as a finding (F-2).
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

@@ -8,7 +8,7 @@
 | **Population** | All 5,074 credits, 2026-07-01 to 2026-09-30 (data validated in C-1); general ledger extract, 110 entries (validated in C-3) |
 | **Queries** | `sql/` folder; results in D-2 (credits) and D-5 (general ledger) |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-07; F01 and F04 added 2026-12-12 (queries drafted with AI assistance; logic reviewed and validated by the auditor) |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 ---
 
@@ -81,7 +81,7 @@
 ## Conclusion
 The six tests are designed to address the related risks and policy criteria, run on the full population, and were validated by reviewing query logic, reconciling results to expectations and reperforming exceptions against source data (D-3). Results for all tests are summarized in D-2 (credits) and D-5 (general ledger).
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5
 
 ---
 

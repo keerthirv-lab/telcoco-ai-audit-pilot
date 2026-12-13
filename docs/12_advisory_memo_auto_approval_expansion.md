@@ -9,7 +9,7 @@
 | **To** | Manager, Care Analytics; Director, Customer Care Operations |
 | **Copy** | Chief Audit Executive; Enterprise Risk Management; Compliance; Model Risk Management |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-12 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional company and data, created for an audit training project. The proposal is simulated; all figures come from the Q3 2026 credit data.*
 
@@ -58,4 +58,4 @@ The proposal can reduce manual work, but in its current design it would move abo
 ## 7. Feedback
 A short feedback request was sent to the Manager, Care Analytics, with this memo: was the advice timely, clear and useful, and what should Internal Audit do differently? Response pending.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

@@ -10,7 +10,7 @@
 | **Population** | 5,074 credits and the related general ledger entries (110 entries); full-population testing performed using SQL |
 | **Supporting workpapers** | B-4 and B-11 walkthroughs; D-2 test results; D-3 reperformance; D-4 efficiency analytics; D-5 financial testing; E-5 AI risk assessment; G-1 issue tracker |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-09; Observations 5–6 and mitigating factors added 2026-12-12 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *(Fictional company and data – audit training project.)*
 
@@ -113,4 +113,4 @@ Internal Audit performed full-population testing of customer credits issued duri
 ---
 *Note: A single credit may be reported under more than one exception; therefore, dollar amounts across Observations 1–4 are not additive. Observations 5–6 are measured on the general ledger and are additive with each other: together they explain the full $45,508.09 difference in D-5. Observation ratings and management action plans will be finalized with the engagement lead and process owners.*
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

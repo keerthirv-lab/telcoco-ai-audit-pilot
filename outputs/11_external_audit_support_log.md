@@ -7,7 +7,7 @@
 | **Purpose** | Track requests from the external auditor for the Q3 revenue and credits controls work: populations and support pulled, questions answered, walkthrough coordination, and potential issues shared |
 | **External auditor contact** | Senior Associate, external audit firm (fictional) |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-08; updated 2026-12-12 (EA-08, GL items) |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Simulated request log for an audit training project. The requests are illustrative; every population, count and total comes from the project data and workpapers.*
 
@@ -34,4 +34,4 @@
 ## 3. Conclusion
 Seven of eight requests were fulfilled with populations and support whose completeness was validated in C-1 and C-3. One remains open because management has no evidence of the supervisor review. Potential issues were shared within one business day of identification, except the GL items, which wait for CAE direction because one involves the Controller.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

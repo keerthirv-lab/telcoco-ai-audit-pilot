@@ -8,8 +8,8 @@
 | **Purpose** | Identify key risks, map them to controls, define test procedures and set the audit scope |
 | **Sources** | A-1 Preliminary process narrative; AI first draft A-3 (Copilot), reviewed and corrected per A-2; financial domain: B-10 policy and B-11 walkthrough |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 (AI-assisted draft, auditor reviewed and corrected) |
-| **Updated** | 2026-12-12: **scope change**, financial domain added (risks R15–R19, controls FC1–FC6, tests F01–F07). The audit program must cover operational, financial and technology domains; the original scope covered operational and technology only. Engagement lead approval of scope change: ______ |
-| **Reviewed by / date** | ______ |
+| **Updated** | 2026-12-12: **scope change**, financial domain added (risks R15–R19, controls FC1–FC6, tests F01–F07). The audit program must cover operational, financial and technology domains; the original scope covered operational and technology only. Engagement lead approval of scope change: engagement lead (simulated), 2026-12-12 |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 > Items marked **ASSUMPTION** are not stated in the narrative and are confirmed or corrected in the walkthrough (B-4).
 > Ratings are **inherent risk for planning**. No control conclusions are drawn until testing is complete.
@@ -135,4 +135,4 @@ Recommendations and risk ratings for findings are deferred until testing is comp
 ## 6. Conclusion
 Key risks, controls and design gaps are mapped to test procedures T01–T13 for full-population testing (D-1, D-2) and, for the financial domain, F01–F07 (D-5). ASSUMPTION items are resolved in the walkthrough (B-4).
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

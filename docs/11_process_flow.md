@@ -7,7 +7,7 @@
 | **Purpose** | Document the credit process flow as performed, showing where each key control and design gap sits |
 | **Sources** | B-1 policy, B-2 SOP, B-3 meeting notes; confirmed in walkthrough B-4. Financial recording steps (F1–F4): B-10 policy, B-11 walkthrough |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06; financial recording steps added 2026-12-12 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 **Legend:** **C#** = key control (A-4 RCM). **GAP** = design gap (no control or control not enforced).
 
@@ -61,4 +61,4 @@ flowchart TD
 ## 3. Conclusion
 The flow agrees with the walkthrough (B-4). Control points and design gaps are carried to the RCM (A-4) and tested in D-2 (credits) and D-5 (general ledger).
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

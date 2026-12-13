@@ -9,7 +9,7 @@
 | **Procedure** | Check that every entry balances, that the trial balance agrees to the GL detail and rolls forward, and that journal entry numbers are continuous |
 | **Queries** | V6–V8 in [sql/04_financial_tests.sql](../sql/04_financial_tests.sql); raw output in `outputs/financial/V6–V8.csv` |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-12 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional data, created for an audit training project.*
 
@@ -40,4 +40,4 @@ In a live audit, the extract would be run by Internal Audit or observed being ru
 ## 5. Conclusion
 The GL extract is complete and accurate: every entry balances, the trial balance agrees to the detail and rolls forward, and the entry numbering is continuous. **The GL data can be relied upon for the financial tests (D-5).**
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

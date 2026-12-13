@@ -8,7 +8,7 @@
 | **Tool** | Looker Studio (Google) |
 | **Sources** | D-2 test results; files in `outputs/dashboard/` |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-08 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 ## 1. Data sources
 - `credits_population.csv`: all 5,074 credits, one row each, with `amount`, `rep_name`, `rep_region`, `month` and `flagged` (Yes/No). This is the population view.
@@ -34,6 +34,6 @@ Each chart uses one file, so no blending is needed. Scorecards come from the pop
 ## 4. Conclusion
 Dashboard totals reconcile to D-2: 5,074 credits, $229,608.28; 174 flagged credits, $31,111.65. Screenshot: `screenshots/looker_studio_overview.png`.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5
 
 **Tool selection:** Looker Studio was used because the data was already on Google Cloud and the tool is free. Qlik's trial requires a business email. The same design (KPIs, breakdown by test and region, filters) carries over to Qlik, Power BI or Tableau.

@@ -9,7 +9,7 @@
 | **Procedure** | SQL tests T01–T13 run in BigQuery (notebook `notebook/01_run_all_audit_tests.ipynb`, run 2026-12-07); test design in D-1; selected exceptions reperformed in D-3 |
 | **Detail** | D-2a [07_test_results_all.xlsx](07_test_results_all.xlsx); raw output `outputs/sql_results/` |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-07 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional data, created for an audit training project.*
 
@@ -45,4 +45,4 @@ V1–V5 agreed without exception; see C-1.
 ## 4. Conclusion
 Exceptions were noted in every exception test in Section 1. They show either that the related control did not operate effectively (C1, C2, C5–C10) or that no effective control exists (design gaps R3, R4, R5, R6 per A-4). Exceptions were validated by reperformance against source data (D-3: 6 of 6 confirmed). Significant exceptions are reported in F-2. Tests of how these credits are recorded in the general ledger (F01–F07) are in D-5. Results are not findings until validated, and ratings are agreed with the engagement lead.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

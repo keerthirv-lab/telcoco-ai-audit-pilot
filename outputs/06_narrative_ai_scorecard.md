@@ -8,7 +8,7 @@
 | **Item reviewed** | B-6 ([05_narrative_ai_raw_output.md](05_narrative_ai_raw_output.md)), produced with prompt v3 (B-5) |
 | **Method** | The source documents contain 15 conflicts and design gaps, recorded in a key before the AI was run. The AI output was compared with the key item by item, then reviewed for dropped facts and invented statements. |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 ## 1. Result
 **AI identified 12 of 15 issues (80%). No invented statements were found.**
@@ -55,4 +55,4 @@ Prompt design operates as a control. Requiring a citation for every sentence and
 
 The AI narrative is not relied upon on its own; the missed and dropped items above were added by the auditor in B-4.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

@@ -11,7 +11,7 @@
 | **AI output** | B-6, retained unedited |
 | **Review** | B-7 accuracy review against 15 known issues, using procedure E-1 |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 ## 1. Prompt v3
 ```
@@ -54,4 +54,4 @@ Before reading the AI output, the auditor listed the facts, conflicts and gaps i
 ## 4. Conclusion
 The AI narrative is used only as a drafting aid. The 3 missed issues and 3 dropped facts identified in B-7 were added by the auditor. The walkthrough workpaper (B-4) is the authoritative description of the process.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

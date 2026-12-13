@@ -8,7 +8,7 @@
 | **Copy** | Manager, Care Analytics; IT Access Management; Accounting Manager; External auditor (items relevant to their work, as directed by the CAE) |
 | **From** | Keerthana Veeramreddy, Internal Audit |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-12 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Simulated status report for an audit training project. Figures come from the project workpapers.*
 
@@ -44,4 +44,4 @@
 - Final report after management responses are received.
 - Validation of corrective actions after each target date (G-1).
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

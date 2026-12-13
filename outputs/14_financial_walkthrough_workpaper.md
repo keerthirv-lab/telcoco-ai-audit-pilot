@@ -9,7 +9,7 @@
 | **Attendees** | Jamie Whitcomb, Accounting Manager (process owner, Finance); Toby Ellison, GL Accountant; Keerthana Veeramreddy, Internal Audit |
 | **Sources** | Meeting notes; POL-FIN-007 (B-10); GL extract and trial balance (C-3) |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-12 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional company, people and data, created for an audit training project.*
 
@@ -49,4 +49,4 @@
 ## 5. Conclusion
 The process is understood and was confirmed with the process owner. Two transactions were traced without exception. Five of six key financial controls have design gaps. The most significant are FC2 (the reconciliation uses a report that cannot detect interface errors) and FC3/FC4 (the ERP does not enforce approval or period-close rules). Testing in D-5 is designed to measure the effect of these gaps on the GL.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

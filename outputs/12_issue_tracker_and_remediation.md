@@ -7,7 +7,7 @@
 | **Purpose** | Track each control deficiency from identification to closure: management action plan (MAP), auditor assessment of the MAP's adequacy, validation procedure and closure criteria |
 | **Sources** | F-2 observations; D-2 test results; D-4 analytics; D-5 financial testing; B-4 and B-11 walkthroughs |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-10; ISS-09 and ISS-10 added 2026-12-12 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Management responses and dates are simulated for an audit training project. Exceptions, counts and amounts come from the project workpapers.*
 
@@ -59,4 +59,4 @@
 ## 4. Conclusion
 10 issues open; 9 MAPs assessed as adequate (ISS-10 except for JE-00110, which is with the CAE). One MAP (ISS-03) was rejected as inadequate, because training alone does not prevent GOODWILL credits without a ticket; a revised MAP has been requested. Validation is scheduled after each target date.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

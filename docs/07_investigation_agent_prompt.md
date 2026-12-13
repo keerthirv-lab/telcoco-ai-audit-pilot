@@ -8,7 +8,7 @@
 | **Intended use** | Gather evidence and draft findings for 20 SQL-flagged credits. **Not used** to decide whether a credit is an exception (SQL does that, D-2) or to set the final risk rating (the auditor does, E-4). |
 | **Model** | gpt-oss-120b via Groq (`notebook/03`), temperature 0; also runs with Gemini (`notebook/02`) |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-08 (v3) |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 **Prompt version:** v3 | **Date:** 2026-12-08 | The notebooks read the text between the markers below; do not edit the markers.
 
@@ -108,4 +108,4 @@ New issue in v3: the justification label changed on 3 credits, one contradicting
 ## 6. Conclusion
 The agent is reliable for evidence gathering (ticket conclusions 20/20 in both versions). Its risk ratings improved with v3 but remain advisory: the auditor approves or overrides every conclusion (E-4). v3 was measured on the same 20 credits used to write it, so the improvement must be confirmed on a new sample before wider use.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

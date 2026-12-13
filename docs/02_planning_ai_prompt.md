@@ -12,7 +12,7 @@
 | **Reviewed output** | A-4 ([outputs/03_RCM_and_audit_program.md](../outputs/03_RCM_and_audit_program.md)) |
 | **Review procedure** | E-1 Review of AI output before reliance |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 ## 1. Prompt v1
 
@@ -84,4 +84,4 @@ Retained unedited as A-3 (v1 sections 1–4, v2 section 5).
 ## 5. Conclusion
 The AI draft was not relied upon as produced. All 19 corrections were made in A-4, which is the reviewed version used for the audit. Prompt improvement for later use: "List control design gaps only, label any assumption, and do not rate or recommend until testing is done" (applied in B-5).
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

@@ -10,7 +10,7 @@
 | **Criteria** | POL-FIN-007 Journal Entry and Period-Close Policy (B-10); ASC 606-10-32-25 for classification of credits to customers |
 | **Procedure** | Tests F01–F07 in [sql/04_financial_tests.sql](../sql/04_financial_tests.sql), run with [`analysis/run_financial_tests.py`](../analysis/run_financial_tests.py) on 2026-12-12; raw output in `outputs/financial/` |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-12 (queries drafted with AI assistance; logic reviewed and every exception traced to source by the auditor) |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional company and data, created for an audit training project.*
 
@@ -76,4 +76,4 @@ JE-00110 has every indicator of management override (F04, 6 of 6) and was prepar
 ## 6. Conclusion
 Q3 credits are **not** recorded completely and accurately in the GL. Net revenue is overstated by **$45,508.09** and operating income by **$17,721.94**. Five of six key financial controls (FC1–FC6) have design gaps that let errors pass undetected. Reported as **Observations 5 and 6** in F-2 and tracked as ISS-09 and ISS-10 in G-1. The amounts above are proposed corrections for Finance, not audit adjustments.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

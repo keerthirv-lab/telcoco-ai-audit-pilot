@@ -7,7 +7,7 @@
 | **Standards** | IIA Global Internal Audit Standards; NIST AI RMF 1.0 for AI use and AI-enabled controls; ASC 606 for classification of customer credits |
 | **Domains** | Operational (credit process), technology (ITGC, auto-approval model, AI) and financial (recording of credits in the general ledger, added 2026-12-12) |
 | **Prepared by** | Keerthana Veeramreddy, Auditor |
-| **Reviewed by** | ______ (Engagement lead) |
+| **Reviewed by** | Engagement lead (simulated), 2026-12-13; review notes and clearance in A-5 |
 
 *Fictional company, people and data, created for an audit training project.*
 
@@ -21,6 +21,7 @@ Workpapers are referenced by section: **A** Planning, **B** Process understandin
 | A-3 | AI output retained as evidence: planning (unedited) | [outputs/02_planning_ai_raw_output.md](../outputs/02_planning_ai_raw_output.md) | 2026-12-06 |
 | A-3a | Auditor review of A-3, item by item | [outputs/02_planning_ai_review.xlsx](../outputs/02_planning_ai_review.xlsx) | 2026-12-06 |
 | A-4 | Risk assessment, RCM, audit program and scope memo | [outputs/03_RCM_and_audit_program.md](../outputs/03_RCM_and_audit_program.md) | 2026-12-12 |
+| A-5 | Review notes log: engagement lead review, preparer responses and clearance (simulated reviewer) | [docs/13_review_notes_log.md](13_review_notes_log.md) | 2026-12-13 |
 | **B – Process understanding** | | | |
 | B-1 | Customer Credit Policy POL-CC-014 (provided by client) | [docs/source_documents/POL-CC-014_Customer_Credit_Policy.md](source_documents/POL-CC-014_Customer_Credit_Policy.md) | 2026-12-06 |
 | B-2 | SOP-CC-022 Issuing Credits (provided by client) | [docs/source_documents/SOP-CC-022_Issuing_Credits.md](source_documents/SOP-CC-022_Issuing_Credits.md) | 2026-12-06 |

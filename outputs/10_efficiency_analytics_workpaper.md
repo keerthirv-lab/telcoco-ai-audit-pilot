@@ -8,7 +8,7 @@
 | **Population** | 5,074 credits, $229,608.28 (C-1); tickets file for cycle time |
 | **Procedure** | Analytics E1–E5, run with [`analysis/efficiency_analytics.py`](../analysis/efficiency_analytics.py) on 2026-12-10; output in `outputs/efficiency/` |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-10 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional data, created for an audit training project.*
 
@@ -60,4 +60,4 @@ The data has no handling time, staffing or cost-per-credit fields, so labour eff
 ## 3. Conclusion
 The process is **timely** (E3) but **not fully effective**: credits are managed for compliance, not for cause. Recurring billing-error credits (E2) and discretionary GOODWILL spend (E1) are not analysed by management. Reported as **Observation 4** in F-2. The automation and approval findings (E4) support Observations 1 and 2.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

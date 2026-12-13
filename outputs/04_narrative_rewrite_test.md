@@ -9,7 +9,7 @@
 | **Input** | A-1 Preliminary process narrative |
 | **Procedure** | Two prompts ("concise" and "full"). Each output compared line by line with A-1 for dropped, blurred or invented content. |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 ## 1. Prompt A: "concise"
 **Output (unedited):**
@@ -49,4 +49,4 @@
 ## 3. Conclusion
 Rewriting a narrative with AI is not neutral. "Concise" removed control criteria. "Full" restored most of them but silently dropped the fraud rule and invented review steps that make a control look stronger. Every AI-rewritten narrative must be compared line by line against the source before use. The source narrative (A-1) remains the authoritative version.
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

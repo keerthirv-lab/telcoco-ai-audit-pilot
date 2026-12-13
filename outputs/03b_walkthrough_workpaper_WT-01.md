@@ -10,7 +10,7 @@
 | **Attendees** | Dana Reyes, Care Operations Director (process owner); Sam Patel, Team Supervisor L3; Lee Chen, IT Access Management; Internal Audit |
 | **Sources** | B-3 [meeting notes](../docs/source_documents/WT-01_Walkthrough_Transcript.md); B-1 [POL-CC-014](../docs/source_documents/POL-CC-014_Customer_Credit_Policy.md); B-2 [SOP-CC-022](../docs/source_documents/SOP-CC-022_Issuing_Credits.md) |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional company and people, created for an audit training project. Evidence references W-1 to W-8 point to records in the project dataset that stand in for system screenshots.*
 
@@ -108,9 +108,9 @@ To (a) confirm our understanding of the credit process documented in the process
 | 7 | Model owner and any monitoring performed | Dana Reyes | Owner named in POL-CC-014 §3.8 (Manager, Care Analytics). No monitoring evidence provided (E-5). | Closed |
 
 ## 8. Confirmation of understanding
-Sections 3 and 5 were emailed to Dana Reyes (process owner) on 2026-12-06 to confirm our understanding of the process. **Confirmation status:** ______ (attach the reply email as W-9).
+Sections 3 and 5 were emailed to Dana Reyes (process owner) on 2026-12-06 to confirm our understanding of the process. **Confirmation status:** no reply received (simulated engagement). The process understanding was corroborated by full-population testing (D-2) and the open items were resolved through testing (A-5, RN-09).
 
 ## 9. Conclusion
 Our understanding of the credit process is documented above. Key controls C2 and C9a are designed and implemented. Design gaps and potential deficiencies in Section 5 are carried to the RCM and the audit program for full-population testing (T01–T13). No conclusion on operating effectiveness is drawn from this walkthrough.
 
-**Preparer sign-off:** ______  **Reviewer sign-off:** ______
+**Preparer sign-off:** Keerthana Veeramreddy  **Reviewer sign-off:** Engagement lead (simulated), see A-5

@@ -8,7 +8,7 @@
 | **Applies to** | A-2/A-3 planning draft; B-5/B-6 process narrative; B-8 rewrite test; E-2/E-4 investigation agent output |
 | **Framework** | NIST AI RMF 1.0 (Measure, Manage); IIA Global Internal Audit Standards (evidence and documentation) |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 **Principle:** AI drafts; the auditor verifies. No AI output is placed in a workpaper until it has passed this procedure.
 
@@ -25,4 +25,4 @@
 | 8 | After review | Confirm with data and people: test the population with SQL; confirm the narrative with the process owner. | D-2; B-4 |
 | 9 | After review | Log the prompt, the raw output and every change made, with the reason. | A-2, B-5, E-2 |
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5

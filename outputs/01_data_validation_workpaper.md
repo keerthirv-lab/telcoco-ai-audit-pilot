@@ -9,7 +9,7 @@
 | **Procedure** | Reconcile loaded data to source record counts and control totals; check duplicates, orphan records and out-of-period records |
 | **Queries** | [sql/00_data_validation.sql](../sql/00_data_validation.sql); raw output in `outputs/sql_results/V1–V5.csv` |
 | **Prepared by / date** | Keerthana Veeramreddy, 2026-12-06 |
-| **Reviewed by / date** | ______ |
+| **Reviewed by / date** | Engagement lead (simulated), 2026-12-13; review notes in A-5 |
 
 *Fictional data, created for an audit training project.*
 
@@ -30,4 +30,4 @@ In a live audit, the extract would come from the billing system's credit and adj
 ## 3. Conclusion
 The data is complete and accurate for the audit period. It reconciles to source record counts and dollar control totals, with no duplicates, orphan records or out-of-period transactions. **The data can be relied upon for testing (D-1, D-2).**
 
-**Preparer:** ______  **Reviewer:** ______
+**Preparer:** Keerthana Veeramreddy  **Reviewer:** Engagement lead (simulated), see A-5
