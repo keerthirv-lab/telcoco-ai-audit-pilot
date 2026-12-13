@@ -12,18 +12,18 @@
 *Management responses and dates are simulated for an audit training project. Exceptions, counts and amounts come from the project workpapers.*
 
 ## 1. Issue register
-| Issue # | Issue | Rating | Source | Owner | Target date | Status |
-|---|---|---|---|---|---|---|
-| ISS-01 | Unapproved model threshold change (MC002); 193 credits, $4,891.75 | High | F-2 Obs 1; T12b, T13 | Manager, Care Analytics | 2027-02-28 | Open: MAP agreed |
-| ISS-02 | Over-limit credits without approval (15, $7,554.81) and self-approval (7, $6,346.19) | High | F-2 Obs 2; T01, T10 | Director, Care Operations | 2027-03-31 | Open: MAP agreed |
-| ISS-03 | GOODWILL credits without a ticket (116, $19,867.63) | Medium | F-2 Obs 3; T07 | Director, Care Operations | 2027-03-31 | Open: **revised MAP requested** |
-| ISS-04 | Recurring billing-error credits not analysed by root cause (267 accounts, $27,987.07) | Medium | F-2 Obs 4; D-4 | Director, Billing Operations | 2027-03-31 | Open: MAP agreed |
-| ISS-05 | Approval limits above policy for 3 users; no periodic limit review | Medium | T11; B-4 | IT Access Management | 2027-01-31 | Open: MAP agreed |
-| ISS-06 | Credits issued after termination (9, $399.64); access removal has no SLA | Medium | T09; B-4 | IT Access Management | 2027-01-31 | Open: MAP agreed |
-| ISS-07 | No evidence of monthly supervisor review (C9) | Medium | B-4; C-2 EA-07 | Team Supervisors | 2027-01-31 | Open: MAP agreed |
-| ISS-08 | SOP-CC-022 outdated vs. policy v3.1; annual review missed | Low | B-4; B-2 | Customer Care Training Team | 2027-01-31 | Open: MAP agreed |
-| ISS-09 | Credits not recorded completely and accurately in the GL: missing and duplicate interface batches, cut-off, unreversed accrual (net $2,721.94; AR overstated $5,921.94) | High | F-2 Obs 5; F01, F02, F06 | Accounting Manager | 2027-01-15 | Open: MAP agreed |
-| ISS-10 | Manual journal entries bypassed approval, period close and classification: JE-00110 $15,000.00, JE-00101 $27,786.15, JE-00064 $12,400.00 | High | F-2 Obs 6; F03, F04, F05 | Chief Financial Officer | 2027-01-31 | Open: MAP agreed; **JE-00110 under CAE review** |
+| Issue # | Issue | Rating | RCM ref (A-4) | Source | Owner | Target date | Status |
+|---|---|---|---|---|---|---|---|
+| ISS-01 | Unapproved model threshold change (MC002); 193 credits, $4,891.75 | High | R12 / C10; R13 gap | F-2 Obs 1; T12b, T13 | Manager, Care Analytics | 2027-02-28 | Open: MAP agreed |
+| ISS-02 | Over-limit credits without approval (15, $7,554.81) and self-approval (7, $6,346.19) | High | R2 / C2; R4 gap | F-2 Obs 2; T01, T10 | Director, Care Operations | 2027-03-31 | Open: MAP agreed |
+| ISS-03 | GOODWILL credits without a ticket (116, $19,867.63) | Medium | R7 / C5 | F-2 Obs 3; T07 | Director, Care Operations | 2027-03-31 | Open: **revised MAP requested** |
+| ISS-04 | Recurring billing-error credits not analysed by root cause (267 accounts, $27,987.07) | Medium | R14 / C9 | F-2 Obs 4; D-4 | Director, Billing Operations | 2027-03-31 | Open: MAP agreed |
+| ISS-05 | Approval limits above policy for 3 users; no periodic limit review | Medium | R10 / C8; no access review (gap) | T11; B-4 | IT Access Management | 2027-01-31 | Open: MAP agreed |
+| ISS-06 | Credits issued after termination (9, $399.64); access removal has no SLA | Medium | R9 / C7 | T09; B-4 | IT Access Management | 2027-01-31 | Open: MAP agreed |
+| ISS-07 | No evidence of monthly supervisor review (C9) | Medium | R14 / C9 | B-4; C-2 EA-07 | Team Supervisors | 2027-01-31 | Open: MAP agreed |
+| ISS-08 | SOP-CC-022 outdated vs. policy v3.1; annual review missed | Low | None (procedure document, B-2) | B-4; B-2 | Customer Care Training Team | 2027-01-31 | Open: MAP agreed |
+| ISS-09 | Credits not recorded completely and accurately in the GL: missing and duplicate interface batches, cut-off, unreversed accrual (net $2,721.94; AR overstated $5,921.94) | High | R15, R16, R19 / FC1, FC2, FC4, FC5 | F-2 Obs 5; F01, F02, F06 | Accounting Manager | 2027-01-15 | Open: MAP agreed |
+| ISS-10 | Manual journal entries bypassed approval, period close and classification: JE-00110 $15,000.00, JE-00101 $27,786.15, JE-00064 $12,400.00 | High | R17, R18 / FC3, FC4, FC6 | F-2 Obs 6; F03, F04, F05 | Chief Financial Officer | 2027-01-31 | Open: MAP agreed; **JE-00110 under CAE review** |
 
 ## 2. Management action plans and auditor assessment
 | Issue # | Management action plan (simulated) | Auditor assessment of MAP | Basis |

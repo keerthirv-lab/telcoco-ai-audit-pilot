@@ -13,14 +13,14 @@
 | **Reviewed by / date** | ______ |
 
 ## 1. Reperformance results
-| # | Test | Credit | Attributes traced to source | Agrees to SQL output? |
-|---|---|---|---|---|
-| 1 | T01 Over-limit, no approval | C004820 | Amount vs. rep approval limit; approver field blank; approval type manual | Yes ✓ |
-| 2 | T03 Related party | C001455 | Account address/phone vs. issuing rep's address/phone | Yes ✓ |
-| 3 | T09 Terminated rep | C005032 | Credit date vs. rep termination date (47 days after) | Yes ✓ |
-| 4 | T10 Self-approval (SoD) | C001277 | Approver ID = rep ID | Yes ✓ |
-| 5 | T12 Auto-approval outside policy | C000780 | Amount vs. $50 cap; model score vs. threshold in effect on the credit date | Yes ✓ |
-| 6 | T02 Split credits (suspected false positive) | C002396, C002434 | Rep, account and date; each amount vs. limit; combined total; ticket and approver | Yes ✓ |
+| # | Test | RCM ref (A-4) | Credit | Attributes traced to source | Agrees to SQL output? |
+|---|---|---|---|---|---|
+| 1 | T01 Over-limit, no approval | R2 / C2 | C004820 | Amount vs. rep approval limit; approver field blank; approval type manual | Yes ✓ |
+| 2 | T03 Related party | R5 / C3 | C001455 | Account address/phone vs. issuing rep's address/phone | Yes ✓ |
+| 3 | T09 Terminated rep | R9 / C7 | C005032 | Credit date vs. rep termination date (47 days after) | Yes ✓ |
+| 4 | T10 Self-approval (SoD) | R4 (design gap, no control) | C001277 | Approver ID = rep ID | Yes ✓ |
+| 5 | T12 Auto-approval outside policy | R11 / C9a | C000780 | Amount vs. $50 cap; model score vs. threshold in effect on the credit date | Yes ✓ |
+| 6 | T02 Split credits (suspected false positive) | R3 (design gap, no control) | C002396, C002434 | Rep, account and date; each amount vs. limit; combined total; ticket and approver | Yes ✓ |
 
 **Tickmark:** ✓ = traced to source data and agreed without exception.
 

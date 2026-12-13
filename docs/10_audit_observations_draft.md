@@ -24,6 +24,7 @@ Internal Audit performed full-population testing of customer credits issued duri
 
 | | |
 |---|---|
+| **RCM ref (A-4)** | R12 / C10 (model change management); R13 design gap (no model monitoring or owner) |
 | **Condition** | We noted that on August 20, 2026, the auto-approval model threshold was lowered from 0.80 to 0.70 (change MC002) without a supporting change ticket or documented approval. The threshold was restored to 0.80 on September 18, 2026. During this period, 193 credits totaling **$4,891.75** were auto-approved that would not have met the approved 0.80 threshold. |
 | **Criteria** | Customer Credit Policy POL-CC-014, Section 3.8, requires that any change to the auto-approval threshold be supported by an approved change ticket. |
 | **Cause** | Per walkthrough with the Care Operations Director, the threshold was temporarily lowered by Care Analytics to address a backlog following a system outage. The system does not require an approved change ticket before configuration changes are applied. |
@@ -38,6 +39,7 @@ Internal Audit performed full-population testing of customer credits issued duri
 
 | | |
 |---|---|
+| **RCM ref (A-4)** | R2 / C2 (supervisor approval above limit); R4 design gap (no system block on self-approval) |
 | **Condition** | Audit testing identified 15 credits totaling **$7,554.81** that exceeded the issuing representative's approval limit without evidence of supervisor approval. In addition, 7 credits totaling **$6,346.19** were approved by the same individual who issued them. |
 | **Criteria** | POL-CC-014, Sections 3.5–3.6, require that credits exceeding a representative's limit be approved by a separate L3/L4 approver, and that employees not approve credits they have issued. |
 | **Cause** | Per walkthrough with the Team Supervisor, the billing system does not prevent self-approval. Per walkthrough with IT Access Management, approval limits are not subject to periodic review. |
@@ -52,6 +54,7 @@ Internal Audit performed full-population testing of customer credits issued duri
 
 | | |
 |---|---|
+| **RCM ref (A-4)** | R7 / C5 (ticket required for GOODWILL credits) |
 | **Condition** | We noted that 116 GOODWILL credits totaling **$19,867.63** were issued without an associated customer ticket. |
 | **Criteria** | POL-CC-014, Section 3.2, requires that GOODWILL credits be supported by a customer ticket. |
 | **Cause** | Per walkthrough with the Team Supervisor, tickets were not consistently created during high-volume periods, and the billing system does not require a ticket number before a GOODWILL credit can be posted. |
@@ -66,6 +69,7 @@ Internal Audit performed full-population testing of customer credits issued duri
 
 | | |
 |---|---|
+| **RCM ref (A-4)** | R14 / C9 (monthly supervisor monitoring; no root-cause analysis); efficiency analytics D-4 |
 | **Condition** | BILLING_ERROR credits totaled **$56,765.99 (24.7% of credit dollars)** in Q3 2026. **267 accounts** received two or more billing-error credits in the quarter, totaling **$27,987.07**. GOODWILL, a discretionary category, was the largest driver at $73,300.56 (31.9%). Management does not analyse credits by reason code or root cause. |
 | **Criteria** | Credits for billing errors should lead to correction of the underlying billing defect so the same customers are not repeatedly affected; credit spend should be monitored by driver, not only in total (good practice for operational effectiveness). |
 | **Cause** | Per walkthrough, monitoring focuses on compliance and totals: supervisors review mainly large credits, and Finance compares total credits with budget. No process links billing-error credits to defect correction. |
@@ -80,6 +84,7 @@ Internal Audit performed full-population testing of customer credits issued duri
 
 | | |
 |---|---|
+| **RCM ref (A-4)** | R15, R16, R19 / FC1, FC2, FC4, FC5 (interface, reconciliation, period lock, accrual reversal) |
 | **Condition** | Full reconciliation of the billing subledger to the general ledger (GL) for Q3 2026 identified four recording errors in account 4910 Customer Credits & Adjustments: (1) the interface batch for July 22 was never posted (**$3,348.49**); (2) the batch for August 14 was posted twice (**$2,861.32**); (3) the batches for September 29–30 were posted to October (**$5,434.77**); and (4) a July accrual of **$3,200.00** was never reversed, so the same credits were recorded twice. Finance's monthly reconciliations for July and August showed no differences. |
 | **Criteria** | POL-FIN-007, Sections 3.2, 3.3 and 3.7, require that credits be recorded in the period issued, that interface postings be reconciled to the billing subledger monthly with differences over $1,000 corrected before close, and that accruals auto-reverse. |
 | **Cause** | Per walkthrough with the Accounting Manager (B-11), the interface has no check for missing or duplicate batches, and the monthly reconciliation uses a billing report built from the batches sent, so it agrees with the GL even when a batch is missing or duplicated. Month-end batches posted on October 1 took the October period. The accrual reversal flag is set manually and account 2150 is not reconciled. |
@@ -94,6 +99,7 @@ Internal Audit performed full-population testing of customer credits issued duri
 
 | | |
 |---|---|
+| **RCM ref (A-4)** | R17, R18 / FC3, FC4, FC6 (manual JE approval, period lock, review of manual entries) |
 | **Condition** | Testing of all 7 manual journal entries to the credit accounts identified three exceptions. (1) **JE-00110**, a **$15,000.00** "Q3 credit true-up" that reduced credits, was prepared and approved by the Controller, had no supporting documentation, and was posted on Saturday, October 10, to the September period after it closed on October 6, without a reopen approval. (2) **JE-00101** reclassified **$27,786.15** of promotional bill credits from contra-revenue (4910) to marketing expense (6250), supported only by an email. (3) **JE-00064**, a **$12,400.00** accrual, was approved by a Senior Accountant who has no approval authority. |
 | **Criteria** | POL-FIN-007, Sections 3.1 and 3.4–3.6, require that credits to customer bills (including promotional adjustments) be recorded as a reduction of revenue (ASC 606-10-32-25), that every manual entry be approved by an authorized person other than the preparer (entries by the Controller are approved by the CFO), that every entry have support, and that no entry be posted to a closed period without a formal reopen. |
 | **Cause** | Per walkthrough (B-11), the ERP does not enforce approval limits or block self-approval, the Controller role can post to a closed period, the Senior Accountant role has approver access, and the monthly review of manual entries is run on close day, so later entries are never reviewed. |
